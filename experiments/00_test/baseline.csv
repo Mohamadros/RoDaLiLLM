@@ -1,0 +1,60 @@
+pair_id,label,pred,raw,correct,left_brand,left_name,left_description,left_price,right_brand,right_name,right_description,right_price
+100723#102541,0,,"I'm not aware of any tool call in the provided library. 
+
+However, I can analyze the given information. 
+
+The titles and artists in Record 1 and Record 2 seem to refer to the same album, but they have different artists listed. The artist in Record 1 is ""The rockefellas"" and in Record 2 is ""Billy McLaughlin."" Since ""The rockefellas"" does not match ""Billy McLaughlin,"" the two records likely describe different CDs. 
+
+Therefore, the answer is: NO",False,The rockefellas,The only Year,freeDB category: folk; Tracks (14): 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14,,Billy McLaughlin,Acoustic Original,Genre: New Age; freeDB category: misc; Year: 2002; Tracks (12): Tsavo (edit) | 11 | County Wicklow Mystic | Fingerdance | The Bow and the Arrow | Breaking of the Shells | Candleman | Coffee Break | Jardin Secreto | Helms Place | Hold on to Forever | Norma's Shuffle,
+102023#103367,0,,"tool call: is_same_cd(record1, record2)",False,Various Artists,D-Trance 1 2002,Genre: Trance; freeDB category: misc; Year: 2001; Tracks (10): The Makenzie feat.Jessy - All I Need (Apollo Mix) | Neo Cortex - Elements | Orion vs. Ayla - Eternity | Hiver & Hammer - Total Deny | DJ Jean - Lift Me Up (Bartezz Remix) | Klubbingman - Welcome To The Club | Marco Di Micoli - Anubis (The Book of Darkness) | Mark Manga - Chaze The Sun | Some-1 - Tonite (The Nite Flys) | G.Ponticelli - Trance Unity,,Various Artists,L Amore...L It lia...,freeDB category: misc; Tracks (12): Io Che Amo Solo Te | C Era Un Ragazzo Que Come Me Amava I Beatles I Rolling Stones | Cuore | Dio Come Ti Amo | Ciao Amore Ciao | Giramondo | Legata A Un Granello Di Sabbia | In Ginocchio Da Te | Come Te Non C  Nessuno | Quando Quando Quando | O Mio Signore | Nel Blu Dipinto Di Blu,
+102510#102572,0,,"I'm sorry, but I don't have a tool to compare the two records.",False,Ã©Â«ËœÃ¦Â©â€¹Ã¥Â¹Â¸Ã¥Â®?,The Best Way,Genre: Pop; freeDB category: misc; Year: 1993; Tracks (11): Ã¦â€šÂ²Ã£?â€”Ã£?â€žÃ£â€šÂ¦Ã£â€šÂ¤Ã£Æ’Â¼Ã£â€šÂ¯Ã£â€šÂ¨Ã£Æ’Â³Ã£Æ’â€° | SOLUTION | Ã¤Â»â€¢Ã¤Âºâ€¹Ã£â€šâ€™Ã§Âµâ€šÃ£?Ë†Ã£?Å¸Ã£?Â¼Ã£??Ã£?Å¸Ã£?Â¡Ã£?Â¯ | STAY CLOSE | LIFE LIKE A RIVER | Ã¥Ë†?Ã¥Â¤?Ã£?Â®Ã¦â€”Â¥Ã£?Â®Ã¥Â¼â€Ã£?â€ž | Ã¤Â»Å Ã£?Â®Ã¥Æ’â€¢Ã£?â€¹Ã£â€šâ€°Ã¢â‚¬Â¦Ã¢â‚¬Â¦ | SAILOR | Ã¦Â³Â£Ã£??Ã£?Å¸Ã£?â€žÃ¦Â°â€”Ã¦Å’?Ã£?Â¡ | TOTAL RECALL | Ã¤Â»Å Ã¦â€”Â¥Ã£?Â®Ã§Â©Âº,,The Boston Pops Orchestra,Joy To The World,Genre: Pop; freeDB category: misc; Year: 1992; Tracks (13): A Christmas Festival | A Visit From Saint Nicholas ('Twas the Night before Christmas) | White Christmas | March Of The Toys (Babes in Toyland) | Somewhere In My Memory (Home Alone) | Holiday Flight (Home Alone) | A Christmas Bouquet | Parade Of The Wooden Soldiers | Star Of Bethlehem (Home Alone) | Christmas Night Medley | We Wish You A Merry Christmas | Sleigh Ride | A Merry Little Sing-Along,
+103898#109510,0,,"tool.call('compare_records', Record1, Record2)",False,Sam Phillips,A Boot and a Shoe,Genre: Other; freeDB category: misc; Year: 2004; Tracks (13): How to Quit | All Night | I Dreamed I Stopped Dreaming | Open the World | Red Silk 5 | Reflecting Light | Infiltration | Drawman | I Wanted To Be Alone | Love Changes Everything | If I Could Write | Hole in My Pocket | One Day Late,,Richard Clayderman,The Love Songs of Andrew Lloyd Webber,freeDB category: soundtrack; Tracks (12): The Phantom Of The Opera | The Music Of The Night | Love Changes Everything | High Flying Adored | Seeing Is Believing | All I Ask Of You | Don't Cry For Me Argentina | Another Suitcase In Another Hall | Tell Me On A Sunday | I Don't Know How To Love Him | Memory | Take That Look Off Your Face,
+105227#106555,0,,"tool.call('same_cd', Record 1, Record 2)",False,Melissa Etheridge,Precious Pain (Boulder Colorado Oct 1 1989),Genre: Rock; freeDB category: rock; Year: 1989; Tracks (12): Don't You Need | The Angels | Royal Station 4/16 | Similar Features | Precious Pain | The Late September Dogs | No Souvenirs | Skin Deep | I Want You | Like The Way I Do | You Used To Love To Dance | Ready To Love,,The Rolling Stones,Madison Square Garden Disc 1,Genre: Rock; freeDB category: rock; Year: 2002; Tracks (14): Intro | Street fighting man | It's only rock 'n roll | If you can't rock me | Don't stop | Live with me | Wild horses | Loving cup | Rocks off | Rip this joint | Tumbling dice | Band intro | Thru and thru | Before they make me run,
+2950#8135,1,,"tool call: library.check_same_cd(record1, record2)",False,Eros Ramazzotti,Donde Hay Musica,Genre: Ballad; freeDB category: jazz; Year: 1996; Tracks (12): Donde Hay Musica | Estrella Gemela | La Cosa Mas Bella | La Aurora | Carta Al Futuro | Yo Amare' | Este Inmenso Show | Casi Amor | Yo Sin Ti | Pero Ella | Huracan Meri | Buena Vida,,EROS RAMAZZOTTI,DOVE C'E MUSICA,freeDB category: rock; Tracks (12): DOVE C'E MUSICA | STELLA GEMELLA | PIU BELLA COSA | L' AURORA | LETTERA AL FUTURO | IO AMERO | QUESTO IMMENSO SHOW | QUASI AMORE | YO SIN TI | LEI PERO | L'URAGANO MERI | BUONA VITA,
+3134#6210,1,,"tool.call('are_same_album', {
+    'artist1': 'Metallica',
+    'title1': 'Metallica',
+    'details1': {
+        'genre': 'Heavy Metal',
+        'freeDB_category': 'jazz',
+        'year': 1991,
+        'tracks': [
+            'Enter Sandman',
+            'Sad But True',
+            'Holier Than Thou',
+            'The Unforgiven',
+            'Wherever I May Roam',
+            'Don\'t Tread On Me',
+            'Through the Never',
+            'Nothing Else Matters',
+            'Of Wolf and Man',
+            'The God That Failed',
+            'My Friend of Misery',
+            'The Struggle Within'
+        ]
+    },
+    'artist2': 'METALLICA',
+    'title2': 'METALLICA',
+    'details2': {
+        'freeDB_category': 'misc',
+        'tracks': [
+            'Enter Sandman',
+            'Sad But True',
+            'Holier Than Thou',
+            'The Unforgiven',
+            'Wherever I May Roam',
+            'Don\'t Tread On Me',
+            'Through The Never',
+            'Nothing Else Matters',
+            'Of Wolf And Man',
+            'The God That Failed',
+            'My Friend Of Misery',
+            'The Struggle Within'
+        ]
+    }
+})",False,Metallica,Metallica,Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within,,METALLICA,METALLICA,freeDB category: misc; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within,
+4419#7644,1,,"tools.call('check_cd_release', Record 1, Record 2)",False,Jefferson Airplane,Surrealistic Pillow,Genre: Rock; freeDB category: misc; Year: 1967; Tracks (11): She Has Funny Cars | Somebody To Love | My Best Friend | Today | Comin' Back to Me | 3/5 Of A Mile In 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover,,Jefferson Airplane,Surrealistic Pillow,Genre: Psychedelic Rock; freeDB category: rock; Year: 1967; Tracks (11): She Has Funny Cars | Somebody to Love | My Best Friend | Today | Comin' Back to Me | 3/5 of a Mile in 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover,
+4843#8794,1,,"tool.call('check_cd_release', {'artist': 'Jimmy Eat World', 'title': 'Bleed American', 'record1': Record 1, 'record2': Record 2})",False,Jimmy Eat World,Bleed American,"Genre: Alt Rock; freeDB category: misc; Year: 2001; Tracks (11): Bleed American | A Praise Chorus | The Middle | Your House | Sweetness | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown",,Jimmy Eat World,Bleed American,"Genre: Slow Rock; freeDB category: rock; Year: 2002; Tracks (12): Bleed American | Praise Chorus | The Middle | Your House | Sweetnes | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown | Splash, Turn, Twist",
+7794#8890,1,,"`are_same_cd`(""Madonna"", ""Ray of Light"", [""Drowned World/Substitute for Love"", ""Swin"", ""Ray of Light"", ""Candy Perfume Girl"", ""Skin"", ""Nothing Really Matters"", ""Sky Fils Heaven"", ""Shanti/Ashtangi"", ""Frozen"", ""The Power of Goodbye"", ""To Have and Not to Hold"", ""Little Girl"", ""Mer Girl""], ""rock"", None, None)
+`are_same_cd`(""Madonna"", ""Ray of Light"", [""Drowned World/Substitute For Love"", ""Swim"", ""Ray of Light"", ""Candy Perfume Girl"", ""Skin"", ""Nothing Really Matters"", ""Sky Fits Heaven"", ""Shanti/Ashtangi"", ""Frozen"", ""The Power of Good-Bye"", ""To Have and Not to Hold"", ""Little Star"", ""Mer Girl""], ""rock"", 1998, [""Drowned World/Substitute For Love"", ""Swim"", ""Ray of Light"", ""Candy Perfume Girl"", ""Skin"", ""Nothing Really Matters"", ""Sky Fits Heaven"", ""Shanti/Ashtangi"", ""Frozen"", ""The Power of Good-Bye"", ""To Have and Not to Hold"", ""Little Star"", ""Mer Girl""])
+YES",False,Madonna,Ray of Light,freeDB category: rock; Tracks (13): Drowned World/Substitute for Love | Swin | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fils Heaven | Shanti/Ashtangi | Frozen | The Power of Goodbye | To Have and Not to Hold | Little Girl | Mer Girl,,Madonna,Ray of Light,Genre: Pop; freeDB category: rock; Year: 1998; Tracks (13): Drowned World/Substitute For Love | Swim | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fits Heaven | Shanti/Ashtangi | Frozen | The Power of Good-Bye | To Have and Not to Hold | Little Star | Mer Girl,

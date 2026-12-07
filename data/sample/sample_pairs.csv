@@ -1,0 +1,17 @@
+id_left,brand_left,title_left,description_left,price_left,id_right,brand_right,title_right,description_right,price_right,label
+a1,Lumora,Lumora Stehlampe Nordlicht schwarz 160 cm LED dimmbar,"Stehlampe aus Metall, Farbe schwarz, Höhe 160 cm, LED 12 W, dimmbar",89.99,b1,LUMORA,"LUMORA Nordlicht LED-Stehleuchte Schwarz, Höhe: 160cm","Dimmbare Leuchte, 12W, Metall",84.50,1
+a2,Velto,Velto Trailrunner 2 Herren Laufschuh Grau Größe 43,"Laufschuh für Herren, Obermaterial Mesh, Farbe grau",119.00,b2,Velto,Velto Trailrunner 2 Men's Running Shoe grey EU 43,"Mesh upper, colour: grey, EU size 43",109.95,1
+a3,Kessler,"Kessler Wasserkocher Aqua 1,7 l Edelstahl silber","Wasserkocher, Fassungsvermögen 1,7 Liter, 2200 W, Edelstahl",39.90,b3,Kessler,Kessler Aqua Wasserkocher 1.7 L silber 2200W,"Edelstahlgehäuse, kabellos",42.00,1
+a4,Brightline,Brightline Powerbank PX20 20000 mAh USB-C weiß,"Powerbank mit 20000 mAh, USB-C PD 20 W",29.99,b4,Brightline,Brightline PX20 Power Bank 20000mAh white,USB-C Power Delivery 20 W,27.49,1
+a5,Holmgard,Holmgard Kleiderschrank Fjell eiche 100 x 200 x 58 cm,"Kleiderschrank mit 2 Türen, Breite 100 cm, Höhe 200 cm, Tiefe 58 cm",349.00,b5,Holmgard,Holmgard Fjell Drehtürenschrank Eiche-Optik B/H/T 100/200/58 cm,"2-türig, 1 Kleiderstange, 2 Einlegeböden",329.00,1
+a6,Nordwind,Nordwind Damen Softshelljacke Kira dunkelblau M,"Softshelljacke für Damen, wasserabweisend, Größe M",79.95,b6,Nordwind,Nordwind Kira Softshell Jacke Damen navy Gr. M,Wasserabweisende Damenjacke,74.90,1
+a7,Tecora,"Tecora Akku-Bohrschrauber TX18 18 V inkl. 2 Akkus 2,0 Ah","Bohrschrauber 18 V, 2 Akkus 2,0 Ah, Ladegerät, Koffer",149.00,b7,Tecora,Tecora TX18 Cordless Drill 18V with 2x 2.0Ah batteries,Charger and case included,139.00,1
+a8,Pura,Pura Feuchtigkeitscreme Hydra 50 ml,"Gesichtscreme für trockene Haut, 50 ml",12.95,b8,Pura,PURA Hydra Feuchtigkeitscreme Tiegel 50ml,Pflegende Gesichtscreme,11.49,1
+a9,Holmgard,Holmgard Kleiderschrank Fjell eiche 100 x 200 x 58 cm,"2 Türen, Breite 100 cm",349.00,b9,Holmgard,Holmgard Kleiderschrank Fjell eiche 150 x 200 x 58 cm,"3 Türen, Breite 150 cm",449.00,0
+a10,Velto,Velto Trailrunner 2 Herren Laufschuh Grau Größe 43,Farbe grau,119.00,b10,Velto,Velto Trailrunner 2 Herren Laufschuh Grau Größe 44,Farbe grau,119.00,0
+a11,Velto,Velto Trailrunner 2 Herren Laufschuh Grau Größe 43,Farbe grau,119.00,b11,Velto,Velto Trailrunner 2 Herren Laufschuh Blau Größe 43,Farbe blau,119.00,0
+a12,Brightline,Brightline Powerbank PX20 20000 mAh USB-C weiß,20000 mAh,29.99,b12,Brightline,Brightline Powerbank PX10 10000 mAh USB-C weiß,10000 mAh,19.99,0
+a13,Kessler,"Kessler Wasserkocher Aqua 1,7 l Edelstahl silber",2200 W,39.90,b13,Kessler,"Kessler Wasserkocher Aqua 1,7 l Edelstahl schwarz",2200 W,39.90,0
+a14,Pura,Pura Feuchtigkeitscreme Hydra 50 ml,Tiegel 50 ml,12.95,b14,Pura,Pura Feuchtigkeitscreme Hydra 3 x 50 ml Vorteilspack,3 Tiegel à 50 ml,32.95,0
+a15,Nordwind,Nordwind Damen Softshelljacke Kira dunkelblau M,Größe M,79.95,b15,Nordwind,Nordwind Damen Softshelljacke Kira dunkelblau L,Größe L,79.95,0
+a16,Lumora,Lumora Stehlampe Nordlicht schwarz 160 cm LED dimmbar,12 W,89.99,b16,Tecora,Tecora Akku-Bohrschrauber TX18 18 V,18 V,149.00,0

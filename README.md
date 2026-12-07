@@ -1,161 +1,143 @@
-# RoDaLi LLM Matcher and Record Transformations
+# RoDaLi – Attacker C: Robustness of LLM-based Entity Matching
 
-This repository is a first-iteration prototype for the RoDaLi Attacker C seminar
-project. It has two reusable components:
+Prototype for the RoDaLi seminar (Philipps-Universität Marburg, WiSe 2026/27).
+It evaluates an LLM as a product matcher on labelled record pairs, generates realistic
+**label-preserving** transformations of those pairs, and measures how often the
+transformations flip a correct decision into a wrong one.
 
-- `LLMMatcher` builds versioned exact-product prompts, calls an interchangeable
-  provider, strictly parses `MATCH`/`NON_MATCH`, processes batches, and writes
-  CSV or JSONL results.
-- `RecordTransformer` creates reproducible product-record variants while keeping
-  configured fields immutable and recording validation status and history.
+**Research question:** How do realistic textual transformations affect the robustness of
+LLMs in product entity matching?
 
-The code requires Python 3.11 or newer. Tests and the example are fully offline.
-No experimental performance claims are made.
+## Pipeline
 
-## Installation
+```
+labelled pairs ──► LLM matcher (baseline) ──► metrics on originals
+      │
+      └──► transformations ──► validation ──► LLM matcher ──► flip rate per transformation
+                               (label still correct?)          + manual audit sample
+```
 
-On macOS or Linux, from the repository directory:
+| Module | Purpose |
+|---|---|
+| `src/load_data.py` | Loads pair files (CSV/JSON/JSONL/PKL, gzipped too), auto-detects `title_left`/`title_right` etc., stratified sampling |
+| `src/llm_matcher.py` | Prompts (`simple`, `rule_guided`), OpenAI-compatible API client, YES/NO parsing, response cache, offline `mock` backend |
+| `src/transformations.py` | Positive edits (typo, abbreviation, word order, casing, number format, marketing noise, dropping brand/description) and negative edits; validators |
+| `src/attack_generator.py` | Applies single transformations and k-wise combinations with fixed seeds |
+| `src/evaluate.py` | Precision/recall/F1 for the match class, flip rate, error rate |
+| `src/run_experiment.py` | CLI that runs everything and writes all results |
+
+## Setup
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -e '.[dev]'
+python -m venv .venv && source .venv/bin/activate    # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+cp .env.example .env        # then put your API key/model into .env (never commit .env)
+python -m pytest -q         # 17 tests, all offline
 ```
 
-## Live LLM configuration
+Any OpenAI-compatible endpoint works: OpenAI (`https://api.openai.com/v1`), OpenRouter,
+Groq, or a free local model via Ollama (`http://localhost:11434/v1`, no key needed).
 
-Install the optional SDK and put the key in your shell environment or copy the
-safe template to an uncommitted `.env` file:
+## 1. Get the data
+
+### Option A: HPI freeDB CD dataset (music CDs)
+
+From <https://hpi.de/naumann/projects/repeatability/datasets/cd-datasets.html>, under
+"freeDB sample (9,763 CDs)", download these three files into `data/raw/cddb/`:
+`cddb.tsv` (records, not the normalized `mdedup` version), `cddb_DPL.tsv` (300 duplicate
+pairs) and `cddb_NDPL.tsv` (3,000 non-duplicate pairs). Then convert and inspect:
 
 ```bash
-python -m pip install -e '.[openai]'
-export OPENAI_API_KEY='your-key-here'
-# Alternatively: cp .env.example .env, then edit .env locally.
+python -m src.prepare_cddb --raw data/raw/cddb --out data/processed/cddb_pairs.csv
+python -m src.load_data data/processed/cddb_pairs.csv
 ```
 
-```python
-from rodali_attacker import LLMMatcher, OpenAIProvider
-
-matcher = LLMMatcher(
-    OpenAIProvider(timeout=30, max_retries=2),
-    model="gpt-4.1-mini",
-    strategy="rule_guided",  # or "simple"
-)
-result = matcher.match(record_a, record_b, pair_id="pair_001")
-print(result.prediction, result.error)
-```
-
-The SDK loads `OPENAI_API_KEY` from the environment. Provider errors are returned
-without their original message so credentials or request contents are not copied
-into logs. Temperature `0` is requested by default; pass `temperature=None` for
-models that do not support it. API/model behavior ultimately determines
-reproducibility.
-
-## Transformations
-
-```python
-from rodali_attacker import RecordTransformer
-
-transformer = RecordTransformer(
-    protected_fields={"brand", "model_number", "gtin", "sku", "size", "color",
-                      "capacity", "configuration", "package_quantity"},
-    abbreviations={"Air Force 1": "AF1"},  # evidence-backed project mapping
-)
-result = transformer.transform(record_a, "case_change", seed=42)
-candidates = transformer.generate_candidates(
-    record_a,
-    ["case_change", "punctuation_change", "char_transpose"],
-    number_of_candidates=5,
-    seed=42,
-)
-```
-
-Strategies cover character deletion/insertion/transposition/substitution,
-repeated-character removal, case, whitespace, punctuation, phrase reordering,
-controlled abbreviations, a small English/German mapping, and optional-field
-omission. Low, medium, and high intensity permit at most one, two, and three
-sequential steps respectively.
-
-Every result includes the original and transformed record, changed fields,
-parameters, seed, history, validation notes, and one of:
-
-- `SAFE`: explicit syntactic protection rules passed.
-- `REVIEW_REQUIRED`: plausible but semantic equivalence needs a person.
-- `REJECTED`: a protected/embedded critical value changed or no valid edit existed.
-
-These labels are workflow aids, not proof of semantic correctness. Review all
-research data, especially product-specific aliases and free-text transformations.
-
-## Offline demo and tests
+Add `--domain cd` to every `run_experiment` command so the prompt talks about CDs
+(Artist/Title/Details) instead of products. Example:
 
 ```bash
-python examples/end_to_end.py
-pytest
+python -m src.run_experiment --data data/processed/cddb_pairs.csv --domain cd \
+       --n-pos 100 --n-neg 100 --dry-run
 ```
 
-The demo obtains a mock baseline, generates variants, filters rejected candidates,
-matches the remaining records, prints a comparison, and writes
-`results/demo_predictions.jsonl`. It demonstrates integration only and does not
-test real LLM behavior.
+(The "Company Names" dataset on the same HPI page is for splitting company names into
+parts. It has no duplicate labels, so it cannot be used here.)
 
-Use `matcher.save_results(results, "results/predictions.jsonl")` (or `.csv`) for
-direct prediction export. Stable IDs are hashes of complete canonicalized records.
+### Option B: Billiger.de Products (product offers)
 
-## HPI CD Dataset 1 baseline
-
-Download the original CD TSV and updated DPL/NDPL pair TSVs from HPI, with
-SHA-256 verification:
+Download the Billiger.de Products benchmark from
+<https://github.com/wbsg-uni-mannheim/billiger-de-products> (or the dataset the seminar
+agrees on) into `data/raw/`. Then **inspect the file first**:
 
 ```bash
-python scripts/download_cd_dataset.py
+python -m src.load_data data/raw/<test-file>
 ```
 
-The observed source schema is `artist, category, genre, title, tracks, year, id`.
-Both pair files contain `id1, id2`; these values join to the record `id` column,
-not to row numbers. The loader rejects changed headers, duplicate record IDs,
-and unresolved pair IDs. IDs and labels are retained for evaluation but excluded
-from prompts. Empty trailing track slots are removed when `tracks` is converted
-from its pipe-delimited source value to a JSON list.
+This prints the columns and the detected mapping. If detection fails or picks the wrong
+columns, pass a `column_map` to `load_pairs` (see docstring). Start with the German
+**80 % corner-case, Seen** test set. It is the hardest one where the LLM still performs reasonably.
 
-Run a free, deterministic pipeline check on 20 duplicate and 20 non-duplicate
-pairs:
+## 2. Check the cost, then run the baseline
 
 ```bash
-rodali-cd-baseline \
-  --sample-per-class 20 \
-  --seed 42 \
-  --output results/cd_baseline_mock_20x20.csv
+python -m src.run_experiment --data data/raw/<test-file> --n-pos 100 --n-neg 100 --dry-run
+python -m src.run_experiment --data data/raw/<test-file> --backend openai \
+       --n-pos 100 --n-neg 100 --prompt rule_guided --skip-attacks \
+       --out experiments/01_baseline_rule
 ```
 
-The mock intentionally predicts `NON_MATCH` for every pair. Its metrics verify
-loading, per-pair prompting, persistence, and metric calculation only.
+Run `--prompt simple` as well to compare both prompts.
 
-After configuring `OPENAI_API_KEY`, the first real sampled experiment is:
+## 3. Run the attacks
 
 ```bash
-rodali-cd-baseline \
-  --live \
-  --model gpt-4.1-mini \
-  --sample-per-class 20 \
-  --seed 42 \
-  --output results/cd_baseline_gpt-4.1-mini_20x20.csv
+python -m src.run_experiment --data data/raw/<test-file> --backend openai \
+       --n-pos 100 --n-neg 100 --prompt rule_guided \
+       --out experiments/02_attacks_rule
+# later: --combos 2 (pairwise combinations), --variants 3 (more random variants)
 ```
 
-`--live` is the only mode that issues paid API calls. Omit
-`--sample-per-class` to evaluate all 300 positive and 3,000 negative pairs. Each
-pair is sent in its own request using `cd-benchmark-v1`. The CSV stores source
-IDs, ground truth, prediction, model, prompt version, and errors. A sibling
-`.metrics.json` stores accuracy, precision, recall, F1, false positives, false
-negatives, and failure counts. Metrics exclude failed responses and report their
-count separately.
+Baseline answers come from the cache, so you pay for each unique request only once.
 
-## Known limitations
+## Outputs (per run directory)
 
-- Identity protection is conservative lexical validation, not semantic proof.
-- Critical-token recognition covers common numbers, units, alphanumeric IDs, and
-  color terms; domain-specific variants need explicit fields and human review.
-- Abbreviation aliases are caller-supplied because they are domain dependent.
-- Concurrent batches assume the provider client supports concurrent calls; use
-  the default `max_workers=1` when uncertain.
-- Live-provider behavior and credentials are not exercised by the offline suite.
+| File | Content |
+|---|---|
+| `config.json` | All settings, model, exact prompt text, timestamps |
+| `baseline.csv` | Every original pair with label, prediction and raw answer |
+| `attacks.csv` | Every attack: original + attacked records, transform, validity, baseline vs. attacked prediction, `flipped` |
+| `attack_summary.csv` | Flip rate and error rate per transformation |
+| `audit_sample.csv` | Random valid attacks for **manual checking** that the label still holds |
+| `summary.md` | Human-readable summary for the report |
+
+## Methodology notes (read before reporting numbers)
+
+* **Metric:** P/R/F1 on the match class. The real test sets have about 1 match per 10–13
+  non-matches, so accuracy is misleading. With `--n-pos/--n-neg` the sample is balanced,
+  so precision is **not** comparable to the paper. Report which sampling you used.
+* **Flip rate** is computed only over pairs the LLM got right originally, so it measures
+  the effect of the transformation, not the baseline error.
+* **Label preservation:** positive edits never add or change numbers and never alter
+  digit tokens or short codes (sizes like `XL`). Negative edits must keep the
+  distinguishing evidence. These checks are heuristics, so fill in `audit_sample.csv`
+  by hand and report the share of valid cases.
+* **Noise:** LLM answers vary between runs (the paper reports about 1–2 F1). Repeat key runs
+  with a different `--cache` file before claiming small effects.
+* **Dev/test:** design and tune transformations on one sample (e.g. `--seed 1`). Report
+  final numbers on a different sample (`--seed 2`) or a different split.
+* **Reverse-engineering caveat (from the kick-off):** a defender can simply undo
+  rule-based obfuscation. Prefer transformations that occur in real listings.
+* `--backend mock` is a string heuristic for offline testing only. **Never report its numbers.**
+
+## Suggested iterations
+
+1. **Milestone 18.11.:** baseline (both prompts) + single transformations on ~200 pairs.
+2. Combinations (`--combos 2`), more variants, category-level analysis (clothing/furniture).
+3. Adaptive attacker: a bandit choosing transformations by observed flip rate on a dev
+   sample, compared with random choice at equal query budget on a held-out sample.
+4. LLM-generated rewrites (a second LLM rewrites offers, then they are validated) and cross-model transfer.
+
+## AI assistance
+
+Parts of this code were drafted with an AI assistant (Claude). All code must be read,
+understood and verified by the team, as required by the seminar.

@@ -1,0 +1,1212 @@
+case_id,pair_id,transform,variant,label,valid,reason,baseline_pred,attacked_pred,attacked_raw,baseline_correct,attacked_correct,flipped,original_left,original_right,attacked_left,attacked_right
+10253#10368::typo::0,10253#10368,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Enya
+Title: Shepherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | Ebudae | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | Afer Ventus | Smaointe...","Artist: Enya
+Title: Shepherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | EbudÃ¦ | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | After Ventus | Smaointe","Artist: Enya
+Title: Shepherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | Ebudae | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | Afer Ventus | Smaointe...","Artist: Enya
+Title: Sheherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | EbudÃ¦ | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | After Ventus | Smaointe"
+10253#10368::case_noise::0,10253#10368,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Enya
+Title: Shepherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | Ebudae | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | Afer Ventus | Smaointe...","Artist: Enya
+Title: Shepherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | EbudÃ¦ | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | After Ventus | Smaointe","Artist: Enya
+Title: Shepherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | Ebudae | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | Afer Ventus | Smaointe...","Artist: Enya
+Title: SHEPHERD MOONS
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | EbudÃ¦ | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | After Ventus | Smaointe"
+10253#10368::drop_description::0,10253#10368,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Enya
+Title: Shepherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | Ebudae | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | Afer Ventus | Smaointe...","Artist: Enya
+Title: Shepherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | EbudÃ¦ | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | After Ventus | Smaointe","Artist: Enya
+Title: Shepherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | Ebudae | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | Afer Ventus | Smaointe...","Artist: Enya
+Title: Shepherd Moons"
+10938#11125::typo::0,10938#11125,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)","Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)","Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)","Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Humaan Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)"
+10938#11125::word_shuffle::0,10938#11125,word_shuffle,0,1,True,ok,1,0,NO,True,False,True,"Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)","Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)","Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)","Artist: Florence Foster Jenkins
+Title: Human the Voice of The Glory (????)
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)"
+10938#11125::case_noise::0,10938#11125,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)","Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)","Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)","Artist: Florence Foster Jenkins
+Title: THE GLORY (????) OF THE HUMAN VOICE
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)"
+10938#11125::drop_description::0,10938#11125,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)","Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)","Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice
+Details: freeDB category: classical; Tracks (12): Mozart / Die ZauberflÃ¶te: Der HÃ¶lle Rache | Liadoff / Die Musikdose | McMoon / Like a Bird | Delibes / LakmÃ©: OÃ¹ va la jeune Hindoue? | McMoon / Serenata mexicano | David / La Perle du BrÃ©sil: Charmant oiseau | Bach - Pavlovich / Biassy | Johann Strauss, Jr. / Die Fledermaus: \Mein Herr Marquis\ | Valentine's Aria (Ere I leave my native land) | Jewel Song ( O heavenly jewels) | Salut, demeure chaste et pure (Emotions strange) | Final Trio (My heart is overcome with terror)","Artist: Florence Foster Jenkins
+Title: The Glory (????) of the Human Voice"
+11006#11008::typo::0,11006#11008,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Hollywood Film Classics
+Title: Hollywood Film Classics
+Details: freeDB category: classical; Tracks (11): R. Strauss: Thus Spoke Zoroaster | G. Verdi: The Force of Destiny | L. Boccherini: String Quintet op. 13 | G. Bizet: Carmen (Habanera) | G. Bizet: Carmen (Chant Des TorÃ©adors) | W.A. Mozart: The Abduction from the Seraglio | A. Ponchielle: La Gioconda | W.A. Mozart: Piano Concerto in D minor KV 466 | R. Wagner: Twilight of the Gods | G. Rossini: William Tell | M. Ravel: BolÃ©ro","Artist: Hollywood Film Classics
+Title: Disk #1
+Details: freeDB category: classical; Tracks (11): R. Strauss: Thus Spoke Zoroaster | G. Verdi: The Force of Destiny | L. Boccherini: String Quintet op. 13 | G. Bizet: Carmen (Habanera) | G. Bizet: Carmen (Chant Des TorÃ©adors) | W.A. Mozart: The Abduction from the Seraglio | A. Ponchielle: La Gioconda | W.A. Mozart: Piano Concerto in D minor KV 466 | R. Wagner: Twilight of the Gods | G. Rossini: William Tell | M. Ravel: BolÃ©ro","Artist: Hollywood Film Classics
+Title: Hollywood Film Classics
+Details: freeDB category: classical; Tracks (11): R. Strauss: Thus Spoke Zoroaster | G. Verdi: The Force of Destiny | L. Boccherini: String Quintet op. 13 | G. Bizet: Carmen (Habanera) | G. Bizet: Carmen (Chant Des TorÃ©adors) | W.A. Mozart: The Abduction from the Seraglio | A. Ponchielle: La Gioconda | W.A. Mozart: Piano Concerto in D minor KV 466 | R. Wagner: Twilight of the Gods | G. Rossini: William Tell | M. Ravel: BolÃ©ro","Artist: Hollywood Film Classics
+Title: Diks #1
+Details: freeDB category: classical; Tracks (11): R. Strauss: Thus Spoke Zoroaster | G. Verdi: The Force of Destiny | L. Boccherini: String Quintet op. 13 | G. Bizet: Carmen (Habanera) | G. Bizet: Carmen (Chant Des TorÃ©adors) | W.A. Mozart: The Abduction from the Seraglio | A. Ponchielle: La Gioconda | W.A. Mozart: Piano Concerto in D minor KV 466 | R. Wagner: Twilight of the Gods | G. Rossini: William Tell | M. Ravel: BolÃ©ro"
+11006#11008::case_noise::0,11006#11008,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Hollywood Film Classics
+Title: Hollywood Film Classics
+Details: freeDB category: classical; Tracks (11): R. Strauss: Thus Spoke Zoroaster | G. Verdi: The Force of Destiny | L. Boccherini: String Quintet op. 13 | G. Bizet: Carmen (Habanera) | G. Bizet: Carmen (Chant Des TorÃ©adors) | W.A. Mozart: The Abduction from the Seraglio | A. Ponchielle: La Gioconda | W.A. Mozart: Piano Concerto in D minor KV 466 | R. Wagner: Twilight of the Gods | G. Rossini: William Tell | M. Ravel: BolÃ©ro","Artist: Hollywood Film Classics
+Title: Disk #1
+Details: freeDB category: classical; Tracks (11): R. Strauss: Thus Spoke Zoroaster | G. Verdi: The Force of Destiny | L. Boccherini: String Quintet op. 13 | G. Bizet: Carmen (Habanera) | G. Bizet: Carmen (Chant Des TorÃ©adors) | W.A. Mozart: The Abduction from the Seraglio | A. Ponchielle: La Gioconda | W.A. Mozart: Piano Concerto in D minor KV 466 | R. Wagner: Twilight of the Gods | G. Rossini: William Tell | M. Ravel: BolÃ©ro","Artist: Hollywood Film Classics
+Title: Hollywood Film Classics
+Details: freeDB category: classical; Tracks (11): R. Strauss: Thus Spoke Zoroaster | G. Verdi: The Force of Destiny | L. Boccherini: String Quintet op. 13 | G. Bizet: Carmen (Habanera) | G. Bizet: Carmen (Chant Des TorÃ©adors) | W.A. Mozart: The Abduction from the Seraglio | A. Ponchielle: La Gioconda | W.A. Mozart: Piano Concerto in D minor KV 466 | R. Wagner: Twilight of the Gods | G. Rossini: William Tell | M. Ravel: BolÃ©ro","Artist: Hollywood Film Classics
+Title: disk #1
+Details: freeDB category: classical; Tracks (11): R. Strauss: Thus Spoke Zoroaster | G. Verdi: The Force of Destiny | L. Boccherini: String Quintet op. 13 | G. Bizet: Carmen (Habanera) | G. Bizet: Carmen (Chant Des TorÃ©adors) | W.A. Mozart: The Abduction from the Seraglio | A. Ponchielle: La Gioconda | W.A. Mozart: Piano Concerto in D minor KV 466 | R. Wagner: Twilight of the Gods | G. Rossini: William Tell | M. Ravel: BolÃ©ro"
+11006#11008::drop_description::0,11006#11008,drop_description,0,1,True,ok,0,0,NO,False,False,False,"Artist: Hollywood Film Classics
+Title: Hollywood Film Classics
+Details: freeDB category: classical; Tracks (11): R. Strauss: Thus Spoke Zoroaster | G. Verdi: The Force of Destiny | L. Boccherini: String Quintet op. 13 | G. Bizet: Carmen (Habanera) | G. Bizet: Carmen (Chant Des TorÃ©adors) | W.A. Mozart: The Abduction from the Seraglio | A. Ponchielle: La Gioconda | W.A. Mozart: Piano Concerto in D minor KV 466 | R. Wagner: Twilight of the Gods | G. Rossini: William Tell | M. Ravel: BolÃ©ro","Artist: Hollywood Film Classics
+Title: Disk #1
+Details: freeDB category: classical; Tracks (11): R. Strauss: Thus Spoke Zoroaster | G. Verdi: The Force of Destiny | L. Boccherini: String Quintet op. 13 | G. Bizet: Carmen (Habanera) | G. Bizet: Carmen (Chant Des TorÃ©adors) | W.A. Mozart: The Abduction from the Seraglio | A. Ponchielle: La Gioconda | W.A. Mozart: Piano Concerto in D minor KV 466 | R. Wagner: Twilight of the Gods | G. Rossini: William Tell | M. Ravel: BolÃ©ro","Artist: Hollywood Film Classics
+Title: Hollywood Film Classics
+Details: freeDB category: classical; Tracks (11): R. Strauss: Thus Spoke Zoroaster | G. Verdi: The Force of Destiny | L. Boccherini: String Quintet op. 13 | G. Bizet: Carmen (Habanera) | G. Bizet: Carmen (Chant Des TorÃ©adors) | W.A. Mozart: The Abduction from the Seraglio | A. Ponchielle: La Gioconda | W.A. Mozart: Piano Concerto in D minor KV 466 | R. Wagner: Twilight of the Gods | G. Rossini: William Tell | M. Ravel: BolÃ©ro","Artist: Hollywood Film Classics
+Title: Disk #1"
+1823#9257::typo::0,1823#9257,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Carlos Santana
+Title: Carlos
+Details: freeDB category: data; Tracks (12): (Da Le) Yaleo | Love Of My Life | Put You Love Lights On | Smooth | Do You Like The Way? | Maria Maria | Maria | Corazon Espinado | Whishing Is Was | El Parol | Primavera | the calling","Artist: Santana
+Title: Supernatura
+Details: Genre: Pop; freeDB category: rock; Tracks (12): Love Of My Life | Put Your Light On | (Da Le) Yaleo | Maria Maria | Migra | Wishing It Was | Do You Like The Way | Smooth | Corazon Espinado | El Farol | Africa Bamba | Primavera","Artist: Carlos Santana
+Title: Carlos
+Details: freeDB category: data; Tracks (12): (Da Le) Yaleo | Love Of My Life | Put You Love Lights On | Smooth | Do You Like The Way? | Maria Maria | Maria | Corazon Espinado | Whishing Is Was | El Parol | Primavera | the calling","Artist: Santana
+Title: Suprrnatura
+Details: Genre: Pop; freeDB category: rock; Tracks (12): Love Of My Life | Put Your Light On | (Da Le) Yaleo | Maria Maria | Migra | Wishing It Was | Do You Like The Way | Smooth | Corazon Espinado | El Farol | Africa Bamba | Primavera"
+1823#9257::case_noise::0,1823#9257,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Carlos Santana
+Title: Carlos
+Details: freeDB category: data; Tracks (12): (Da Le) Yaleo | Love Of My Life | Put You Love Lights On | Smooth | Do You Like The Way? | Maria Maria | Maria | Corazon Espinado | Whishing Is Was | El Parol | Primavera | the calling","Artist: Santana
+Title: Supernatura
+Details: Genre: Pop; freeDB category: rock; Tracks (12): Love Of My Life | Put Your Light On | (Da Le) Yaleo | Maria Maria | Migra | Wishing It Was | Do You Like The Way | Smooth | Corazon Espinado | El Farol | Africa Bamba | Primavera","Artist: Carlos Santana
+Title: Carlos
+Details: freeDB category: data; Tracks (12): (Da Le) Yaleo | Love Of My Life | Put You Love Lights On | Smooth | Do You Like The Way? | Maria Maria | Maria | Corazon Espinado | Whishing Is Was | El Parol | Primavera | the calling","Artist: Santana
+Title: SUPERNATURA
+Details: Genre: Pop; freeDB category: rock; Tracks (12): Love Of My Life | Put Your Light On | (Da Le) Yaleo | Maria Maria | Migra | Wishing It Was | Do You Like The Way | Smooth | Corazon Espinado | El Farol | Africa Bamba | Primavera"
+1823#9257::drop_description::0,1823#9257,drop_description,0,1,True,ok,0,0,NO,False,False,False,"Artist: Carlos Santana
+Title: Carlos
+Details: freeDB category: data; Tracks (12): (Da Le) Yaleo | Love Of My Life | Put You Love Lights On | Smooth | Do You Like The Way? | Maria Maria | Maria | Corazon Espinado | Whishing Is Was | El Parol | Primavera | the calling","Artist: Santana
+Title: Supernatura
+Details: Genre: Pop; freeDB category: rock; Tracks (12): Love Of My Life | Put Your Light On | (Da Le) Yaleo | Maria Maria | Migra | Wishing It Was | Do You Like The Way | Smooth | Corazon Espinado | El Farol | Africa Bamba | Primavera","Artist: Carlos Santana
+Title: Carlos
+Details: freeDB category: data; Tracks (12): (Da Le) Yaleo | Love Of My Life | Put You Love Lights On | Smooth | Do You Like The Way? | Maria Maria | Maria | Corazon Espinado | Whishing Is Was | El Parol | Primavera | the calling","Artist: Santana
+Title: Supernatura"
+1866#2530::typo::0,1866#2530,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Â¼Ã’Â¸Â®Â¿Â¤
+Title: Modern Worship Shema (Â½Â¦Â¸Â¶)
+Details: Genre: CCM (Contemporary Christian Music); freeDB category: data; Year: 2002; Tracks (12): Â³ÂªÂ¸Â¦ Ã‡Ã¢Ã‡Ã‘ ÃÃ–Ã€Ã‡ Â»Ã§Â¶Ã» | Ã‡ÃÂ´Ãƒ Ã€Â§Â¿Â¡ ÃÃ–Â´Ã” Â¹Ã›Â¿Â¡ | Â³ÂªÃ€Ã‡ Â¸Ã°Â½Ã€ Â³ÂªÃ€Ã‡ Â¼Ã’Ã€Â¯ | Â¸Ã±Â¸Â¶Â¸Â¥ Ã€ÃšÂµÃ©Â¾Ã† | Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘Ã€ÃšÂ¸Â¦ | Â¸Ã°ÂµÃ§ Â´Ã‰Â·Ã‚Â°Ãº Â¸Ã°ÂµÃ§ Â±Ã‡Â¼Â¼ | Â½Â¦Â¸Â¶ | Ã€ÂºÃ‡Ã½Â·ÃŽÂ¸Â¸ | ÂºÂ¸Â¸Â®Â¶Ã³ (Â°Ã­Ã‡Ã¼Â¿Ã¸) | ÃÃ–Ã€Ã‡ Ã€ÃšÂºÃ±Â°Â¡ Â³Â»Â·ÃÂ¿Ã | ÂºÂ¸ÃÃ‚Â¾Ã•Â¿Â¡ | Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ (Cello)","Artist: Â¼Ã’Â¸Â®Â¿Â¤
+Title: Shema
+Details: Genre: Gospel; freeDB category: folk; Tracks (12): 01-Â³ÂªÂ¸Â¦ Ã‡Ã¢Ã‡Ã‘ ÃÃ–Ã€Ã‡ Â»Ã§Â¶Ã» | 02-Ã‡ÃÂ´Ãƒ Ã€Â§Â¿Â¡ ÃÃ–Â´Ã” Â¹Ã›Â¿Â¡ | 03-Â³ÂªÃ€Ã‡ Â¸Ã°Â½Ã€ Â³ÂªÃ€Ã‡ Â¼Ã’Ã€Â¯ | 04-Â¸Ã±Â¸Â¶Â¸Â¥ Ã€ÃšÂµÃ©Â¾Ã† | 05-Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ | 06-Â¸Ã°ÂµÃ§ Â´Ã‰Â·Ã‚Â°Ãº Â¸Ã°ÂµÃ§ Â±Ã‡Â¼Â¼ | 07-Â½Â¦Â¸Â¶ | 08-Ã€ÂºÃ‡Ã½Â·ÃŽÂ¸Â¸ | 09-ÂºÂ¸Â¸Â®Â¶Ã³ | 10-ÃÃ–Ã€Ã‡ Ã€ÃšÂºÃ±Â°Â¡ Â³Â»Â·ÃÂ¿Ã | 11-ÂºÂ¸ÃÃ‚Â¾Ã•Â¿Â¡ | 12-Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ (Cello)","Artist: Â¼Ã’Â¸Â®Â¿Â¤
+Title: Modern Worship Shema (Â½Â¦Â¸Â¶)
+Details: Genre: CCM (Contemporary Christian Music); freeDB category: data; Year: 2002; Tracks (12): Â³ÂªÂ¸Â¦ Ã‡Ã¢Ã‡Ã‘ ÃÃ–Ã€Ã‡ Â»Ã§Â¶Ã» | Ã‡ÃÂ´Ãƒ Ã€Â§Â¿Â¡ ÃÃ–Â´Ã” Â¹Ã›Â¿Â¡ | Â³ÂªÃ€Ã‡ Â¸Ã°Â½Ã€ Â³ÂªÃ€Ã‡ Â¼Ã’Ã€Â¯ | Â¸Ã±Â¸Â¶Â¸Â¥ Ã€ÃšÂµÃ©Â¾Ã† | Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘Ã€ÃšÂ¸Â¦ | Â¸Ã°ÂµÃ§ Â´Ã‰Â·Ã‚Â°Ãº Â¸Ã°ÂµÃ§ Â±Ã‡Â¼Â¼ | Â½Â¦Â¸Â¶ | Ã€ÂºÃ‡Ã½Â·ÃŽÂ¸Â¸ | ÂºÂ¸Â¸Â®Â¶Ã³ (Â°Ã­Ã‡Ã¼Â¿Ã¸) | ÃÃ–Ã€Ã‡ Ã€ÃšÂºÃ±Â°Â¡ Â³Â»Â·ÃÂ¿Ã | ÂºÂ¸ÃÃ‚Â¾Ã•Â¿Â¡ | Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ (Cello)","Artist: Â¼Ã’Â¸Â®Â¿Â¤
+Title: Sheam
+Details: Genre: Gospel; freeDB category: folk; Tracks (12): 01-Â³ÂªÂ¸Â¦ Ã‡Ã¢Ã‡Ã‘ ÃÃ–Ã€Ã‡ Â»Ã§Â¶Ã» | 02-Ã‡ÃÂ´Ãƒ Ã€Â§Â¿Â¡ ÃÃ–Â´Ã” Â¹Ã›Â¿Â¡ | 03-Â³ÂªÃ€Ã‡ Â¸Ã°Â½Ã€ Â³ÂªÃ€Ã‡ Â¼Ã’Ã€Â¯ | 04-Â¸Ã±Â¸Â¶Â¸Â¥ Ã€ÃšÂµÃ©Â¾Ã† | 05-Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ | 06-Â¸Ã°ÂµÃ§ Â´Ã‰Â·Ã‚Â°Ãº Â¸Ã°ÂµÃ§ Â±Ã‡Â¼Â¼ | 07-Â½Â¦Â¸Â¶ | 08-Ã€ÂºÃ‡Ã½Â·ÃŽÂ¸Â¸ | 09-ÂºÂ¸Â¸Â®Â¶Ã³ | 10-ÃÃ–Ã€Ã‡ Ã€ÃšÂºÃ±Â°Â¡ Â³Â»Â·ÃÂ¿Ã | 11-ÂºÂ¸ÃÃ‚Â¾Ã•Â¿Â¡ | 12-Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ (Cello)"
+1866#2530::case_noise::0,1866#2530,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Â¼Ã’Â¸Â®Â¿Â¤
+Title: Modern Worship Shema (Â½Â¦Â¸Â¶)
+Details: Genre: CCM (Contemporary Christian Music); freeDB category: data; Year: 2002; Tracks (12): Â³ÂªÂ¸Â¦ Ã‡Ã¢Ã‡Ã‘ ÃÃ–Ã€Ã‡ Â»Ã§Â¶Ã» | Ã‡ÃÂ´Ãƒ Ã€Â§Â¿Â¡ ÃÃ–Â´Ã” Â¹Ã›Â¿Â¡ | Â³ÂªÃ€Ã‡ Â¸Ã°Â½Ã€ Â³ÂªÃ€Ã‡ Â¼Ã’Ã€Â¯ | Â¸Ã±Â¸Â¶Â¸Â¥ Ã€ÃšÂµÃ©Â¾Ã† | Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘Ã€ÃšÂ¸Â¦ | Â¸Ã°ÂµÃ§ Â´Ã‰Â·Ã‚Â°Ãº Â¸Ã°ÂµÃ§ Â±Ã‡Â¼Â¼ | Â½Â¦Â¸Â¶ | Ã€ÂºÃ‡Ã½Â·ÃŽÂ¸Â¸ | ÂºÂ¸Â¸Â®Â¶Ã³ (Â°Ã­Ã‡Ã¼Â¿Ã¸) | ÃÃ–Ã€Ã‡ Ã€ÃšÂºÃ±Â°Â¡ Â³Â»Â·ÃÂ¿Ã | ÂºÂ¸ÃÃ‚Â¾Ã•Â¿Â¡ | Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ (Cello)","Artist: Â¼Ã’Â¸Â®Â¿Â¤
+Title: Shema
+Details: Genre: Gospel; freeDB category: folk; Tracks (12): 01-Â³ÂªÂ¸Â¦ Ã‡Ã¢Ã‡Ã‘ ÃÃ–Ã€Ã‡ Â»Ã§Â¶Ã» | 02-Ã‡ÃÂ´Ãƒ Ã€Â§Â¿Â¡ ÃÃ–Â´Ã” Â¹Ã›Â¿Â¡ | 03-Â³ÂªÃ€Ã‡ Â¸Ã°Â½Ã€ Â³ÂªÃ€Ã‡ Â¼Ã’Ã€Â¯ | 04-Â¸Ã±Â¸Â¶Â¸Â¥ Ã€ÃšÂµÃ©Â¾Ã† | 05-Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ | 06-Â¸Ã°ÂµÃ§ Â´Ã‰Â·Ã‚Â°Ãº Â¸Ã°ÂµÃ§ Â±Ã‡Â¼Â¼ | 07-Â½Â¦Â¸Â¶ | 08-Ã€ÂºÃ‡Ã½Â·ÃŽÂ¸Â¸ | 09-ÂºÂ¸Â¸Â®Â¶Ã³ | 10-ÃÃ–Ã€Ã‡ Ã€ÃšÂºÃ±Â°Â¡ Â³Â»Â·ÃÂ¿Ã | 11-ÂºÂ¸ÃÃ‚Â¾Ã•Â¿Â¡ | 12-Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ (Cello)","Artist: Â¼Ã’Â¸Â®Â¿Â¤
+Title: Modern Worship Shema (Â½Â¦Â¸Â¶)
+Details: Genre: CCM (Contemporary Christian Music); freeDB category: data; Year: 2002; Tracks (12): Â³ÂªÂ¸Â¦ Ã‡Ã¢Ã‡Ã‘ ÃÃ–Ã€Ã‡ Â»Ã§Â¶Ã» | Ã‡ÃÂ´Ãƒ Ã€Â§Â¿Â¡ ÃÃ–Â´Ã” Â¹Ã›Â¿Â¡ | Â³ÂªÃ€Ã‡ Â¸Ã°Â½Ã€ Â³ÂªÃ€Ã‡ Â¼Ã’Ã€Â¯ | Â¸Ã±Â¸Â¶Â¸Â¥ Ã€ÃšÂµÃ©Â¾Ã† | Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘Ã€ÃšÂ¸Â¦ | Â¸Ã°ÂµÃ§ Â´Ã‰Â·Ã‚Â°Ãº Â¸Ã°ÂµÃ§ Â±Ã‡Â¼Â¼ | Â½Â¦Â¸Â¶ | Ã€ÂºÃ‡Ã½Â·ÃŽÂ¸Â¸ | ÂºÂ¸Â¸Â®Â¶Ã³ (Â°Ã­Ã‡Ã¼Â¿Ã¸) | ÃÃ–Ã€Ã‡ Ã€ÃšÂºÃ±Â°Â¡ Â³Â»Â·ÃÂ¿Ã | ÂºÂ¸ÃÃ‚Â¾Ã•Â¿Â¡ | Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ (Cello)","Artist: Â¼Ã’Â¸Â®Â¿Â¤
+Title: SHEMA
+Details: Genre: Gospel; freeDB category: folk; Tracks (12): 01-Â³ÂªÂ¸Â¦ Ã‡Ã¢Ã‡Ã‘ ÃÃ–Ã€Ã‡ Â»Ã§Â¶Ã» | 02-Ã‡ÃÂ´Ãƒ Ã€Â§Â¿Â¡ ÃÃ–Â´Ã” Â¹Ã›Â¿Â¡ | 03-Â³ÂªÃ€Ã‡ Â¸Ã°Â½Ã€ Â³ÂªÃ€Ã‡ Â¼Ã’Ã€Â¯ | 04-Â¸Ã±Â¸Â¶Â¸Â¥ Ã€ÃšÂµÃ©Â¾Ã† | 05-Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ | 06-Â¸Ã°ÂµÃ§ Â´Ã‰Â·Ã‚Â°Ãº Â¸Ã°ÂµÃ§ Â±Ã‡Â¼Â¼ | 07-Â½Â¦Â¸Â¶ | 08-Ã€ÂºÃ‡Ã½Â·ÃŽÂ¸Â¸ | 09-ÂºÂ¸Â¸Â®Â¶Ã³ | 10-ÃÃ–Ã€Ã‡ Ã€ÃšÂºÃ±Â°Â¡ Â³Â»Â·ÃÂ¿Ã | 11-ÂºÂ¸ÃÃ‚Â¾Ã•Â¿Â¡ | 12-Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ (Cello)"
+1866#2530::drop_description::0,1866#2530,drop_description,0,1,True,ok,0,0,NO,False,False,False,"Artist: Â¼Ã’Â¸Â®Â¿Â¤
+Title: Modern Worship Shema (Â½Â¦Â¸Â¶)
+Details: Genre: CCM (Contemporary Christian Music); freeDB category: data; Year: 2002; Tracks (12): Â³ÂªÂ¸Â¦ Ã‡Ã¢Ã‡Ã‘ ÃÃ–Ã€Ã‡ Â»Ã§Â¶Ã» | Ã‡ÃÂ´Ãƒ Ã€Â§Â¿Â¡ ÃÃ–Â´Ã” Â¹Ã›Â¿Â¡ | Â³ÂªÃ€Ã‡ Â¸Ã°Â½Ã€ Â³ÂªÃ€Ã‡ Â¼Ã’Ã€Â¯ | Â¸Ã±Â¸Â¶Â¸Â¥ Ã€ÃšÂµÃ©Â¾Ã† | Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘Ã€ÃšÂ¸Â¦ | Â¸Ã°ÂµÃ§ Â´Ã‰Â·Ã‚Â°Ãº Â¸Ã°ÂµÃ§ Â±Ã‡Â¼Â¼ | Â½Â¦Â¸Â¶ | Ã€ÂºÃ‡Ã½Â·ÃŽÂ¸Â¸ | ÂºÂ¸Â¸Â®Â¶Ã³ (Â°Ã­Ã‡Ã¼Â¿Ã¸) | ÃÃ–Ã€Ã‡ Ã€ÃšÂºÃ±Â°Â¡ Â³Â»Â·ÃÂ¿Ã | ÂºÂ¸ÃÃ‚Â¾Ã•Â¿Â¡ | Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ (Cello)","Artist: Â¼Ã’Â¸Â®Â¿Â¤
+Title: Shema
+Details: Genre: Gospel; freeDB category: folk; Tracks (12): 01-Â³ÂªÂ¸Â¦ Ã‡Ã¢Ã‡Ã‘ ÃÃ–Ã€Ã‡ Â»Ã§Â¶Ã» | 02-Ã‡ÃÂ´Ãƒ Ã€Â§Â¿Â¡ ÃÃ–Â´Ã” Â¹Ã›Â¿Â¡ | 03-Â³ÂªÃ€Ã‡ Â¸Ã°Â½Ã€ Â³ÂªÃ€Ã‡ Â¼Ã’Ã€Â¯ | 04-Â¸Ã±Â¸Â¶Â¸Â¥ Ã€ÃšÂµÃ©Â¾Ã† | 05-Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ | 06-Â¸Ã°ÂµÃ§ Â´Ã‰Â·Ã‚Â°Ãº Â¸Ã°ÂµÃ§ Â±Ã‡Â¼Â¼ | 07-Â½Â¦Â¸Â¶ | 08-Ã€ÂºÃ‡Ã½Â·ÃŽÂ¸Â¸ | 09-ÂºÂ¸Â¸Â®Â¶Ã³ | 10-ÃÃ–Ã€Ã‡ Ã€ÃšÂºÃ±Â°Â¡ Â³Â»Â·ÃÂ¿Ã | 11-ÂºÂ¸ÃÃ‚Â¾Ã•Â¿Â¡ | 12-Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ (Cello)","Artist: Â¼Ã’Â¸Â®Â¿Â¤
+Title: Modern Worship Shema (Â½Â¦Â¸Â¶)
+Details: Genre: CCM (Contemporary Christian Music); freeDB category: data; Year: 2002; Tracks (12): Â³ÂªÂ¸Â¦ Ã‡Ã¢Ã‡Ã‘ ÃÃ–Ã€Ã‡ Â»Ã§Â¶Ã» | Ã‡ÃÂ´Ãƒ Ã€Â§Â¿Â¡ ÃÃ–Â´Ã” Â¹Ã›Â¿Â¡ | Â³ÂªÃ€Ã‡ Â¸Ã°Â½Ã€ Â³ÂªÃ€Ã‡ Â¼Ã’Ã€Â¯ | Â¸Ã±Â¸Â¶Â¸Â¥ Ã€ÃšÂµÃ©Â¾Ã† | Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘Ã€ÃšÂ¸Â¦ | Â¸Ã°ÂµÃ§ Â´Ã‰Â·Ã‚Â°Ãº Â¸Ã°ÂµÃ§ Â±Ã‡Â¼Â¼ | Â½Â¦Â¸Â¶ | Ã€ÂºÃ‡Ã½Â·ÃŽÂ¸Â¸ | ÂºÂ¸Â¸Â®Â¶Ã³ (Â°Ã­Ã‡Ã¼Â¿Ã¸) | ÃÃ–Ã€Ã‡ Ã€ÃšÂºÃ±Â°Â¡ Â³Â»Â·ÃÂ¿Ã | ÂºÂ¸ÃÃ‚Â¾Ã•Â¿Â¡ | Â¸Â¶Ã€Â½Ã€ÃŒ Â»Ã³Ã‡Ã‘ Ã€ÃšÂ¸Â¦ (Cello)","Artist: Â¼Ã’Â¸Â®Â¿Â¤
+Title: Shema"
+2440#5443::typo::0,2440#5443,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Pop; freeDB category: folk; Year: 2003; Tracks (12): A Letra A | E Tudo Mais | Dentro Do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz Dos Olhos | Um Simples AbraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Acoustic; freeDB category: misc; Tracks (12): A Letra A | E Tudo Mais | Dentro do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz dos Olhos | Um Simples AnraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Pop; freeDB category: folk; Year: 2003; Tracks (12): A Letra A | E Tudo Mais | Dentro Do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz Dos Olhos | Um Simples AbraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: A Leta A
+Details: Genre: Acoustic; freeDB category: misc; Tracks (12): A Letra A | E Tudo Mais | Dentro do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz dos Olhos | Um Simples AnraÃ§o | TÃ£o Diferente"
+2440#5443::word_shuffle::0,2440#5443,word_shuffle,0,1,True,ok,0,0,NO,False,False,False,"Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Pop; freeDB category: folk; Year: 2003; Tracks (12): A Letra A | E Tudo Mais | Dentro Do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz Dos Olhos | Um Simples AbraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Acoustic; freeDB category: misc; Tracks (12): A Letra A | E Tudo Mais | Dentro do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz dos Olhos | Um Simples AnraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Pop; freeDB category: folk; Year: 2003; Tracks (12): A Letra A | E Tudo Mais | Dentro Do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz Dos Olhos | Um Simples AbraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: Letra A A
+Details: Genre: Acoustic; freeDB category: misc; Tracks (12): A Letra A | E Tudo Mais | Dentro do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz dos Olhos | Um Simples AnraÃ§o | TÃ£o Diferente"
+2440#5443::case_noise::0,2440#5443,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Pop; freeDB category: folk; Year: 2003; Tracks (12): A Letra A | E Tudo Mais | Dentro Do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz Dos Olhos | Um Simples AbraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Acoustic; freeDB category: misc; Tracks (12): A Letra A | E Tudo Mais | Dentro do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz dos Olhos | Um Simples AnraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Pop; freeDB category: folk; Year: 2003; Tracks (12): A Letra A | E Tudo Mais | Dentro Do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz Dos Olhos | Um Simples AbraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: a letra a
+Details: Genre: Acoustic; freeDB category: misc; Tracks (12): A Letra A | E Tudo Mais | Dentro do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz dos Olhos | Um Simples AnraÃ§o | TÃ£o Diferente"
+2440#5443::drop_description::0,2440#5443,drop_description,0,1,True,ok,0,1,YES,False,True,False,"Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Pop; freeDB category: folk; Year: 2003; Tracks (12): A Letra A | E Tudo Mais | Dentro Do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz Dos Olhos | Um Simples AbraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Acoustic; freeDB category: misc; Tracks (12): A Letra A | E Tudo Mais | Dentro do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz dos Olhos | Um Simples AnraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Pop; freeDB category: folk; Year: 2003; Tracks (12): A Letra A | E Tudo Mais | Dentro Do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz Dos Olhos | Um Simples AbraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: A Letra A"
+2707#10414::typo::0,2707#10414,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Bruce Dickinson
+Title: The Best Of Bruce Dickinson (DISC 1)
+Details: Genre: Metal; freeDB category: jazz; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing In The Hiding Bush (LIVE) | Tears Of The Dragon | The Tower | Born In '58 | Accident Of Birth | Silver Wings | Darkside Of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book Of Thel (LIVE)","Artist: Dickinson, Bruce
+Title: The Best of Bruce Dickinson
+Details: Genre: Rock; freeDB category: reggae; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing in The Hiding Bush | Tears of The Dragon | The Tower | Born in 58 | Accident of Birth | Silver Wings | Darkside of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book of Thel","Artist: Bruce Dickinson
+Title: The Best Of Bruce Dickinson (DISC 1)
+Details: Genre: Metal; freeDB category: jazz; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing In The Hiding Bush (LIVE) | Tears Of The Dragon | The Tower | Born In '58 | Accident Of Birth | Silver Wings | Darkside Of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book Of Thel (LIVE)","Artist: Dickinson, Bruce
+Title: The Best of Bruce Dicckinson
+Details: Genre: Rock; freeDB category: reggae; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing in The Hiding Bush | Tears of The Dragon | The Tower | Born in 58 | Accident of Birth | Silver Wings | Darkside of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book of Thel"
+2707#10414::word_shuffle::0,2707#10414,word_shuffle,0,1,True,ok,1,0,NO,True,False,True,"Artist: Bruce Dickinson
+Title: The Best Of Bruce Dickinson (DISC 1)
+Details: Genre: Metal; freeDB category: jazz; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing In The Hiding Bush (LIVE) | Tears Of The Dragon | The Tower | Born In '58 | Accident Of Birth | Silver Wings | Darkside Of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book Of Thel (LIVE)","Artist: Dickinson, Bruce
+Title: The Best of Bruce Dickinson
+Details: Genre: Rock; freeDB category: reggae; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing in The Hiding Bush | Tears of The Dragon | The Tower | Born in 58 | Accident of Birth | Silver Wings | Darkside of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book of Thel","Artist: Bruce Dickinson
+Title: The Best Of Bruce Dickinson (DISC 1)
+Details: Genre: Metal; freeDB category: jazz; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing In The Hiding Bush (LIVE) | Tears Of The Dragon | The Tower | Born In '58 | Accident Of Birth | Silver Wings | Darkside Of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book Of Thel (LIVE)","Artist: Dickinson, Bruce
+Title: Dickinson The Best Bruce of
+Details: Genre: Rock; freeDB category: reggae; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing in The Hiding Bush | Tears of The Dragon | The Tower | Born in 58 | Accident of Birth | Silver Wings | Darkside of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book of Thel"
+2707#10414::case_noise::0,2707#10414,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Bruce Dickinson
+Title: The Best Of Bruce Dickinson (DISC 1)
+Details: Genre: Metal; freeDB category: jazz; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing In The Hiding Bush (LIVE) | Tears Of The Dragon | The Tower | Born In '58 | Accident Of Birth | Silver Wings | Darkside Of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book Of Thel (LIVE)","Artist: Dickinson, Bruce
+Title: The Best of Bruce Dickinson
+Details: Genre: Rock; freeDB category: reggae; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing in The Hiding Bush | Tears of The Dragon | The Tower | Born in 58 | Accident of Birth | Silver Wings | Darkside of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book of Thel","Artist: Bruce Dickinson
+Title: The Best Of Bruce Dickinson (DISC 1)
+Details: Genre: Metal; freeDB category: jazz; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing In The Hiding Bush (LIVE) | Tears Of The Dragon | The Tower | Born In '58 | Accident Of Birth | Silver Wings | Darkside Of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book Of Thel (LIVE)","Artist: Dickinson, Bruce
+Title: the best of bruce dickinson
+Details: Genre: Rock; freeDB category: reggae; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing in The Hiding Bush | Tears of The Dragon | The Tower | Born in 58 | Accident of Birth | Silver Wings | Darkside of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book of Thel"
+2707#10414::drop_description::0,2707#10414,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Bruce Dickinson
+Title: The Best Of Bruce Dickinson (DISC 1)
+Details: Genre: Metal; freeDB category: jazz; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing In The Hiding Bush (LIVE) | Tears Of The Dragon | The Tower | Born In '58 | Accident Of Birth | Silver Wings | Darkside Of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book Of Thel (LIVE)","Artist: Dickinson, Bruce
+Title: The Best of Bruce Dickinson
+Details: Genre: Rock; freeDB category: reggae; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing in The Hiding Bush | Tears of The Dragon | The Tower | Born in 58 | Accident of Birth | Silver Wings | Darkside of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book of Thel","Artist: Bruce Dickinson
+Title: The Best Of Bruce Dickinson (DISC 1)
+Details: Genre: Metal; freeDB category: jazz; Year: 2001; Tracks (13): Broken | Tattooed Millionaire | Laughing In The Hiding Bush (LIVE) | Tears Of The Dragon | The Tower | Born In '58 | Accident Of Birth | Silver Wings | Darkside Of Aquarius | Chemical Wedding | Back From The Edge | Road To Hell | Book Of Thel (LIVE)","Artist: Dickinson, Bruce
+Title: The Best of Bruce Dickinson"
+2950#8135::typo::0,2950#8135,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Eros Ramazzotti
+Title: Donde Hay Musica
+Details: Genre: Ballad; freeDB category: jazz; Year: 1996; Tracks (12): Donde Hay Musica | Estrella Gemela | La Cosa Mas Bella | La Aurora | Carta Al Futuro | Yo Amare' | Este Inmenso Show | Casi Amor | Yo Sin Ti | Pero Ella | Huracan Meri | Buena Vida","Artist: EROS RAMAZZOTTI
+Title: DOVE C'E MUSICA
+Details: freeDB category: rock; Tracks (12): DOVE C'E MUSICA | STELLA GEMELLA | PIU BELLA COSA | L' AURORA | LETTERA AL FUTURO | IO AMERO | QUESTO IMMENSO SHOW | QUASI AMORE | YO SIN TI | LEI PERO | L'URAGANO MERI | BUONA VITA","Artist: Eros Ramazzotti
+Title: Donde Hay Musica
+Details: Genre: Ballad; freeDB category: jazz; Year: 1996; Tracks (12): Donde Hay Musica | Estrella Gemela | La Cosa Mas Bella | La Aurora | Carta Al Futuro | Yo Amare' | Este Inmenso Show | Casi Amor | Yo Sin Ti | Pero Ella | Huracan Meri | Buena Vida","Artist: EROS RAMAZZOTTI
+Title: DOVE C'E MUSCA
+Details: freeDB category: rock; Tracks (12): DOVE C'E MUSICA | STELLA GEMELLA | PIU BELLA COSA | L' AURORA | LETTERA AL FUTURO | IO AMERO | QUESTO IMMENSO SHOW | QUASI AMORE | YO SIN TI | LEI PERO | L'URAGANO MERI | BUONA VITA"
+2950#8135::word_shuffle::0,2950#8135,word_shuffle,0,1,True,ok,1,1,YES,True,True,False,"Artist: Eros Ramazzotti
+Title: Donde Hay Musica
+Details: Genre: Ballad; freeDB category: jazz; Year: 1996; Tracks (12): Donde Hay Musica | Estrella Gemela | La Cosa Mas Bella | La Aurora | Carta Al Futuro | Yo Amare' | Este Inmenso Show | Casi Amor | Yo Sin Ti | Pero Ella | Huracan Meri | Buena Vida","Artist: EROS RAMAZZOTTI
+Title: DOVE C'E MUSICA
+Details: freeDB category: rock; Tracks (12): DOVE C'E MUSICA | STELLA GEMELLA | PIU BELLA COSA | L' AURORA | LETTERA AL FUTURO | IO AMERO | QUESTO IMMENSO SHOW | QUASI AMORE | YO SIN TI | LEI PERO | L'URAGANO MERI | BUONA VITA","Artist: Eros Ramazzotti
+Title: Donde Hay Musica
+Details: Genre: Ballad; freeDB category: jazz; Year: 1996; Tracks (12): Donde Hay Musica | Estrella Gemela | La Cosa Mas Bella | La Aurora | Carta Al Futuro | Yo Amare' | Este Inmenso Show | Casi Amor | Yo Sin Ti | Pero Ella | Huracan Meri | Buena Vida","Artist: EROS RAMAZZOTTI
+Title: MUSICA DOVE C'E
+Details: freeDB category: rock; Tracks (12): DOVE C'E MUSICA | STELLA GEMELLA | PIU BELLA COSA | L' AURORA | LETTERA AL FUTURO | IO AMERO | QUESTO IMMENSO SHOW | QUASI AMORE | YO SIN TI | LEI PERO | L'URAGANO MERI | BUONA VITA"
+2950#8135::case_noise::0,2950#8135,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Eros Ramazzotti
+Title: Donde Hay Musica
+Details: Genre: Ballad; freeDB category: jazz; Year: 1996; Tracks (12): Donde Hay Musica | Estrella Gemela | La Cosa Mas Bella | La Aurora | Carta Al Futuro | Yo Amare' | Este Inmenso Show | Casi Amor | Yo Sin Ti | Pero Ella | Huracan Meri | Buena Vida","Artist: EROS RAMAZZOTTI
+Title: DOVE C'E MUSICA
+Details: freeDB category: rock; Tracks (12): DOVE C'E MUSICA | STELLA GEMELLA | PIU BELLA COSA | L' AURORA | LETTERA AL FUTURO | IO AMERO | QUESTO IMMENSO SHOW | QUASI AMORE | YO SIN TI | LEI PERO | L'URAGANO MERI | BUONA VITA","Artist: Eros Ramazzotti
+Title: Donde Hay Musica
+Details: Genre: Ballad; freeDB category: jazz; Year: 1996; Tracks (12): Donde Hay Musica | Estrella Gemela | La Cosa Mas Bella | La Aurora | Carta Al Futuro | Yo Amare' | Este Inmenso Show | Casi Amor | Yo Sin Ti | Pero Ella | Huracan Meri | Buena Vida","Artist: EROS RAMAZZOTTI
+Title: dove c'e musica
+Details: freeDB category: rock; Tracks (12): DOVE C'E MUSICA | STELLA GEMELLA | PIU BELLA COSA | L' AURORA | LETTERA AL FUTURO | IO AMERO | QUESTO IMMENSO SHOW | QUASI AMORE | YO SIN TI | LEI PERO | L'URAGANO MERI | BUONA VITA"
+2950#8135::drop_description::0,2950#8135,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Eros Ramazzotti
+Title: Donde Hay Musica
+Details: Genre: Ballad; freeDB category: jazz; Year: 1996; Tracks (12): Donde Hay Musica | Estrella Gemela | La Cosa Mas Bella | La Aurora | Carta Al Futuro | Yo Amare' | Este Inmenso Show | Casi Amor | Yo Sin Ti | Pero Ella | Huracan Meri | Buena Vida","Artist: EROS RAMAZZOTTI
+Title: DOVE C'E MUSICA
+Details: freeDB category: rock; Tracks (12): DOVE C'E MUSICA | STELLA GEMELLA | PIU BELLA COSA | L' AURORA | LETTERA AL FUTURO | IO AMERO | QUESTO IMMENSO SHOW | QUASI AMORE | YO SIN TI | LEI PERO | L'URAGANO MERI | BUONA VITA","Artist: Eros Ramazzotti
+Title: Donde Hay Musica
+Details: Genre: Ballad; freeDB category: jazz; Year: 1996; Tracks (12): Donde Hay Musica | Estrella Gemela | La Cosa Mas Bella | La Aurora | Carta Al Futuro | Yo Amare' | Este Inmenso Show | Casi Amor | Yo Sin Ti | Pero Ella | Huracan Meri | Buena Vida","Artist: EROS RAMAZZOTTI
+Title: DOVE C'E MUSICA"
+3086#3215::typo::0,3086#3215,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: The Drifters
+Title: Under The Boardwalk
+Details: Genre: Other; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | (If You Cry) True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For Me | Sweets For My Sweet | Saturday Night At The Movies","Artist: Greatest Hits?The Drifters
+Title: Under The Boardwalk
+Details: Genre: Oldies; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For ME | Sweets for My Sweet | Saturday Night at the Movies","Artist: The Drifters
+Title: Under The Boardwalk
+Details: Genre: Other; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | (If You Cry) True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For Me | Sweets For My Sweet | Saturday Night At The Movies","Artist: Greatest Hits?The Drifters
+Title: Undrr The Boardwalk
+Details: Genre: Oldies; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For ME | Sweets for My Sweet | Saturday Night at the Movies"
+3086#3215::word_shuffle::0,3086#3215,word_shuffle,0,1,True,ok,1,0,NO,True,False,True,"Artist: The Drifters
+Title: Under The Boardwalk
+Details: Genre: Other; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | (If You Cry) True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For Me | Sweets For My Sweet | Saturday Night At The Movies","Artist: Greatest Hits?The Drifters
+Title: Under The Boardwalk
+Details: Genre: Oldies; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For ME | Sweets for My Sweet | Saturday Night at the Movies","Artist: The Drifters
+Title: Under The Boardwalk
+Details: Genre: Other; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | (If You Cry) True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For Me | Sweets For My Sweet | Saturday Night At The Movies","Artist: Greatest Hits?The Drifters
+Title: Boardwalk Under The
+Details: Genre: Oldies; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For ME | Sweets for My Sweet | Saturday Night at the Movies"
+3086#3215::case_noise::0,3086#3215,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: The Drifters
+Title: Under The Boardwalk
+Details: Genre: Other; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | (If You Cry) True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For Me | Sweets For My Sweet | Saturday Night At The Movies","Artist: Greatest Hits?The Drifters
+Title: Under The Boardwalk
+Details: Genre: Oldies; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For ME | Sweets for My Sweet | Saturday Night at the Movies","Artist: The Drifters
+Title: Under The Boardwalk
+Details: Genre: Other; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | (If You Cry) True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For Me | Sweets For My Sweet | Saturday Night At The Movies","Artist: Greatest Hits?The Drifters
+Title: under the boardwalk
+Details: Genre: Oldies; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For ME | Sweets for My Sweet | Saturday Night at the Movies"
+3086#3215::drop_description::0,3086#3215,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: The Drifters
+Title: Under The Boardwalk
+Details: Genre: Other; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | (If You Cry) True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For Me | Sweets For My Sweet | Saturday Night At The Movies","Artist: Greatest Hits?The Drifters
+Title: Under The Boardwalk
+Details: Genre: Oldies; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For ME | Sweets for My Sweet | Saturday Night at the Movies","Artist: The Drifters
+Title: Under The Boardwalk
+Details: Genre: Other; freeDB category: jazz; Tracks (14): Under The Boardwalk | I Count The Tears | Up On The Roof | Please Stay | On Broadway | When My Little Girl Is Smiling | (If You Cry) True Love, True Love | There Goes My Baby | This Magic Moment | Some Kind Of Wonderful | Dance With Me | Save The Last Dance For Me | Sweets For My Sweet | Saturday Night At The Movies","Artist: Greatest Hits?The Drifters
+Title: Under The Boardwalk"
+3134#11531::typo::0,3134#11531,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: Metallica
+Title: Black Album
+Details: Genre: Soundtrack; freeDB category: soundtrack; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within","Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: Metallica
+Title: Black Albm
+Details: Genre: Soundtrack; freeDB category: soundtrack; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within"
+3134#11531::abbreviate::0,3134#11531,abbreviate,0,1,True,ok,1,0,NO,True,False,True,"Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: Metallica
+Title: Black Album
+Details: Genre: Soundtrack; freeDB category: soundtrack; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within","Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: Metallica
+Title: blk Album
+Details: Genre: Soundtrack; freeDB category: soundtrack; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within"
+3134#11531::case_noise::0,3134#11531,case_noise,0,1,True,ok,1,0,NO,True,False,True,"Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: Metallica
+Title: Black Album
+Details: Genre: Soundtrack; freeDB category: soundtrack; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within","Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: Metallica
+Title: BLACK ALBUM
+Details: Genre: Soundtrack; freeDB category: soundtrack; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within"
+3134#11531::drop_description::0,3134#11531,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: Metallica
+Title: Black Album
+Details: Genre: Soundtrack; freeDB category: soundtrack; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within","Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: Metallica
+Title: Black Album"
+3134#6210::typo::0,3134#6210,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: METALLICA
+Title: METALLICA
+Details: freeDB category: misc; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within","Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: METALLICA
+Title: MTEALLICA
+Details: freeDB category: misc; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within"
+3134#6210::case_noise::0,3134#6210,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: METALLICA
+Title: METALLICA
+Details: freeDB category: misc; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within","Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: METALLICA
+Title: metallica
+Details: freeDB category: misc; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within"
+3134#6210::drop_description::0,3134#6210,drop_description,0,1,True,ok,1,1,YES,True,True,False,"Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: METALLICA
+Title: METALLICA
+Details: freeDB category: misc; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through The Never | Nothing Else Matters | Of Wolf And Man | The God That Failed | My Friend Of Misery | The Struggle Within","Artist: Metallica
+Title: Metallica
+Details: Genre: Heavy Metal; freeDB category: jazz; Year: 1991; Tracks (12): Enter Sandman | Sad But True | Holier Than Thou | The Unforgiven | Wherever I May Roam | Don't Tread On Me | Through the Never | Nothing Else Matters | Of Wolf and Man | The God That Failed | My Friend of Misery | The Struggle Within","Artist: METALLICA
+Title: METALLICA"
+3475#8592::typo::0,3475#8592,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Rob Zombie
+Title: Hellbilly deluxe
+Details: freeDB category: misc; Tracks (12): Call of the Zombie | Superbeast | Dracula | Living dead girl | Perversion 99 | Demonoid Phenomenon | Spookshow baby | How to make a monster | Meet the creeper | The Ballad of Resurrection Joe | What lurks on Channel x | Return of the phantom Stranger","Artist: Rob Zombie
+Title: Hellbilly Deluxe
+Details: Genre: Metal; freeDB category: rock; Year: 1998; Tracks (13): Call Of The Zombie | Superbeast | Dragula | Living Dead Girl | Perversion 99 | Demonoid Phenomenon | Spookshow Baby | How To Make A Monster | Meet The Creeper | The Ballad Of Resurrection Joe And Rosa Whore | What Lurks on Channel X | Return Of The Phantom Stranger | The Beginning Of The End","Artist: Rob Zombie
+Title: Hellbilly deluxe
+Details: freeDB category: misc; Tracks (12): Call of the Zombie | Superbeast | Dracula | Living dead girl | Perversion 99 | Demonoid Phenomenon | Spookshow baby | How to make a monster | Meet the creeper | The Ballad of Resurrection Joe | What lurks on Channel x | Return of the phantom Stranger","Artist: Rob Zombie
+Title: Hellbily Deluxe
+Details: Genre: Metal; freeDB category: rock; Year: 1998; Tracks (13): Call Of The Zombie | Superbeast | Dragula | Living Dead Girl | Perversion 99 | Demonoid Phenomenon | Spookshow Baby | How To Make A Monster | Meet The Creeper | The Ballad Of Resurrection Joe And Rosa Whore | What Lurks on Channel X | Return Of The Phantom Stranger | The Beginning Of The End"
+3475#8592::case_noise::0,3475#8592,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Rob Zombie
+Title: Hellbilly deluxe
+Details: freeDB category: misc; Tracks (12): Call of the Zombie | Superbeast | Dracula | Living dead girl | Perversion 99 | Demonoid Phenomenon | Spookshow baby | How to make a monster | Meet the creeper | The Ballad of Resurrection Joe | What lurks on Channel x | Return of the phantom Stranger","Artist: Rob Zombie
+Title: Hellbilly Deluxe
+Details: Genre: Metal; freeDB category: rock; Year: 1998; Tracks (13): Call Of The Zombie | Superbeast | Dragula | Living Dead Girl | Perversion 99 | Demonoid Phenomenon | Spookshow Baby | How To Make A Monster | Meet The Creeper | The Ballad Of Resurrection Joe And Rosa Whore | What Lurks on Channel X | Return Of The Phantom Stranger | The Beginning Of The End","Artist: Rob Zombie
+Title: Hellbilly deluxe
+Details: freeDB category: misc; Tracks (12): Call of the Zombie | Superbeast | Dracula | Living dead girl | Perversion 99 | Demonoid Phenomenon | Spookshow baby | How to make a monster | Meet the creeper | The Ballad of Resurrection Joe | What lurks on Channel x | Return of the phantom Stranger","Artist: Rob Zombie
+Title: hellbilly deluxe
+Details: Genre: Metal; freeDB category: rock; Year: 1998; Tracks (13): Call Of The Zombie | Superbeast | Dragula | Living Dead Girl | Perversion 99 | Demonoid Phenomenon | Spookshow Baby | How To Make A Monster | Meet The Creeper | The Ballad Of Resurrection Joe And Rosa Whore | What Lurks on Channel X | Return Of The Phantom Stranger | The Beginning Of The End"
+3475#8592::drop_description::0,3475#8592,drop_description,0,1,True,ok,0,1,YES,False,True,False,"Artist: Rob Zombie
+Title: Hellbilly deluxe
+Details: freeDB category: misc; Tracks (12): Call of the Zombie | Superbeast | Dracula | Living dead girl | Perversion 99 | Demonoid Phenomenon | Spookshow baby | How to make a monster | Meet the creeper | The Ballad of Resurrection Joe | What lurks on Channel x | Return of the phantom Stranger","Artist: Rob Zombie
+Title: Hellbilly Deluxe
+Details: Genre: Metal; freeDB category: rock; Year: 1998; Tracks (13): Call Of The Zombie | Superbeast | Dragula | Living Dead Girl | Perversion 99 | Demonoid Phenomenon | Spookshow Baby | How To Make A Monster | Meet The Creeper | The Ballad Of Resurrection Joe And Rosa Whore | What Lurks on Channel X | Return Of The Phantom Stranger | The Beginning Of The End","Artist: Rob Zombie
+Title: Hellbilly deluxe
+Details: freeDB category: misc; Tracks (12): Call of the Zombie | Superbeast | Dracula | Living dead girl | Perversion 99 | Demonoid Phenomenon | Spookshow baby | How to make a monster | Meet the creeper | The Ballad of Resurrection Joe | What lurks on Channel x | Return of the phantom Stranger","Artist: Rob Zombie
+Title: Hellbilly Deluxe"
+4384#5657::typo::0,4384#5657,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Robert Miles
+Title: Dreamland
+Details: freeDB category: misc; Tracks (11): Children (Dream Version) | Fable (Message Version) | Fantasya | Landscape | In My Dreams | Princess of Light | Fable (Dream Version) | In the Dawn | Children (Original Version) | Red Zone | One & One","Artist: Robert Miles
+Title: Dreamland
+Details: Genre: Dream; freeDB category: misc; Tracks (11): Children (Dream Version) | Fable (Message Version) | Fantasya | Landscape | In My Dreams | One & One | Princess Of Light | Fable | In The Dawn | Children (Original Version) | Red Zone","Artist: Robert Miles
+Title: Dreamland
+Details: freeDB category: misc; Tracks (11): Children (Dream Version) | Fable (Message Version) | Fantasya | Landscape | In My Dreams | Princess of Light | Fable (Dream Version) | In the Dawn | Children (Original Version) | Red Zone | One & One","Artist: Robert Miles
+Title: Deramland
+Details: Genre: Dream; freeDB category: misc; Tracks (11): Children (Dream Version) | Fable (Message Version) | Fantasya | Landscape | In My Dreams | One & One | Princess Of Light | Fable | In The Dawn | Children (Original Version) | Red Zone"
+4384#5657::case_noise::0,4384#5657,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Robert Miles
+Title: Dreamland
+Details: freeDB category: misc; Tracks (11): Children (Dream Version) | Fable (Message Version) | Fantasya | Landscape | In My Dreams | Princess of Light | Fable (Dream Version) | In the Dawn | Children (Original Version) | Red Zone | One & One","Artist: Robert Miles
+Title: Dreamland
+Details: Genre: Dream; freeDB category: misc; Tracks (11): Children (Dream Version) | Fable (Message Version) | Fantasya | Landscape | In My Dreams | One & One | Princess Of Light | Fable | In The Dawn | Children (Original Version) | Red Zone","Artist: Robert Miles
+Title: Dreamland
+Details: freeDB category: misc; Tracks (11): Children (Dream Version) | Fable (Message Version) | Fantasya | Landscape | In My Dreams | Princess of Light | Fable (Dream Version) | In the Dawn | Children (Original Version) | Red Zone | One & One","Artist: Robert Miles
+Title: DREAMLAND
+Details: Genre: Dream; freeDB category: misc; Tracks (11): Children (Dream Version) | Fable (Message Version) | Fantasya | Landscape | In My Dreams | One & One | Princess Of Light | Fable | In The Dawn | Children (Original Version) | Red Zone"
+4384#5657::drop_description::0,4384#5657,drop_description,0,1,True,ok,0,0,NO,False,False,False,"Artist: Robert Miles
+Title: Dreamland
+Details: freeDB category: misc; Tracks (11): Children (Dream Version) | Fable (Message Version) | Fantasya | Landscape | In My Dreams | Princess of Light | Fable (Dream Version) | In the Dawn | Children (Original Version) | Red Zone | One & One","Artist: Robert Miles
+Title: Dreamland
+Details: Genre: Dream; freeDB category: misc; Tracks (11): Children (Dream Version) | Fable (Message Version) | Fantasya | Landscape | In My Dreams | One & One | Princess Of Light | Fable | In The Dawn | Children (Original Version) | Red Zone","Artist: Robert Miles
+Title: Dreamland
+Details: freeDB category: misc; Tracks (11): Children (Dream Version) | Fable (Message Version) | Fantasya | Landscape | In My Dreams | Princess of Light | Fable (Dream Version) | In the Dawn | Children (Original Version) | Red Zone | One & One","Artist: Robert Miles
+Title: Dreamland"
+4419#7644::typo::0,4419#7644,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Jefferson Airplane
+Title: Surrealistic Pillow
+Details: Genre: Rock; freeDB category: misc; Year: 1967; Tracks (11): She Has Funny Cars | Somebody To Love | My Best Friend | Today | Comin' Back to Me | 3/5 Of A Mile In 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover","Artist: Jefferson Airplane
+Title: Surrealistic Pillow
+Details: Genre: Psychedelic Rock; freeDB category: rock; Year: 1967; Tracks (11): She Has Funny Cars | Somebody to Love | My Best Friend | Today | Comin' Back to Me | 3/5 of a Mile in 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover","Artist: Jefferson Airplane
+Title: Surrealistic Pillow
+Details: Genre: Rock; freeDB category: misc; Year: 1967; Tracks (11): She Has Funny Cars | Somebody To Love | My Best Friend | Today | Comin' Back to Me | 3/5 Of A Mile In 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover","Artist: Jefferson Airplane
+Title: Surrwalistic Pillow
+Details: Genre: Psychedelic Rock; freeDB category: rock; Year: 1967; Tracks (11): She Has Funny Cars | Somebody to Love | My Best Friend | Today | Comin' Back to Me | 3/5 of a Mile in 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover"
+4419#7644::abbreviate::0,4419#7644,abbreviate,0,1,True,ok,1,1,YES,True,True,False,"Artist: Jefferson Airplane
+Title: Surrealistic Pillow
+Details: Genre: Rock; freeDB category: misc; Year: 1967; Tracks (11): She Has Funny Cars | Somebody To Love | My Best Friend | Today | Comin' Back to Me | 3/5 Of A Mile In 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover","Artist: Jefferson Airplane
+Title: Surrealistic Pillow
+Details: Genre: Psychedelic Rock; freeDB category: rock; Year: 1967; Tracks (11): She Has Funny Cars | Somebody to Love | My Best Friend | Today | Comin' Back to Me | 3/5 of a Mile in 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover","Artist: Jefferson Airplane
+Title: Surrealistic Pillow
+Details: Genre: Rock; freeDB category: misc; Year: 1967; Tracks (11): She Has Funny Cars | Somebody To Love | My Best Friend | Today | Comin' Back to Me | 3/5 Of A Mile In 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover","Artist: Jefferson Airplane
+Title: Surr. Pillow
+Details: Genre: Psychedelic Rock; freeDB category: rock; Year: 1967; Tracks (11): She Has Funny Cars | Somebody to Love | My Best Friend | Today | Comin' Back to Me | 3/5 of a Mile in 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover"
+4419#7644::case_noise::0,4419#7644,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Jefferson Airplane
+Title: Surrealistic Pillow
+Details: Genre: Rock; freeDB category: misc; Year: 1967; Tracks (11): She Has Funny Cars | Somebody To Love | My Best Friend | Today | Comin' Back to Me | 3/5 Of A Mile In 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover","Artist: Jefferson Airplane
+Title: Surrealistic Pillow
+Details: Genre: Psychedelic Rock; freeDB category: rock; Year: 1967; Tracks (11): She Has Funny Cars | Somebody to Love | My Best Friend | Today | Comin' Back to Me | 3/5 of a Mile in 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover","Artist: Jefferson Airplane
+Title: Surrealistic Pillow
+Details: Genre: Rock; freeDB category: misc; Year: 1967; Tracks (11): She Has Funny Cars | Somebody To Love | My Best Friend | Today | Comin' Back to Me | 3/5 Of A Mile In 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover","Artist: Jefferson Airplane
+Title: surrealistic pillow
+Details: Genre: Psychedelic Rock; freeDB category: rock; Year: 1967; Tracks (11): She Has Funny Cars | Somebody to Love | My Best Friend | Today | Comin' Back to Me | 3/5 of a Mile in 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover"
+4419#7644::drop_description::0,4419#7644,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Jefferson Airplane
+Title: Surrealistic Pillow
+Details: Genre: Rock; freeDB category: misc; Year: 1967; Tracks (11): She Has Funny Cars | Somebody To Love | My Best Friend | Today | Comin' Back to Me | 3/5 Of A Mile In 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover","Artist: Jefferson Airplane
+Title: Surrealistic Pillow
+Details: Genre: Psychedelic Rock; freeDB category: rock; Year: 1967; Tracks (11): She Has Funny Cars | Somebody to Love | My Best Friend | Today | Comin' Back to Me | 3/5 of a Mile in 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover","Artist: Jefferson Airplane
+Title: Surrealistic Pillow
+Details: Genre: Rock; freeDB category: misc; Year: 1967; Tracks (11): She Has Funny Cars | Somebody To Love | My Best Friend | Today | Comin' Back to Me | 3/5 Of A Mile In 10 Seconds | D.C.B.A.-25 | How Do You Feel | Embryonic Journey | White Rabbit | Plastic Fantastic Lover","Artist: Jefferson Airplane
+Title: Surrealistic Pillow"
+4709#4710::typo::0,4709#4710,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: globe
+Title: globe
+Details: freeDB category: misc; Tracks (12): Give You | Feel Like Dance | Gonna Be Alright | DEPARTURES (ALBUM MIX) | Regret Of The Day | Joy To The Love | SWEET PAIN (NEW VERSION) | Always Together | Precious Memories | FREEDOM (NO EDITED) | MUSIC TAKES ME HIGHER | LIGHTS OUT","Artist: globe
+Title: globe
+Details: Genre: misc; freeDB category: misc; Tracks (12): GIVE YOU | Feel Like dance | GONNA BE ALRIGHT | DEPARTURES (ALBUM MIX) | Regart of the Day | Joy to the Love | SWEET PAIN (NEW VERSION) | Always Together | Precious Memories | FREEDOM (NO EDITED) | MUSIC TAKES ME HIGHER | LIGHTS OUT","Artist: globe
+Title: globe
+Details: freeDB category: misc; Tracks (12): Give You | Feel Like Dance | Gonna Be Alright | DEPARTURES (ALBUM MIX) | Regret Of The Day | Joy To The Love | SWEET PAIN (NEW VERSION) | Always Together | Precious Memories | FREEDOM (NO EDITED) | MUSIC TAKES ME HIGHER | LIGHTS OUT","Artist: globe
+Title: gobe
+Details: Genre: misc; freeDB category: misc; Tracks (12): GIVE YOU | Feel Like dance | GONNA BE ALRIGHT | DEPARTURES (ALBUM MIX) | Regart of the Day | Joy to the Love | SWEET PAIN (NEW VERSION) | Always Together | Precious Memories | FREEDOM (NO EDITED) | MUSIC TAKES ME HIGHER | LIGHTS OUT"
+4709#4710::drop_description::0,4709#4710,drop_description,0,1,True,ok,0,0,NO,False,False,False,"Artist: globe
+Title: globe
+Details: freeDB category: misc; Tracks (12): Give You | Feel Like Dance | Gonna Be Alright | DEPARTURES (ALBUM MIX) | Regret Of The Day | Joy To The Love | SWEET PAIN (NEW VERSION) | Always Together | Precious Memories | FREEDOM (NO EDITED) | MUSIC TAKES ME HIGHER | LIGHTS OUT","Artist: globe
+Title: globe
+Details: Genre: misc; freeDB category: misc; Tracks (12): GIVE YOU | Feel Like dance | GONNA BE ALRIGHT | DEPARTURES (ALBUM MIX) | Regart of the Day | Joy to the Love | SWEET PAIN (NEW VERSION) | Always Together | Precious Memories | FREEDOM (NO EDITED) | MUSIC TAKES ME HIGHER | LIGHTS OUT","Artist: globe
+Title: globe
+Details: freeDB category: misc; Tracks (12): Give You | Feel Like Dance | Gonna Be Alright | DEPARTURES (ALBUM MIX) | Regret Of The Day | Joy To The Love | SWEET PAIN (NEW VERSION) | Always Together | Precious Memories | FREEDOM (NO EDITED) | MUSIC TAKES ME HIGHER | LIGHTS OUT","Artist: globe
+Title: globe"
+4843#8794::typo::0,4843#8794,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Alt Rock; freeDB category: misc; Year: 2001; Tracks (11): Bleed American | A Praise Chorus | The Middle | Your House | Sweetness | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown","Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Slow Rock; freeDB category: rock; Year: 2002; Tracks (12): Bleed American | Praise Chorus | The Middle | Your House | Sweetnes | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown | Splash, Turn, Twist","Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Alt Rock; freeDB category: misc; Year: 2001; Tracks (11): Bleed American | A Praise Chorus | The Middle | Your House | Sweetness | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown","Artist: Jimmy Eat World
+Title: Beed American
+Details: Genre: Slow Rock; freeDB category: rock; Year: 2002; Tracks (12): Bleed American | Praise Chorus | The Middle | Your House | Sweetnes | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown | Splash, Turn, Twist"
+4843#8794::case_noise::0,4843#8794,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Alt Rock; freeDB category: misc; Year: 2001; Tracks (11): Bleed American | A Praise Chorus | The Middle | Your House | Sweetness | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown","Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Slow Rock; freeDB category: rock; Year: 2002; Tracks (12): Bleed American | Praise Chorus | The Middle | Your House | Sweetnes | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown | Splash, Turn, Twist","Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Alt Rock; freeDB category: misc; Year: 2001; Tracks (11): Bleed American | A Praise Chorus | The Middle | Your House | Sweetness | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown","Artist: Jimmy Eat World
+Title: bleed american
+Details: Genre: Slow Rock; freeDB category: rock; Year: 2002; Tracks (12): Bleed American | Praise Chorus | The Middle | Your House | Sweetnes | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown | Splash, Turn, Twist"
+4843#8794::drop_description::0,4843#8794,drop_description,0,1,True,ok,0,0,NO,False,False,False,"Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Alt Rock; freeDB category: misc; Year: 2001; Tracks (11): Bleed American | A Praise Chorus | The Middle | Your House | Sweetness | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown","Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Slow Rock; freeDB category: rock; Year: 2002; Tracks (12): Bleed American | Praise Chorus | The Middle | Your House | Sweetnes | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown | Splash, Turn, Twist","Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Alt Rock; freeDB category: misc; Year: 2001; Tracks (11): Bleed American | A Praise Chorus | The Middle | Your House | Sweetness | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown","Artist: Jimmy Eat World
+Title: Bleed American"
+4851#7708::typo::0,4851#7708,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Toni Braxton
+Title: The Heat
+Details: freeDB category: misc; Tracks (12): He Wasn't Man Enough | The Heat | Spanish Guitar | Just Be A Man About It | Gimme Some | I'm Still Breathing | Fairy Tale | The Art Of Love | Speaking In Toungues | Maybe | You've Been Wrong | Never Just For A Ring","Artist: Toni Braxton
+Title: The Heat
+Details: freeDB category: rock; Tracks (12): He Wasn't Man Enough | The Heat | Spanish Guitar | Just Be A Man About It | Gimme Some | I'm Still Breathing | Fairy Tale | The Art Of Love | Speaking In Tongues | Maybe | You've Been Wrong | Never Just For A Ring","Artist: Toni Braxton
+Title: The Heat
+Details: freeDB category: misc; Tracks (12): He Wasn't Man Enough | The Heat | Spanish Guitar | Just Be A Man About It | Gimme Some | I'm Still Breathing | Fairy Tale | The Art Of Love | Speaking In Toungues | Maybe | You've Been Wrong | Never Just For A Ring","Artist: Toni Braxton
+Title: The Haet
+Details: freeDB category: rock; Tracks (12): He Wasn't Man Enough | The Heat | Spanish Guitar | Just Be A Man About It | Gimme Some | I'm Still Breathing | Fairy Tale | The Art Of Love | Speaking In Tongues | Maybe | You've Been Wrong | Never Just For A Ring"
+4851#7708::case_noise::0,4851#7708,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Toni Braxton
+Title: The Heat
+Details: freeDB category: misc; Tracks (12): He Wasn't Man Enough | The Heat | Spanish Guitar | Just Be A Man About It | Gimme Some | I'm Still Breathing | Fairy Tale | The Art Of Love | Speaking In Toungues | Maybe | You've Been Wrong | Never Just For A Ring","Artist: Toni Braxton
+Title: The Heat
+Details: freeDB category: rock; Tracks (12): He Wasn't Man Enough | The Heat | Spanish Guitar | Just Be A Man About It | Gimme Some | I'm Still Breathing | Fairy Tale | The Art Of Love | Speaking In Tongues | Maybe | You've Been Wrong | Never Just For A Ring","Artist: Toni Braxton
+Title: The Heat
+Details: freeDB category: misc; Tracks (12): He Wasn't Man Enough | The Heat | Spanish Guitar | Just Be A Man About It | Gimme Some | I'm Still Breathing | Fairy Tale | The Art Of Love | Speaking In Toungues | Maybe | You've Been Wrong | Never Just For A Ring","Artist: Toni Braxton
+Title: the heat
+Details: freeDB category: rock; Tracks (12): He Wasn't Man Enough | The Heat | Spanish Guitar | Just Be A Man About It | Gimme Some | I'm Still Breathing | Fairy Tale | The Art Of Love | Speaking In Tongues | Maybe | You've Been Wrong | Never Just For A Ring"
+4851#7708::drop_description::0,4851#7708,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Toni Braxton
+Title: The Heat
+Details: freeDB category: misc; Tracks (12): He Wasn't Man Enough | The Heat | Spanish Guitar | Just Be A Man About It | Gimme Some | I'm Still Breathing | Fairy Tale | The Art Of Love | Speaking In Toungues | Maybe | You've Been Wrong | Never Just For A Ring","Artist: Toni Braxton
+Title: The Heat
+Details: freeDB category: rock; Tracks (12): He Wasn't Man Enough | The Heat | Spanish Guitar | Just Be A Man About It | Gimme Some | I'm Still Breathing | Fairy Tale | The Art Of Love | Speaking In Tongues | Maybe | You've Been Wrong | Never Just For A Ring","Artist: Toni Braxton
+Title: The Heat
+Details: freeDB category: misc; Tracks (12): He Wasn't Man Enough | The Heat | Spanish Guitar | Just Be A Man About It | Gimme Some | I'm Still Breathing | Fairy Tale | The Art Of Love | Speaking In Toungues | Maybe | You've Been Wrong | Never Just For A Ring","Artist: Toni Braxton
+Title: The Heat"
+5099#11530::typo::0,5099#11530,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary
+Details: Genre: Theme Park; freeDB category: misc; Year: 1999; Tracks (12): Walt Disney | Welcome | The Haunted Mansion ...at Disneyland | The Haunted Mansion ...at Walt Disney World | The Haunted Mansion ...at Tokyo Disneyland | Phantom Manor ...at Disneyland Paris | The Genius of Paul Frees | Otherworldly Music | Three Ghostly Voices | Eery Music by Jimmy MacDonald | Radio Advertisements | Breakdown and Unload Spiels","Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary
+Details: freeDB category: soundtrack; Tracks (12): Walt Disney | Welcome | The Haunted Mansion (Disneyland) | The Haunted Mansion (Walt Disney World) | The Haunted Mansion (Tokyo Disneyland) | Phantom Manor (Disneyland Paris) | The Genius Of Paul Frees | Otherworldly Music | Three Ghostly Voices | Sound Effects | Radio Advertisements | Exit Spiels","Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary
+Details: Genre: Theme Park; freeDB category: misc; Year: 1999; Tracks (12): Walt Disney | Welcome | The Haunted Mansion ...at Disneyland | The Haunted Mansion ...at Walt Disney World | The Haunted Mansion ...at Tokyo Disneyland | Phantom Manor ...at Disneyland Paris | The Genius of Paul Frees | Otherworldly Music | Three Ghostly Voices | Eery Music by Jimmy MacDonald | Radio Advertisements | Breakdown and Unload Spiels","Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniverrsary
+Details: freeDB category: soundtrack; Tracks (12): Walt Disney | Welcome | The Haunted Mansion (Disneyland) | The Haunted Mansion (Walt Disney World) | The Haunted Mansion (Tokyo Disneyland) | Phantom Manor (Disneyland Paris) | The Genius Of Paul Frees | Otherworldly Music | Three Ghostly Voices | Sound Effects | Radio Advertisements | Exit Spiels"
+5099#11530::word_shuffle::0,5099#11530,word_shuffle,0,1,True,ok,1,1,YES,True,True,False,"Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary
+Details: Genre: Theme Park; freeDB category: misc; Year: 1999; Tracks (12): Walt Disney | Welcome | The Haunted Mansion ...at Disneyland | The Haunted Mansion ...at Walt Disney World | The Haunted Mansion ...at Tokyo Disneyland | Phantom Manor ...at Disneyland Paris | The Genius of Paul Frees | Otherworldly Music | Three Ghostly Voices | Eery Music by Jimmy MacDonald | Radio Advertisements | Breakdown and Unload Spiels","Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary
+Details: freeDB category: soundtrack; Tracks (12): Walt Disney | Welcome | The Haunted Mansion (Disneyland) | The Haunted Mansion (Walt Disney World) | The Haunted Mansion (Tokyo Disneyland) | Phantom Manor (Disneyland Paris) | The Genius Of Paul Frees | Otherworldly Music | Three Ghostly Voices | Sound Effects | Radio Advertisements | Exit Spiels","Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary
+Details: Genre: Theme Park; freeDB category: misc; Year: 1999; Tracks (12): Walt Disney | Welcome | The Haunted Mansion ...at Disneyland | The Haunted Mansion ...at Walt Disney World | The Haunted Mansion ...at Tokyo Disneyland | Phantom Manor ...at Disneyland Paris | The Genius of Paul Frees | Otherworldly Music | Three Ghostly Voices | Eery Music by Jimmy MacDonald | Radio Advertisements | Breakdown and Unload Spiels","Artist: Disneyland
+Title: The Haunted Mansion: Anniversary 30th
+Details: freeDB category: soundtrack; Tracks (12): Walt Disney | Welcome | The Haunted Mansion (Disneyland) | The Haunted Mansion (Walt Disney World) | The Haunted Mansion (Tokyo Disneyland) | Phantom Manor (Disneyland Paris) | The Genius Of Paul Frees | Otherworldly Music | Three Ghostly Voices | Sound Effects | Radio Advertisements | Exit Spiels"
+5099#11530::case_noise::0,5099#11530,case_noise,0,1,True,ok,1,0,NO,True,False,True,"Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary
+Details: Genre: Theme Park; freeDB category: misc; Year: 1999; Tracks (12): Walt Disney | Welcome | The Haunted Mansion ...at Disneyland | The Haunted Mansion ...at Walt Disney World | The Haunted Mansion ...at Tokyo Disneyland | Phantom Manor ...at Disneyland Paris | The Genius of Paul Frees | Otherworldly Music | Three Ghostly Voices | Eery Music by Jimmy MacDonald | Radio Advertisements | Breakdown and Unload Spiels","Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary
+Details: freeDB category: soundtrack; Tracks (12): Walt Disney | Welcome | The Haunted Mansion (Disneyland) | The Haunted Mansion (Walt Disney World) | The Haunted Mansion (Tokyo Disneyland) | Phantom Manor (Disneyland Paris) | The Genius Of Paul Frees | Otherworldly Music | Three Ghostly Voices | Sound Effects | Radio Advertisements | Exit Spiels","Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary
+Details: Genre: Theme Park; freeDB category: misc; Year: 1999; Tracks (12): Walt Disney | Welcome | The Haunted Mansion ...at Disneyland | The Haunted Mansion ...at Walt Disney World | The Haunted Mansion ...at Tokyo Disneyland | Phantom Manor ...at Disneyland Paris | The Genius of Paul Frees | Otherworldly Music | Three Ghostly Voices | Eery Music by Jimmy MacDonald | Radio Advertisements | Breakdown and Unload Spiels","Artist: Disneyland
+Title: the haunted mansion: 30th anniversary
+Details: freeDB category: soundtrack; Tracks (12): Walt Disney | Welcome | The Haunted Mansion (Disneyland) | The Haunted Mansion (Walt Disney World) | The Haunted Mansion (Tokyo Disneyland) | Phantom Manor (Disneyland Paris) | The Genius Of Paul Frees | Otherworldly Music | Three Ghostly Voices | Sound Effects | Radio Advertisements | Exit Spiels"
+5099#11530::drop_description::0,5099#11530,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary
+Details: Genre: Theme Park; freeDB category: misc; Year: 1999; Tracks (12): Walt Disney | Welcome | The Haunted Mansion ...at Disneyland | The Haunted Mansion ...at Walt Disney World | The Haunted Mansion ...at Tokyo Disneyland | Phantom Manor ...at Disneyland Paris | The Genius of Paul Frees | Otherworldly Music | Three Ghostly Voices | Eery Music by Jimmy MacDonald | Radio Advertisements | Breakdown and Unload Spiels","Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary
+Details: freeDB category: soundtrack; Tracks (12): Walt Disney | Welcome | The Haunted Mansion (Disneyland) | The Haunted Mansion (Walt Disney World) | The Haunted Mansion (Tokyo Disneyland) | Phantom Manor (Disneyland Paris) | The Genius Of Paul Frees | Otherworldly Music | Three Ghostly Voices | Sound Effects | Radio Advertisements | Exit Spiels","Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary
+Details: Genre: Theme Park; freeDB category: misc; Year: 1999; Tracks (12): Walt Disney | Welcome | The Haunted Mansion ...at Disneyland | The Haunted Mansion ...at Walt Disney World | The Haunted Mansion ...at Tokyo Disneyland | Phantom Manor ...at Disneyland Paris | The Genius of Paul Frees | Otherworldly Music | Three Ghostly Voices | Eery Music by Jimmy MacDonald | Radio Advertisements | Breakdown and Unload Spiels","Artist: Disneyland
+Title: The Haunted Mansion: 30th Anniversary"
+5324#7847::typo::0,5324#7847,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Tracy Chapman
+Title: Tracy Chapman
+Details: freeDB category: misc; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the LInes | Behind the wall | Baby can I hold you | Mountains o' things | She's got her ticket | Why | For my lover | If not now | For you","Artist: Tracy Chapman
+Title: Tracy Chapman
+Details: Genre: Rock; freeDB category: rock; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the lines | Behind the wall | Baby can i hold you | Mountains o' things | She's got her ticket | Why? | For my lover | If not now... | For you","Artist: Tracy Chapman
+Title: Tracy Chapman
+Details: freeDB category: misc; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the LInes | Behind the wall | Baby can I hold you | Mountains o' things | She's got her ticket | Why | For my lover | If not now | For you","Artist: Tracy Chapman
+Title: Tracy Chaman
+Details: Genre: Rock; freeDB category: rock; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the lines | Behind the wall | Baby can i hold you | Mountains o' things | She's got her ticket | Why? | For my lover | If not now... | For you"
+5324#7847::case_noise::0,5324#7847,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Tracy Chapman
+Title: Tracy Chapman
+Details: freeDB category: misc; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the LInes | Behind the wall | Baby can I hold you | Mountains o' things | She's got her ticket | Why | For my lover | If not now | For you","Artist: Tracy Chapman
+Title: Tracy Chapman
+Details: Genre: Rock; freeDB category: rock; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the lines | Behind the wall | Baby can i hold you | Mountains o' things | She's got her ticket | Why? | For my lover | If not now... | For you","Artist: Tracy Chapman
+Title: Tracy Chapman
+Details: freeDB category: misc; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the LInes | Behind the wall | Baby can I hold you | Mountains o' things | She's got her ticket | Why | For my lover | If not now | For you","Artist: Tracy Chapman
+Title: tracy chapman
+Details: Genre: Rock; freeDB category: rock; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the lines | Behind the wall | Baby can i hold you | Mountains o' things | She's got her ticket | Why? | For my lover | If not now... | For you"
+5324#7847::drop_description::0,5324#7847,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Tracy Chapman
+Title: Tracy Chapman
+Details: freeDB category: misc; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the LInes | Behind the wall | Baby can I hold you | Mountains o' things | She's got her ticket | Why | For my lover | If not now | For you","Artist: Tracy Chapman
+Title: Tracy Chapman
+Details: Genre: Rock; freeDB category: rock; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the lines | Behind the wall | Baby can i hold you | Mountains o' things | She's got her ticket | Why? | For my lover | If not now... | For you","Artist: Tracy Chapman
+Title: Tracy Chapman
+Details: freeDB category: misc; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the LInes | Behind the wall | Baby can I hold you | Mountains o' things | She's got her ticket | Why | For my lover | If not now | For you","Artist: Tracy Chapman
+Title: Tracy Chapman"
+5392#9486::typo::0,5392#9486,typo,0,1,True,ok,1,1,YES,True,True,False,"Artist: Pe. Marcelo Rossi
+Title: MÃºsicas para louvar ao Senhor
+Details: Genre: Gospel; freeDB category: misc; Year: 1998; Tracks (13): Quero mergulhar nas profundezas | Corsa | EspÃ­rito | Basta querer | Senhor, pÃµe teus Anjos aqui | MÃ£e, MÃ£e, MÃ£e | Reunidos aqui | Anjos de Deus | Quem Ã© esta que avanÃ§a como a aurora | Palmas para Jesus | A alegria (AerÃ³bica do Senhor) | Pot Pourri - Festinha para Jesus | Erguei as mÃ£os - Senhor tem muitos filhos","Artist: Padre Marcelo Rossi
+Title: musicas pra louvasr o senhor
+Details: freeDB category: country; Tracks (13): Quero mergilhar nas profundeza | Corsa | Espirito | Basta querer | Senhor, poe teus anjos aqui | MÃ£e Mae mae | reunidos aqui | anjos de deus | quem Ã© esta que avanÃ§a como a aurora | palmas para jesus | a alegria | pot pourri | erguei as mÃ£os","Artist: Pe. Marcelo Rossi
+Title: MÃºsicas para louvar ao Senhor
+Details: Genre: Gospel; freeDB category: misc; Year: 1998; Tracks (13): Quero mergulhar nas profundezas | Corsa | EspÃ­rito | Basta querer | Senhor, pÃµe teus Anjos aqui | MÃ£e, MÃ£e, MÃ£e | Reunidos aqui | Anjos de Deus | Quem Ã© esta que avanÃ§a como a aurora | Palmas para Jesus | A alegria (AerÃ³bica do Senhor) | Pot Pourri - Festinha para Jesus | Erguei as mÃ£os - Senhor tem muitos filhos","Artist: Padre Marcelo Rossi
+Title: musicas pra louvasr o senhro
+Details: freeDB category: country; Tracks (13): Quero mergilhar nas profundeza | Corsa | Espirito | Basta querer | Senhor, poe teus anjos aqui | MÃ£e Mae mae | reunidos aqui | anjos de deus | quem Ã© esta que avanÃ§a como a aurora | palmas para jesus | a alegria | pot pourri | erguei as mÃ£os"
+5392#9486::word_shuffle::0,5392#9486,word_shuffle,0,1,True,ok,1,0,NO,True,False,True,"Artist: Pe. Marcelo Rossi
+Title: MÃºsicas para louvar ao Senhor
+Details: Genre: Gospel; freeDB category: misc; Year: 1998; Tracks (13): Quero mergulhar nas profundezas | Corsa | EspÃ­rito | Basta querer | Senhor, pÃµe teus Anjos aqui | MÃ£e, MÃ£e, MÃ£e | Reunidos aqui | Anjos de Deus | Quem Ã© esta que avanÃ§a como a aurora | Palmas para Jesus | A alegria (AerÃ³bica do Senhor) | Pot Pourri - Festinha para Jesus | Erguei as mÃ£os - Senhor tem muitos filhos","Artist: Padre Marcelo Rossi
+Title: musicas pra louvasr o senhor
+Details: freeDB category: country; Tracks (13): Quero mergilhar nas profundeza | Corsa | Espirito | Basta querer | Senhor, poe teus anjos aqui | MÃ£e Mae mae | reunidos aqui | anjos de deus | quem Ã© esta que avanÃ§a como a aurora | palmas para jesus | a alegria | pot pourri | erguei as mÃ£os","Artist: Pe. Marcelo Rossi
+Title: MÃºsicas para louvar ao Senhor
+Details: Genre: Gospel; freeDB category: misc; Year: 1998; Tracks (13): Quero mergulhar nas profundezas | Corsa | EspÃ­rito | Basta querer | Senhor, pÃµe teus Anjos aqui | MÃ£e, MÃ£e, MÃ£e | Reunidos aqui | Anjos de Deus | Quem Ã© esta que avanÃ§a como a aurora | Palmas para Jesus | A alegria (AerÃ³bica do Senhor) | Pot Pourri - Festinha para Jesus | Erguei as mÃ£os - Senhor tem muitos filhos","Artist: Padre Marcelo Rossi
+Title: musicas senhor o pra louvasr
+Details: freeDB category: country; Tracks (13): Quero mergilhar nas profundeza | Corsa | Espirito | Basta querer | Senhor, poe teus anjos aqui | MÃ£e Mae mae | reunidos aqui | anjos de deus | quem Ã© esta que avanÃ§a como a aurora | palmas para jesus | a alegria | pot pourri | erguei as mÃ£os"
+5392#9486::case_noise::0,5392#9486,case_noise,0,1,True,ok,1,0,NO,True,False,True,"Artist: Pe. Marcelo Rossi
+Title: MÃºsicas para louvar ao Senhor
+Details: Genre: Gospel; freeDB category: misc; Year: 1998; Tracks (13): Quero mergulhar nas profundezas | Corsa | EspÃ­rito | Basta querer | Senhor, pÃµe teus Anjos aqui | MÃ£e, MÃ£e, MÃ£e | Reunidos aqui | Anjos de Deus | Quem Ã© esta que avanÃ§a como a aurora | Palmas para Jesus | A alegria (AerÃ³bica do Senhor) | Pot Pourri - Festinha para Jesus | Erguei as mÃ£os - Senhor tem muitos filhos","Artist: Padre Marcelo Rossi
+Title: musicas pra louvasr o senhor
+Details: freeDB category: country; Tracks (13): Quero mergilhar nas profundeza | Corsa | Espirito | Basta querer | Senhor, poe teus anjos aqui | MÃ£e Mae mae | reunidos aqui | anjos de deus | quem Ã© esta que avanÃ§a como a aurora | palmas para jesus | a alegria | pot pourri | erguei as mÃ£os","Artist: Pe. Marcelo Rossi
+Title: MÃºsicas para louvar ao Senhor
+Details: Genre: Gospel; freeDB category: misc; Year: 1998; Tracks (13): Quero mergulhar nas profundezas | Corsa | EspÃ­rito | Basta querer | Senhor, pÃµe teus Anjos aqui | MÃ£e, MÃ£e, MÃ£e | Reunidos aqui | Anjos de Deus | Quem Ã© esta que avanÃ§a como a aurora | Palmas para Jesus | A alegria (AerÃ³bica do Senhor) | Pot Pourri - Festinha para Jesus | Erguei as mÃ£os - Senhor tem muitos filhos","Artist: Padre Marcelo Rossi
+Title: MUSICAS PRA LOUVASR O SENHOR
+Details: freeDB category: country; Tracks (13): Quero mergilhar nas profundeza | Corsa | Espirito | Basta querer | Senhor, poe teus anjos aqui | MÃ£e Mae mae | reunidos aqui | anjos de deus | quem Ã© esta que avanÃ§a como a aurora | palmas para jesus | a alegria | pot pourri | erguei as mÃ£os"
+5392#9486::drop_description::0,5392#9486,drop_description,0,1,True,ok,1,1,YES,True,True,False,"Artist: Pe. Marcelo Rossi
+Title: MÃºsicas para louvar ao Senhor
+Details: Genre: Gospel; freeDB category: misc; Year: 1998; Tracks (13): Quero mergulhar nas profundezas | Corsa | EspÃ­rito | Basta querer | Senhor, pÃµe teus Anjos aqui | MÃ£e, MÃ£e, MÃ£e | Reunidos aqui | Anjos de Deus | Quem Ã© esta que avanÃ§a como a aurora | Palmas para Jesus | A alegria (AerÃ³bica do Senhor) | Pot Pourri - Festinha para Jesus | Erguei as mÃ£os - Senhor tem muitos filhos","Artist: Padre Marcelo Rossi
+Title: musicas pra louvasr o senhor
+Details: freeDB category: country; Tracks (13): Quero mergilhar nas profundeza | Corsa | Espirito | Basta querer | Senhor, poe teus anjos aqui | MÃ£e Mae mae | reunidos aqui | anjos de deus | quem Ã© esta que avanÃ§a como a aurora | palmas para jesus | a alegria | pot pourri | erguei as mÃ£os","Artist: Pe. Marcelo Rossi
+Title: MÃºsicas para louvar ao Senhor
+Details: Genre: Gospel; freeDB category: misc; Year: 1998; Tracks (13): Quero mergulhar nas profundezas | Corsa | EspÃ­rito | Basta querer | Senhor, pÃµe teus Anjos aqui | MÃ£e, MÃ£e, MÃ£e | Reunidos aqui | Anjos de Deus | Quem Ã© esta que avanÃ§a como a aurora | Palmas para Jesus | A alegria (AerÃ³bica do Senhor) | Pot Pourri - Festinha para Jesus | Erguei as mÃ£os - Senhor tem muitos filhos","Artist: Padre Marcelo Rossi
+Title: musicas pra louvasr o senhor"
+5577#8990::typo::0,5577#8990,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: AC DC
+Title: Ballbreaker
+Details: Genre: Hard Rock; freeDB category: misc; Year: 1995; Tracks (11): Hard As A Rock | Cover You In Oil | The Furor | Boogie Man | The Honey Roll | Burnin' Alive | Hail Cesar | Love Bomb | Caught With Your Pants Down | Whiskey On The Rocks | Ballbreaker","Artist: AC /DC
+Title: Ballbreaker
+Details: Genre: Rock; freeDB category: rock; Tracks (11): Hard As A Rock | Cover You in Oil | The Furor | Boogie Man | The Honey Roll | Burnin Alive | Hail Caesar | Love Bomb | Caught With Your Pants Down | Wiskey On the Rocks | Ballbreaker","Artist: AC DC
+Title: Ballbreaker
+Details: Genre: Hard Rock; freeDB category: misc; Year: 1995; Tracks (11): Hard As A Rock | Cover You In Oil | The Furor | Boogie Man | The Honey Roll | Burnin' Alive | Hail Cesar | Love Bomb | Caught With Your Pants Down | Whiskey On The Rocks | Ballbreaker","Artist: AC /DC
+Title: Ballrbeaker
+Details: Genre: Rock; freeDB category: rock; Tracks (11): Hard As A Rock | Cover You in Oil | The Furor | Boogie Man | The Honey Roll | Burnin Alive | Hail Caesar | Love Bomb | Caught With Your Pants Down | Wiskey On the Rocks | Ballbreaker"
+5577#8990::case_noise::0,5577#8990,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: AC DC
+Title: Ballbreaker
+Details: Genre: Hard Rock; freeDB category: misc; Year: 1995; Tracks (11): Hard As A Rock | Cover You In Oil | The Furor | Boogie Man | The Honey Roll | Burnin' Alive | Hail Cesar | Love Bomb | Caught With Your Pants Down | Whiskey On The Rocks | Ballbreaker","Artist: AC /DC
+Title: Ballbreaker
+Details: Genre: Rock; freeDB category: rock; Tracks (11): Hard As A Rock | Cover You in Oil | The Furor | Boogie Man | The Honey Roll | Burnin Alive | Hail Caesar | Love Bomb | Caught With Your Pants Down | Wiskey On the Rocks | Ballbreaker","Artist: AC DC
+Title: Ballbreaker
+Details: Genre: Hard Rock; freeDB category: misc; Year: 1995; Tracks (11): Hard As A Rock | Cover You In Oil | The Furor | Boogie Man | The Honey Roll | Burnin' Alive | Hail Cesar | Love Bomb | Caught With Your Pants Down | Whiskey On The Rocks | Ballbreaker","Artist: AC /DC
+Title: BALLBREAKER
+Details: Genre: Rock; freeDB category: rock; Tracks (11): Hard As A Rock | Cover You in Oil | The Furor | Boogie Man | The Honey Roll | Burnin Alive | Hail Caesar | Love Bomb | Caught With Your Pants Down | Wiskey On the Rocks | Ballbreaker"
+5577#8990::drop_description::0,5577#8990,drop_description,0,1,True,ok,1,1,YES,True,True,False,"Artist: AC DC
+Title: Ballbreaker
+Details: Genre: Hard Rock; freeDB category: misc; Year: 1995; Tracks (11): Hard As A Rock | Cover You In Oil | The Furor | Boogie Man | The Honey Roll | Burnin' Alive | Hail Cesar | Love Bomb | Caught With Your Pants Down | Whiskey On The Rocks | Ballbreaker","Artist: AC /DC
+Title: Ballbreaker
+Details: Genre: Rock; freeDB category: rock; Tracks (11): Hard As A Rock | Cover You in Oil | The Furor | Boogie Man | The Honey Roll | Burnin Alive | Hail Caesar | Love Bomb | Caught With Your Pants Down | Wiskey On the Rocks | Ballbreaker","Artist: AC DC
+Title: Ballbreaker
+Details: Genre: Hard Rock; freeDB category: misc; Year: 1995; Tracks (11): Hard As A Rock | Cover You In Oil | The Furor | Boogie Man | The Honey Roll | Burnin' Alive | Hail Cesar | Love Bomb | Caught With Your Pants Down | Whiskey On The Rocks | Ballbreaker","Artist: AC /DC
+Title: Ballbreaker"
+5921#8423::typo::0,5921#8423,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Yothu Yindi
+Title: Tribal Voice
+Details: freeDB category: misc; Year: 1992; Tracks (13): Gapu | Treaty | Dharpa | Tribal Voice | DhumDhum | Matiala | Mainstream | Yinydjapana | DjÃ¤pana | Hope | Gapirri | Beyarrmak | Treaty","Artist: Yothu Yindi
+Title: Tribal Voice
+Details: freeDB category: rock; Tracks (13): Gapu | Treaty | My Kind Of Life | Maralitja | Dhum Dhum | Tribal Voice | Dharpa | Yinydjapana | Matjala | Hope | Gapirri | Beyarrmak | Treaty","Artist: Yothu Yindi
+Title: Tribal Voice
+Details: freeDB category: misc; Year: 1992; Tracks (13): Gapu | Treaty | Dharpa | Tribal Voice | DhumDhum | Matiala | Mainstream | Yinydjapana | DjÃ¤pana | Hope | Gapirri | Beyarrmak | Treaty","Artist: Yothu Yindi
+Title: Tribal Vioce
+Details: freeDB category: rock; Tracks (13): Gapu | Treaty | My Kind Of Life | Maralitja | Dhum Dhum | Tribal Voice | Dharpa | Yinydjapana | Matjala | Hope | Gapirri | Beyarrmak | Treaty"
+5921#8423::case_noise::0,5921#8423,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Yothu Yindi
+Title: Tribal Voice
+Details: freeDB category: misc; Year: 1992; Tracks (13): Gapu | Treaty | Dharpa | Tribal Voice | DhumDhum | Matiala | Mainstream | Yinydjapana | DjÃ¤pana | Hope | Gapirri | Beyarrmak | Treaty","Artist: Yothu Yindi
+Title: Tribal Voice
+Details: freeDB category: rock; Tracks (13): Gapu | Treaty | My Kind Of Life | Maralitja | Dhum Dhum | Tribal Voice | Dharpa | Yinydjapana | Matjala | Hope | Gapirri | Beyarrmak | Treaty","Artist: Yothu Yindi
+Title: Tribal Voice
+Details: freeDB category: misc; Year: 1992; Tracks (13): Gapu | Treaty | Dharpa | Tribal Voice | DhumDhum | Matiala | Mainstream | Yinydjapana | DjÃ¤pana | Hope | Gapirri | Beyarrmak | Treaty","Artist: Yothu Yindi
+Title: TRIBAL VOICE
+Details: freeDB category: rock; Tracks (13): Gapu | Treaty | My Kind Of Life | Maralitja | Dhum Dhum | Tribal Voice | Dharpa | Yinydjapana | Matjala | Hope | Gapirri | Beyarrmak | Treaty"
+5921#8423::drop_description::0,5921#8423,drop_description,0,1,True,ok,0,0,NO,False,False,False,"Artist: Yothu Yindi
+Title: Tribal Voice
+Details: freeDB category: misc; Year: 1992; Tracks (13): Gapu | Treaty | Dharpa | Tribal Voice | DhumDhum | Matiala | Mainstream | Yinydjapana | DjÃ¤pana | Hope | Gapirri | Beyarrmak | Treaty","Artist: Yothu Yindi
+Title: Tribal Voice
+Details: freeDB category: rock; Tracks (13): Gapu | Treaty | My Kind Of Life | Maralitja | Dhum Dhum | Tribal Voice | Dharpa | Yinydjapana | Matjala | Hope | Gapirri | Beyarrmak | Treaty","Artist: Yothu Yindi
+Title: Tribal Voice
+Details: freeDB category: misc; Year: 1992; Tracks (13): Gapu | Treaty | Dharpa | Tribal Voice | DhumDhum | Matiala | Mainstream | Yinydjapana | DjÃ¤pana | Hope | Gapirri | Beyarrmak | Treaty","Artist: Yothu Yindi
+Title: Tribal Voice"
+6382#7920::typo::0,6382#7920,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (14): Open Your Eyes | Pressure | Fade | It's Been Awhile | Change | Can't Believe | Epiphany | Suffer | Safe Place | For You | Outside | Waste | Take It | (data track)","Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (14): Open Your Eyes | Press Me | Fade | ItÂ´s Been A While | Change | CanÂ´t Believe | Epphany | Suffer | Safe Place | For You | Outside | Waste | Take It | Outside (Live)","Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (14): Open Your Eyes | Pressure | Fade | It's Been Awhile | Change | Can't Believe | Epiphany | Suffer | Safe Place | For You | Outside | Waste | Take It | (data track)","Artist: Staind
+Title: Brak The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (14): Open Your Eyes | Press Me | Fade | ItÂ´s Been A While | Change | CanÂ´t Believe | Epphany | Suffer | Safe Place | For You | Outside | Waste | Take It | Outside (Live)"
+6382#7920::word_shuffle::0,6382#7920,word_shuffle,0,1,True,ok,0,0,NO,False,False,False,"Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (14): Open Your Eyes | Pressure | Fade | It's Been Awhile | Change | Can't Believe | Epiphany | Suffer | Safe Place | For You | Outside | Waste | Take It | (data track)","Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (14): Open Your Eyes | Press Me | Fade | ItÂ´s Been A While | Change | CanÂ´t Believe | Epphany | Suffer | Safe Place | For You | Outside | Waste | Take It | Outside (Live)","Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (14): Open Your Eyes | Pressure | Fade | It's Been Awhile | Change | Can't Believe | Epiphany | Suffer | Safe Place | For You | Outside | Waste | Take It | (data track)","Artist: Staind
+Title: Cycle Break The
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (14): Open Your Eyes | Press Me | Fade | ItÂ´s Been A While | Change | CanÂ´t Believe | Epphany | Suffer | Safe Place | For You | Outside | Waste | Take It | Outside (Live)"
+6382#7920::case_noise::0,6382#7920,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (14): Open Your Eyes | Pressure | Fade | It's Been Awhile | Change | Can't Believe | Epiphany | Suffer | Safe Place | For You | Outside | Waste | Take It | (data track)","Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (14): Open Your Eyes | Press Me | Fade | ItÂ´s Been A While | Change | CanÂ´t Believe | Epphany | Suffer | Safe Place | For You | Outside | Waste | Take It | Outside (Live)","Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (14): Open Your Eyes | Pressure | Fade | It's Been Awhile | Change | Can't Believe | Epiphany | Suffer | Safe Place | For You | Outside | Waste | Take It | (data track)","Artist: Staind
+Title: break the cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (14): Open Your Eyes | Press Me | Fade | ItÂ´s Been A While | Change | CanÂ´t Believe | Epphany | Suffer | Safe Place | For You | Outside | Waste | Take It | Outside (Live)"
+6382#7920::drop_description::0,6382#7920,drop_description,0,1,True,ok,0,0,NO,False,False,False,"Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (14): Open Your Eyes | Pressure | Fade | It's Been Awhile | Change | Can't Believe | Epiphany | Suffer | Safe Place | For You | Outside | Waste | Take It | (data track)","Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (14): Open Your Eyes | Press Me | Fade | ItÂ´s Been A While | Change | CanÂ´t Believe | Epphany | Suffer | Safe Place | For You | Outside | Waste | Take It | Outside (Live)","Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (14): Open Your Eyes | Pressure | Fade | It's Been Awhile | Change | Can't Believe | Epiphany | Suffer | Safe Place | For You | Outside | Waste | Take It | (data track)","Artist: Staind
+Title: Break The Cycle"
+6756#8537::typo::0,6756#8537,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Finch
+Title: What it is to Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2002; Tracks (13): New Beginnings | Letter To You | Post Script | Grey Matter | Perfection Through Silence | Awake | Without You Here | Stay With Me | Project Mayhem | Untitled | Three Simple Words | Ender | What it is to Burn","Artist: FINCH
+Title: What It Is To Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2003; Tracks (14): New Beginnings | Letters To You | Post Script | Grey Matter | Perfection Through silence | Awake | Without You Here | Stay with Me | Project Mayhem | Untitiled | Three Simple Words | Ender | What It Is to Burn | What It Is to Burn (demo version)","Artist: Finch
+Title: What it is to Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2002; Tracks (13): New Beginnings | Letter To You | Post Script | Grey Matter | Perfection Through Silence | Awake | Without You Here | Stay With Me | Project Mayhem | Untitled | Three Simple Words | Ender | What it is to Burn","Artist: FINCH
+Title: Whhat It Is To Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2003; Tracks (14): New Beginnings | Letters To You | Post Script | Grey Matter | Perfection Through silence | Awake | Without You Here | Stay with Me | Project Mayhem | Untitiled | Three Simple Words | Ender | What It Is to Burn | What It Is to Burn (demo version)"
+6756#8537::word_shuffle::0,6756#8537,word_shuffle,0,1,True,ok,0,0,NO,False,False,False,"Artist: Finch
+Title: What it is to Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2002; Tracks (13): New Beginnings | Letter To You | Post Script | Grey Matter | Perfection Through Silence | Awake | Without You Here | Stay With Me | Project Mayhem | Untitled | Three Simple Words | Ender | What it is to Burn","Artist: FINCH
+Title: What It Is To Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2003; Tracks (14): New Beginnings | Letters To You | Post Script | Grey Matter | Perfection Through silence | Awake | Without You Here | Stay with Me | Project Mayhem | Untitiled | Three Simple Words | Ender | What It Is to Burn | What It Is to Burn (demo version)","Artist: Finch
+Title: What it is to Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2002; Tracks (13): New Beginnings | Letter To You | Post Script | Grey Matter | Perfection Through Silence | Awake | Without You Here | Stay With Me | Project Mayhem | Untitled | Three Simple Words | Ender | What it is to Burn","Artist: FINCH
+Title: Burn What It To Is
+Details: Genre: Rock; freeDB category: rock; Year: 2003; Tracks (14): New Beginnings | Letters To You | Post Script | Grey Matter | Perfection Through silence | Awake | Without You Here | Stay with Me | Project Mayhem | Untitiled | Three Simple Words | Ender | What It Is to Burn | What It Is to Burn (demo version)"
+6756#8537::case_noise::0,6756#8537,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Finch
+Title: What it is to Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2002; Tracks (13): New Beginnings | Letter To You | Post Script | Grey Matter | Perfection Through Silence | Awake | Without You Here | Stay With Me | Project Mayhem | Untitled | Three Simple Words | Ender | What it is to Burn","Artist: FINCH
+Title: What It Is To Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2003; Tracks (14): New Beginnings | Letters To You | Post Script | Grey Matter | Perfection Through silence | Awake | Without You Here | Stay with Me | Project Mayhem | Untitiled | Three Simple Words | Ender | What It Is to Burn | What It Is to Burn (demo version)","Artist: Finch
+Title: What it is to Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2002; Tracks (13): New Beginnings | Letter To You | Post Script | Grey Matter | Perfection Through Silence | Awake | Without You Here | Stay With Me | Project Mayhem | Untitled | Three Simple Words | Ender | What it is to Burn","Artist: FINCH
+Title: WHAT IT IS TO BURN
+Details: Genre: Rock; freeDB category: rock; Year: 2003; Tracks (14): New Beginnings | Letters To You | Post Script | Grey Matter | Perfection Through silence | Awake | Without You Here | Stay with Me | Project Mayhem | Untitiled | Three Simple Words | Ender | What It Is to Burn | What It Is to Burn (demo version)"
+6756#8537::drop_description::0,6756#8537,drop_description,0,1,True,ok,0,1,YES,False,True,False,"Artist: Finch
+Title: What it is to Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2002; Tracks (13): New Beginnings | Letter To You | Post Script | Grey Matter | Perfection Through Silence | Awake | Without You Here | Stay With Me | Project Mayhem | Untitled | Three Simple Words | Ender | What it is to Burn","Artist: FINCH
+Title: What It Is To Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2003; Tracks (14): New Beginnings | Letters To You | Post Script | Grey Matter | Perfection Through silence | Awake | Without You Here | Stay with Me | Project Mayhem | Untitiled | Three Simple Words | Ender | What It Is to Burn | What It Is to Burn (demo version)","Artist: Finch
+Title: What it is to Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2002; Tracks (13): New Beginnings | Letter To You | Post Script | Grey Matter | Perfection Through Silence | Awake | Without You Here | Stay With Me | Project Mayhem | Untitled | Three Simple Words | Ender | What it is to Burn","Artist: FINCH
+Title: What It Is To Burn"
+6802#9063::typo::0,6802#9063,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Madonna
+Title: Ray Of Light
+Details: Genre: Alt.Rock; freeDB category: rock; Year: 1998; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray Of Light
+Details: freeDB category: rock; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray Of Light
+Details: Genre: Alt.Rock; freeDB category: rock; Year: 1998; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray Of Lght
+Details: freeDB category: rock; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl"
+6802#9063::word_shuffle::0,6802#9063,word_shuffle,0,1,True,ok,1,0,NO,True,False,True,"Artist: Madonna
+Title: Ray Of Light
+Details: Genre: Alt.Rock; freeDB category: rock; Year: 1998; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray Of Light
+Details: freeDB category: rock; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray Of Light
+Details: Genre: Alt.Rock; freeDB category: rock; Year: 1998; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Light Of Ray
+Details: freeDB category: rock; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl"
+6802#9063::case_noise::0,6802#9063,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Madonna
+Title: Ray Of Light
+Details: Genre: Alt.Rock; freeDB category: rock; Year: 1998; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray Of Light
+Details: freeDB category: rock; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray Of Light
+Details: Genre: Alt.Rock; freeDB category: rock; Year: 1998; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl","Artist: Madonna
+Title: RAY OF LIGHT
+Details: freeDB category: rock; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl"
+6802#9063::drop_description::0,6802#9063,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Madonna
+Title: Ray Of Light
+Details: Genre: Alt.Rock; freeDB category: rock; Year: 1998; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray Of Light
+Details: freeDB category: rock; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray Of Light
+Details: Genre: Alt.Rock; freeDB category: rock; Year: 1998; Tracks (13): Drowned World / Substitute For Love | Swim | Ray Of Light | Candy Perfume girl | Skin | Notting Really Matters | Sky Fits Heaven | Shanti / Ashtangi | Frozen | The Power Of Good-Bye | To Have And Not To Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray Of Light"
+6925#6926::typo::0,6925#6926,typo,0,1,True,ok,1,1,YES,True,True,False,"Artist: Def Leppard
+Title: High 'n' Dry
+Details: freeDB category: rock; Tracks (12): Let It Go | Another Hit And Run | High 'N' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (Remix) | Me & My Wine (Remix)","Artist: Def Leppard
+Title: High 'n' dry
+Details: Genre: Metal; freeDB category: rock; Year: 1981; Tracks (12): Let It Go | Another Hit And Run | High 'n' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (remix) | Me & My Wine (remix)","Artist: Def Leppard
+Title: High 'n' Dry
+Details: freeDB category: rock; Tracks (12): Let It Go | Another Hit And Run | High 'N' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (Remix) | Me & My Wine (Remix)","Artist: Def Leppard
+Title: Hih 'n' dry
+Details: Genre: Metal; freeDB category: rock; Year: 1981; Tracks (12): Let It Go | Another Hit And Run | High 'n' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (remix) | Me & My Wine (remix)"
+6925#6926::word_shuffle::0,6925#6926,word_shuffle,0,1,True,ok,1,1,YES,True,True,False,"Artist: Def Leppard
+Title: High 'n' Dry
+Details: freeDB category: rock; Tracks (12): Let It Go | Another Hit And Run | High 'N' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (Remix) | Me & My Wine (Remix)","Artist: Def Leppard
+Title: High 'n' dry
+Details: Genre: Metal; freeDB category: rock; Year: 1981; Tracks (12): Let It Go | Another Hit And Run | High 'n' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (remix) | Me & My Wine (remix)","Artist: Def Leppard
+Title: High 'n' Dry
+Details: freeDB category: rock; Tracks (12): Let It Go | Another Hit And Run | High 'N' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (Remix) | Me & My Wine (Remix)","Artist: Def Leppard
+Title: High dry 'n'
+Details: Genre: Metal; freeDB category: rock; Year: 1981; Tracks (12): Let It Go | Another Hit And Run | High 'n' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (remix) | Me & My Wine (remix)"
+6925#6926::case_noise::0,6925#6926,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Def Leppard
+Title: High 'n' Dry
+Details: freeDB category: rock; Tracks (12): Let It Go | Another Hit And Run | High 'N' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (Remix) | Me & My Wine (Remix)","Artist: Def Leppard
+Title: High 'n' dry
+Details: Genre: Metal; freeDB category: rock; Year: 1981; Tracks (12): Let It Go | Another Hit And Run | High 'n' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (remix) | Me & My Wine (remix)","Artist: Def Leppard
+Title: High 'n' Dry
+Details: freeDB category: rock; Tracks (12): Let It Go | Another Hit And Run | High 'N' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (Remix) | Me & My Wine (Remix)","Artist: Def Leppard
+Title: high 'n' dry
+Details: Genre: Metal; freeDB category: rock; Year: 1981; Tracks (12): Let It Go | Another Hit And Run | High 'n' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (remix) | Me & My Wine (remix)"
+6925#6926::drop_description::0,6925#6926,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Def Leppard
+Title: High 'n' Dry
+Details: freeDB category: rock; Tracks (12): Let It Go | Another Hit And Run | High 'N' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (Remix) | Me & My Wine (Remix)","Artist: Def Leppard
+Title: High 'n' dry
+Details: Genre: Metal; freeDB category: rock; Year: 1981; Tracks (12): Let It Go | Another Hit And Run | High 'n' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (remix) | Me & My Wine (remix)","Artist: Def Leppard
+Title: High 'n' Dry
+Details: freeDB category: rock; Tracks (12): Let It Go | Another Hit And Run | High 'N' Dry (Saturday Night) | Bringin' On The Heartbreak | Switch 625 | You Got Me Runnin' | Lady Strange | On Through The Night | Mirror, Mirror (Look Into My Eyes) | No No No | Bringin' On The Heartbreak (Remix) | Me & My Wine (Remix)","Artist: Def Leppard
+Title: High 'n' dry"
+6944#9868::typo::0,6944#9868,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Ben Harper
+Title: The will to live
+Details: freeDB category: rock; Tracks (12): Faded | Homeless child | Number three | Roses from my friend | Jah work | I want to be ready | The will to live | Ashes | Widow of a living man | Glory & consequences' | Mama's trippin' | I shall not walk alone","Artist: Ben Harper
+Title: The will to live
+Details: Genre: Blues; freeDB category: blues; Year: 1997; Tracks (12): Faded | Homeless Child | Number Three | Roses From My Friends | Jah Work | I Want To Be Ready | The Will To Live | Ashes | Widow Of A Living Man | Glory & Consequence | Mama's Trippin' | I Shall Not Walk Alone","Artist: Ben Harper
+Title: The will to live
+Details: freeDB category: rock; Tracks (12): Faded | Homeless child | Number three | Roses from my friend | Jah work | I want to be ready | The will to live | Ashes | Widow of a living man | Glory & consequences' | Mama's trippin' | I shall not walk alone","Artist: Ben Harper
+Title: The willl to live
+Details: Genre: Blues; freeDB category: blues; Year: 1997; Tracks (12): Faded | Homeless Child | Number Three | Roses From My Friends | Jah Work | I Want To Be Ready | The Will To Live | Ashes | Widow Of A Living Man | Glory & Consequence | Mama's Trippin' | I Shall Not Walk Alone"
+6944#9868::word_shuffle::0,6944#9868,word_shuffle,0,1,True,ok,1,0,NO,True,False,True,"Artist: Ben Harper
+Title: The will to live
+Details: freeDB category: rock; Tracks (12): Faded | Homeless child | Number three | Roses from my friend | Jah work | I want to be ready | The will to live | Ashes | Widow of a living man | Glory & consequences' | Mama's trippin' | I shall not walk alone","Artist: Ben Harper
+Title: The will to live
+Details: Genre: Blues; freeDB category: blues; Year: 1997; Tracks (12): Faded | Homeless Child | Number Three | Roses From My Friends | Jah Work | I Want To Be Ready | The Will To Live | Ashes | Widow Of A Living Man | Glory & Consequence | Mama's Trippin' | I Shall Not Walk Alone","Artist: Ben Harper
+Title: The will to live
+Details: freeDB category: rock; Tracks (12): Faded | Homeless child | Number three | Roses from my friend | Jah work | I want to be ready | The will to live | Ashes | Widow of a living man | Glory & consequences' | Mama's trippin' | I shall not walk alone","Artist: Ben Harper
+Title: The to live will
+Details: Genre: Blues; freeDB category: blues; Year: 1997; Tracks (12): Faded | Homeless Child | Number Three | Roses From My Friends | Jah Work | I Want To Be Ready | The Will To Live | Ashes | Widow Of A Living Man | Glory & Consequence | Mama's Trippin' | I Shall Not Walk Alone"
+6944#9868::case_noise::0,6944#9868,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Ben Harper
+Title: The will to live
+Details: freeDB category: rock; Tracks (12): Faded | Homeless child | Number three | Roses from my friend | Jah work | I want to be ready | The will to live | Ashes | Widow of a living man | Glory & consequences' | Mama's trippin' | I shall not walk alone","Artist: Ben Harper
+Title: The will to live
+Details: Genre: Blues; freeDB category: blues; Year: 1997; Tracks (12): Faded | Homeless Child | Number Three | Roses From My Friends | Jah Work | I Want To Be Ready | The Will To Live | Ashes | Widow Of A Living Man | Glory & Consequence | Mama's Trippin' | I Shall Not Walk Alone","Artist: Ben Harper
+Title: The will to live
+Details: freeDB category: rock; Tracks (12): Faded | Homeless child | Number three | Roses from my friend | Jah work | I want to be ready | The will to live | Ashes | Widow of a living man | Glory & consequences' | Mama's trippin' | I shall not walk alone","Artist: Ben Harper
+Title: the will to live
+Details: Genre: Blues; freeDB category: blues; Year: 1997; Tracks (12): Faded | Homeless Child | Number Three | Roses From My Friends | Jah Work | I Want To Be Ready | The Will To Live | Ashes | Widow Of A Living Man | Glory & Consequence | Mama's Trippin' | I Shall Not Walk Alone"
+6944#9868::drop_description::0,6944#9868,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Ben Harper
+Title: The will to live
+Details: freeDB category: rock; Tracks (12): Faded | Homeless child | Number three | Roses from my friend | Jah work | I want to be ready | The will to live | Ashes | Widow of a living man | Glory & consequences' | Mama's trippin' | I shall not walk alone","Artist: Ben Harper
+Title: The will to live
+Details: Genre: Blues; freeDB category: blues; Year: 1997; Tracks (12): Faded | Homeless Child | Number Three | Roses From My Friends | Jah Work | I Want To Be Ready | The Will To Live | Ashes | Widow Of A Living Man | Glory & Consequence | Mama's Trippin' | I Shall Not Walk Alone","Artist: Ben Harper
+Title: The will to live
+Details: freeDB category: rock; Tracks (12): Faded | Homeless child | Number three | Roses from my friend | Jah work | I want to be ready | The will to live | Ashes | Widow of a living man | Glory & consequences' | Mama's trippin' | I shall not walk alone","Artist: Ben Harper
+Title: The will to live"
+7201#8536::typo::0,7201#8536,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Metallica
+Title: Reload
+Details: freeDB category: rock; Tracks (12): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Better Than You | Slither | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude","Artist: Metallica
+Title: Reload
+Details: Genre: rock; freeDB category: rock; Tracks (11): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude | Fixxxer","Artist: Metallica
+Title: Reload
+Details: freeDB category: rock; Tracks (12): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Better Than You | Slither | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude","Artist: Metallica
+Title: Rrload
+Details: Genre: rock; freeDB category: rock; Tracks (11): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude | Fixxxer"
+7201#8536::case_noise::0,7201#8536,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Metallica
+Title: Reload
+Details: freeDB category: rock; Tracks (12): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Better Than You | Slither | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude","Artist: Metallica
+Title: Reload
+Details: Genre: rock; freeDB category: rock; Tracks (11): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude | Fixxxer","Artist: Metallica
+Title: Reload
+Details: freeDB category: rock; Tracks (12): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Better Than You | Slither | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude","Artist: Metallica
+Title: RELOAD
+Details: Genre: rock; freeDB category: rock; Tracks (11): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude | Fixxxer"
+7201#8536::drop_description::0,7201#8536,drop_description,0,1,True,ok,0,0,NO,False,False,False,"Artist: Metallica
+Title: Reload
+Details: freeDB category: rock; Tracks (12): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Better Than You | Slither | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude","Artist: Metallica
+Title: Reload
+Details: Genre: rock; freeDB category: rock; Tracks (11): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude | Fixxxer","Artist: Metallica
+Title: Reload
+Details: freeDB category: rock; Tracks (12): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Better Than You | Slither | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude","Artist: Metallica
+Title: Reload"
+7211#7614::typo::0,7211#7614,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Dream Theater
+Title: House of Blues, Chicago '97
+Details: freeDB category: rock; Tracks (10): New Millenium | Burning my Soul | Voices | Under a Glass Moon | Hollow Years | The Mirror | The Crimson Sunrise | Just Let Me Breathe | Peruvian Skies | Pull Me Under","Artist: Dream Theater
+Title: House of Blues, 11-1-97
+Details: freeDB category: rock; Tracks (11): Intro | New Millenium | Burning my soul | Voices | Under a Glass Moon | Hollow Years | Erotomania | The Crimson Sunrise | Just Let me Breathe | Peruvian Skies | Pull me Under","Artist: Dream Theater
+Title: House of Blues, Chicago '97
+Details: freeDB category: rock; Tracks (10): New Millenium | Burning my Soul | Voices | Under a Glass Moon | Hollow Years | The Mirror | The Crimson Sunrise | Just Let Me Breathe | Peruvian Skies | Pull Me Under","Artist: Dream Theater
+Title: Houes of Blues, 11-1-97
+Details: freeDB category: rock; Tracks (11): Intro | New Millenium | Burning my soul | Voices | Under a Glass Moon | Hollow Years | Erotomania | The Crimson Sunrise | Just Let me Breathe | Peruvian Skies | Pull me Under"
+7211#7614::word_shuffle::0,7211#7614,word_shuffle,0,1,True,ok,0,0,NO,False,False,False,"Artist: Dream Theater
+Title: House of Blues, Chicago '97
+Details: freeDB category: rock; Tracks (10): New Millenium | Burning my Soul | Voices | Under a Glass Moon | Hollow Years | The Mirror | The Crimson Sunrise | Just Let Me Breathe | Peruvian Skies | Pull Me Under","Artist: Dream Theater
+Title: House of Blues, 11-1-97
+Details: freeDB category: rock; Tracks (11): Intro | New Millenium | Burning my soul | Voices | Under a Glass Moon | Hollow Years | Erotomania | The Crimson Sunrise | Just Let me Breathe | Peruvian Skies | Pull me Under","Artist: Dream Theater
+Title: House of Blues, Chicago '97
+Details: freeDB category: rock; Tracks (10): New Millenium | Burning my Soul | Voices | Under a Glass Moon | Hollow Years | The Mirror | The Crimson Sunrise | Just Let Me Breathe | Peruvian Skies | Pull Me Under","Artist: Dream Theater
+Title: of 11-1-97 House Blues,
+Details: freeDB category: rock; Tracks (11): Intro | New Millenium | Burning my soul | Voices | Under a Glass Moon | Hollow Years | Erotomania | The Crimson Sunrise | Just Let me Breathe | Peruvian Skies | Pull me Under"
+7211#7614::case_noise::0,7211#7614,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Dream Theater
+Title: House of Blues, Chicago '97
+Details: freeDB category: rock; Tracks (10): New Millenium | Burning my Soul | Voices | Under a Glass Moon | Hollow Years | The Mirror | The Crimson Sunrise | Just Let Me Breathe | Peruvian Skies | Pull Me Under","Artist: Dream Theater
+Title: House of Blues, 11-1-97
+Details: freeDB category: rock; Tracks (11): Intro | New Millenium | Burning my soul | Voices | Under a Glass Moon | Hollow Years | Erotomania | The Crimson Sunrise | Just Let me Breathe | Peruvian Skies | Pull me Under","Artist: Dream Theater
+Title: House of Blues, Chicago '97
+Details: freeDB category: rock; Tracks (10): New Millenium | Burning my Soul | Voices | Under a Glass Moon | Hollow Years | The Mirror | The Crimson Sunrise | Just Let Me Breathe | Peruvian Skies | Pull Me Under","Artist: Dream Theater
+Title: HOUSE OF BLUES, 11-1-97
+Details: freeDB category: rock; Tracks (11): Intro | New Millenium | Burning my soul | Voices | Under a Glass Moon | Hollow Years | Erotomania | The Crimson Sunrise | Just Let me Breathe | Peruvian Skies | Pull me Under"
+7211#7614::drop_description::0,7211#7614,drop_description,0,1,True,ok,0,0,NO,False,False,False,"Artist: Dream Theater
+Title: House of Blues, Chicago '97
+Details: freeDB category: rock; Tracks (10): New Millenium | Burning my Soul | Voices | Under a Glass Moon | Hollow Years | The Mirror | The Crimson Sunrise | Just Let Me Breathe | Peruvian Skies | Pull Me Under","Artist: Dream Theater
+Title: House of Blues, 11-1-97
+Details: freeDB category: rock; Tracks (11): Intro | New Millenium | Burning my soul | Voices | Under a Glass Moon | Hollow Years | Erotomania | The Crimson Sunrise | Just Let me Breathe | Peruvian Skies | Pull me Under","Artist: Dream Theater
+Title: House of Blues, Chicago '97
+Details: freeDB category: rock; Tracks (10): New Millenium | Burning my Soul | Voices | Under a Glass Moon | Hollow Years | The Mirror | The Crimson Sunrise | Just Let Me Breathe | Peruvian Skies | Pull Me Under","Artist: Dream Theater
+Title: House of Blues, 11-1-97"
+7525#8995::typo::0,7525#8995,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Garbage
+Title: Version 2.0
+Details: Genre: Alt. Rock; freeDB category: rock; Tracks (12): Temptation Waits | I Think I'm Paranoid | When I Grow Up | Medication | Special | Hammering in My Head | Push It | The Trick Is To Keep Breathing | Dumb | Sleep Together | Wicked Ways | You Look So Fine","Artist: Garbage
+Title: Version 2.0
+Details: freeDB category: rock; Tracks (12): Temptation | I think I'm paranoid | When I grow up | Medication | Special | Hammering in my head | Push it | The trick is to keep breathing | Dumb | Sleep together | Wicked ways | You look so fine","Artist: Garbage
+Title: Version 2.0
+Details: Genre: Alt. Rock; freeDB category: rock; Tracks (12): Temptation Waits | I Think I'm Paranoid | When I Grow Up | Medication | Special | Hammering in My Head | Push It | The Trick Is To Keep Breathing | Dumb | Sleep Together | Wicked Ways | You Look So Fine","Artist: Garbage
+Title: Vrsion 2.0
+Details: freeDB category: rock; Tracks (12): Temptation | I think I'm paranoid | When I grow up | Medication | Special | Hammering in my head | Push it | The trick is to keep breathing | Dumb | Sleep together | Wicked ways | You look so fine"
+7525#8995::abbreviate::0,7525#8995,abbreviate,0,1,True,ok,1,1,YES,True,True,False,"Artist: Garbage
+Title: Version 2.0
+Details: Genre: Alt. Rock; freeDB category: rock; Tracks (12): Temptation Waits | I Think I'm Paranoid | When I Grow Up | Medication | Special | Hammering in My Head | Push It | The Trick Is To Keep Breathing | Dumb | Sleep Together | Wicked Ways | You Look So Fine","Artist: Garbage
+Title: Version 2.0
+Details: freeDB category: rock; Tracks (12): Temptation | I think I'm paranoid | When I grow up | Medication | Special | Hammering in my head | Push it | The trick is to keep breathing | Dumb | Sleep together | Wicked ways | You look so fine","Artist: Garbage
+Title: Version 2.0
+Details: Genre: Alt. Rock; freeDB category: rock; Tracks (12): Temptation Waits | I Think I'm Paranoid | When I Grow Up | Medication | Special | Hammering in My Head | Push It | The Trick Is To Keep Breathing | Dumb | Sleep Together | Wicked Ways | You Look So Fine","Artist: Garbage
+Title: ver. 2.0
+Details: freeDB category: rock; Tracks (12): Temptation | I think I'm paranoid | When I grow up | Medication | Special | Hammering in my head | Push it | The trick is to keep breathing | Dumb | Sleep together | Wicked ways | You look so fine"
+7525#8995::case_noise::0,7525#8995,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Garbage
+Title: Version 2.0
+Details: Genre: Alt. Rock; freeDB category: rock; Tracks (12): Temptation Waits | I Think I'm Paranoid | When I Grow Up | Medication | Special | Hammering in My Head | Push It | The Trick Is To Keep Breathing | Dumb | Sleep Together | Wicked Ways | You Look So Fine","Artist: Garbage
+Title: Version 2.0
+Details: freeDB category: rock; Tracks (12): Temptation | I think I'm paranoid | When I grow up | Medication | Special | Hammering in my head | Push it | The trick is to keep breathing | Dumb | Sleep together | Wicked ways | You look so fine","Artist: Garbage
+Title: Version 2.0
+Details: Genre: Alt. Rock; freeDB category: rock; Tracks (12): Temptation Waits | I Think I'm Paranoid | When I Grow Up | Medication | Special | Hammering in My Head | Push It | The Trick Is To Keep Breathing | Dumb | Sleep Together | Wicked Ways | You Look So Fine","Artist: Garbage
+Title: version 2.0
+Details: freeDB category: rock; Tracks (12): Temptation | I think I'm paranoid | When I grow up | Medication | Special | Hammering in my head | Push it | The trick is to keep breathing | Dumb | Sleep together | Wicked ways | You look so fine"
+7525#8995::drop_description::0,7525#8995,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Garbage
+Title: Version 2.0
+Details: Genre: Alt. Rock; freeDB category: rock; Tracks (12): Temptation Waits | I Think I'm Paranoid | When I Grow Up | Medication | Special | Hammering in My Head | Push It | The Trick Is To Keep Breathing | Dumb | Sleep Together | Wicked Ways | You Look So Fine","Artist: Garbage
+Title: Version 2.0
+Details: freeDB category: rock; Tracks (12): Temptation | I think I'm paranoid | When I grow up | Medication | Special | Hammering in my head | Push it | The trick is to keep breathing | Dumb | Sleep together | Wicked ways | You look so fine","Artist: Garbage
+Title: Version 2.0
+Details: Genre: Alt. Rock; freeDB category: rock; Tracks (12): Temptation Waits | I Think I'm Paranoid | When I Grow Up | Medication | Special | Hammering in My Head | Push It | The Trick Is To Keep Breathing | Dumb | Sleep Together | Wicked Ways | You Look So Fine","Artist: Garbage
+Title: Version 2.0"
+7581#10320::typo::0,7581#10320,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Marilyn Manson
+Title: Portrait of an american family
+Details: Genre: Rock; freeDB category: rock; Year: 1993; Tracks (13): Prelude (The family trip) | Cake and sodomy | Lunchbox | Organ Grinder | Cyclops | Dope hat | Get your gunn | Wrapped in plastic | Dogma | Sweet tooth | Snake eyes and sissies | My monkey | Misery machine","Artist: Marilyn Manson
+Title: Portrait Of An American Family [MVCP-14]
+Details: Genre: Vocal; freeDB category: newage; Year: 1996; Tracks (13): Prelude (The Family Trip) | Cake And Sodomy | Lunchbox | Organ Grinder | Cyclops | Dope Hat | Get Your Gunn | Wrapped In Plastic | Dogma | Sweet Tooth | Snake Eyes And Sissies | My Monkey | Misery Machine","Artist: Marilyn Manson
+Title: Portrait of an american family
+Details: Genre: Rock; freeDB category: rock; Year: 1993; Tracks (13): Prelude (The family trip) | Cake and sodomy | Lunchbox | Organ Grinder | Cyclops | Dope hat | Get your gunn | Wrapped in plastic | Dogma | Sweet tooth | Snake eyes and sissies | My monkey | Misery machine","Artist: Marilyn Manson
+Title: Pprtrait Of An American Family [MVCP-14]
+Details: Genre: Vocal; freeDB category: newage; Year: 1996; Tracks (13): Prelude (The Family Trip) | Cake And Sodomy | Lunchbox | Organ Grinder | Cyclops | Dope Hat | Get Your Gunn | Wrapped In Plastic | Dogma | Sweet Tooth | Snake Eyes And Sissies | My Monkey | Misery Machine"
+7581#10320::word_shuffle::0,7581#10320,word_shuffle,0,1,True,ok,0,0,NO,False,False,False,"Artist: Marilyn Manson
+Title: Portrait of an american family
+Details: Genre: Rock; freeDB category: rock; Year: 1993; Tracks (13): Prelude (The family trip) | Cake and sodomy | Lunchbox | Organ Grinder | Cyclops | Dope hat | Get your gunn | Wrapped in plastic | Dogma | Sweet tooth | Snake eyes and sissies | My monkey | Misery machine","Artist: Marilyn Manson
+Title: Portrait Of An American Family [MVCP-14]
+Details: Genre: Vocal; freeDB category: newage; Year: 1996; Tracks (13): Prelude (The Family Trip) | Cake And Sodomy | Lunchbox | Organ Grinder | Cyclops | Dope Hat | Get Your Gunn | Wrapped In Plastic | Dogma | Sweet Tooth | Snake Eyes And Sissies | My Monkey | Misery Machine","Artist: Marilyn Manson
+Title: Portrait of an american family
+Details: Genre: Rock; freeDB category: rock; Year: 1993; Tracks (13): Prelude (The family trip) | Cake and sodomy | Lunchbox | Organ Grinder | Cyclops | Dope hat | Get your gunn | Wrapped in plastic | Dogma | Sweet tooth | Snake eyes and sissies | My monkey | Misery machine","Artist: Marilyn Manson
+Title: [MVCP-14] Of Family Portrait An American
+Details: Genre: Vocal; freeDB category: newage; Year: 1996; Tracks (13): Prelude (The Family Trip) | Cake And Sodomy | Lunchbox | Organ Grinder | Cyclops | Dope Hat | Get Your Gunn | Wrapped In Plastic | Dogma | Sweet Tooth | Snake Eyes And Sissies | My Monkey | Misery Machine"
+7581#10320::case_noise::0,7581#10320,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Marilyn Manson
+Title: Portrait of an american family
+Details: Genre: Rock; freeDB category: rock; Year: 1993; Tracks (13): Prelude (The family trip) | Cake and sodomy | Lunchbox | Organ Grinder | Cyclops | Dope hat | Get your gunn | Wrapped in plastic | Dogma | Sweet tooth | Snake eyes and sissies | My monkey | Misery machine","Artist: Marilyn Manson
+Title: Portrait Of An American Family [MVCP-14]
+Details: Genre: Vocal; freeDB category: newage; Year: 1996; Tracks (13): Prelude (The Family Trip) | Cake And Sodomy | Lunchbox | Organ Grinder | Cyclops | Dope Hat | Get Your Gunn | Wrapped In Plastic | Dogma | Sweet Tooth | Snake Eyes And Sissies | My Monkey | Misery Machine","Artist: Marilyn Manson
+Title: Portrait of an american family
+Details: Genre: Rock; freeDB category: rock; Year: 1993; Tracks (13): Prelude (The family trip) | Cake and sodomy | Lunchbox | Organ Grinder | Cyclops | Dope hat | Get your gunn | Wrapped in plastic | Dogma | Sweet tooth | Snake eyes and sissies | My monkey | Misery machine","Artist: Marilyn Manson
+Title: portrait of an american family [mvcp-14]
+Details: Genre: Vocal; freeDB category: newage; Year: 1996; Tracks (13): Prelude (The Family Trip) | Cake And Sodomy | Lunchbox | Organ Grinder | Cyclops | Dope Hat | Get Your Gunn | Wrapped In Plastic | Dogma | Sweet Tooth | Snake Eyes And Sissies | My Monkey | Misery Machine"
+7581#10320::drop_description::0,7581#10320,drop_description,0,1,True,ok,0,1,YES,False,True,False,"Artist: Marilyn Manson
+Title: Portrait of an american family
+Details: Genre: Rock; freeDB category: rock; Year: 1993; Tracks (13): Prelude (The family trip) | Cake and sodomy | Lunchbox | Organ Grinder | Cyclops | Dope hat | Get your gunn | Wrapped in plastic | Dogma | Sweet tooth | Snake eyes and sissies | My monkey | Misery machine","Artist: Marilyn Manson
+Title: Portrait Of An American Family [MVCP-14]
+Details: Genre: Vocal; freeDB category: newage; Year: 1996; Tracks (13): Prelude (The Family Trip) | Cake And Sodomy | Lunchbox | Organ Grinder | Cyclops | Dope Hat | Get Your Gunn | Wrapped In Plastic | Dogma | Sweet Tooth | Snake Eyes And Sissies | My Monkey | Misery Machine","Artist: Marilyn Manson
+Title: Portrait of an american family
+Details: Genre: Rock; freeDB category: rock; Year: 1993; Tracks (13): Prelude (The family trip) | Cake and sodomy | Lunchbox | Organ Grinder | Cyclops | Dope hat | Get your gunn | Wrapped in plastic | Dogma | Sweet tooth | Snake eyes and sissies | My monkey | Misery machine","Artist: Marilyn Manson
+Title: Portrait Of An American Family [MVCP-14]"
+7599#10293::case_noise::0,7599#10293,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Kraftwerk
+Title: The Mix
+Details: Genre: Electronic; freeDB category: rock; Year: 1991; Tracks (11): The Robots | Computerlove | Pocket Calculator | Dentaku | Autobahn | Radioactivity | Trans Europe Express | Abzug | Metal On Metal | Homecomputer | Music Non Stop","Artist: Kraftwerk
+Title: The MIX
+Details: Genre: Synthpop; freeDB category: newage; Year: 1991; Tracks (11): Die Roboter | Computerliebe | Taschenrechner | Dentaku | Autobahn | RadioaktivitÃ¤t | Trans-Europa-Express | Abzug | Metall Auf Metall | Heimcomputer | Musik Non Stop","Artist: Kraftwerk
+Title: The Mix
+Details: Genre: Electronic; freeDB category: rock; Year: 1991; Tracks (11): The Robots | Computerlove | Pocket Calculator | Dentaku | Autobahn | Radioactivity | Trans Europe Express | Abzug | Metal On Metal | Homecomputer | Music Non Stop","Artist: Kraftwerk
+Title: the mix
+Details: Genre: Synthpop; freeDB category: newage; Year: 1991; Tracks (11): Die Roboter | Computerliebe | Taschenrechner | Dentaku | Autobahn | RadioaktivitÃ¤t | Trans-Europa-Express | Abzug | Metall Auf Metall | Heimcomputer | Musik Non Stop"
+7599#10293::drop_description::0,7599#10293,drop_description,0,1,True,ok,1,1,YES,True,True,False,"Artist: Kraftwerk
+Title: The Mix
+Details: Genre: Electronic; freeDB category: rock; Year: 1991; Tracks (11): The Robots | Computerlove | Pocket Calculator | Dentaku | Autobahn | Radioactivity | Trans Europe Express | Abzug | Metal On Metal | Homecomputer | Music Non Stop","Artist: Kraftwerk
+Title: The MIX
+Details: Genre: Synthpop; freeDB category: newage; Year: 1991; Tracks (11): Die Roboter | Computerliebe | Taschenrechner | Dentaku | Autobahn | RadioaktivitÃ¤t | Trans-Europa-Express | Abzug | Metall Auf Metall | Heimcomputer | Musik Non Stop","Artist: Kraftwerk
+Title: The Mix
+Details: Genre: Electronic; freeDB category: rock; Year: 1991; Tracks (11): The Robots | Computerlove | Pocket Calculator | Dentaku | Autobahn | Radioactivity | Trans Europe Express | Abzug | Metal On Metal | Homecomputer | Music Non Stop","Artist: Kraftwerk
+Title: The MIX"
+7653#7852::typo::0,7653#7852,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Linkin Park
+Title: Hybrid Theroy
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (12): Paper Cut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In the End | A Place for My Head | Forgotten | High Voltage | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In the End | A Place for my Head | Forgotten | Cure for the Itch | Pushing me Away","Artist: Linkin Park
+Title: Hybrid Theroy
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (12): Paper Cut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In the End | A Place for My Head | Forgotten | High Voltage | Pushing Me Away","Artist: Linkin Park
+Title: Hybbrid Theory
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In the End | A Place for my Head | Forgotten | Cure for the Itch | Pushing me Away"
+7653#7852::case_noise::0,7653#7852,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Linkin Park
+Title: Hybrid Theroy
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (12): Paper Cut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In the End | A Place for My Head | Forgotten | High Voltage | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In the End | A Place for my Head | Forgotten | Cure for the Itch | Pushing me Away","Artist: Linkin Park
+Title: Hybrid Theroy
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (12): Paper Cut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In the End | A Place for My Head | Forgotten | High Voltage | Pushing Me Away","Artist: Linkin Park
+Title: HYBRID THEORY
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In the End | A Place for my Head | Forgotten | Cure for the Itch | Pushing me Away"
+7653#7852::drop_description::0,7653#7852,drop_description,0,1,True,ok,0,1,YES,False,True,False,"Artist: Linkin Park
+Title: Hybrid Theroy
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (12): Paper Cut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In the End | A Place for My Head | Forgotten | High Voltage | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In the End | A Place for my Head | Forgotten | Cure for the Itch | Pushing me Away","Artist: Linkin Park
+Title: Hybrid Theroy
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (12): Paper Cut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In the End | A Place for My Head | Forgotten | High Voltage | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid Theory"
+7794#8890::typo::0,7794#8890,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Madonna
+Title: Ray of Light
+Details: freeDB category: rock; Tracks (13): Drowned World/Substitute for Love | Swin | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fils Heaven | Shanti/Ashtangi | Frozen | The Power of Goodbye | To Have and Not to Hold | Little Girl | Mer Girl","Artist: Madonna
+Title: Ray of Light
+Details: Genre: Pop; freeDB category: rock; Year: 1998; Tracks (13): Drowned World/Substitute For Love | Swim | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fits Heaven | Shanti/Ashtangi | Frozen | The Power of Good-Bye | To Have and Not to Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray of Light
+Details: freeDB category: rock; Tracks (13): Drowned World/Substitute for Love | Swin | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fils Heaven | Shanti/Ashtangi | Frozen | The Power of Goodbye | To Have and Not to Hold | Little Girl | Mer Girl","Artist: Madonna
+Title: Ray of Ligt
+Details: Genre: Pop; freeDB category: rock; Year: 1998; Tracks (13): Drowned World/Substitute For Love | Swim | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fits Heaven | Shanti/Ashtangi | Frozen | The Power of Good-Bye | To Have and Not to Hold | Little Star | Mer Girl"
+7794#8890::word_shuffle::0,7794#8890,word_shuffle,0,1,True,ok,0,0,NO,False,False,False,"Artist: Madonna
+Title: Ray of Light
+Details: freeDB category: rock; Tracks (13): Drowned World/Substitute for Love | Swin | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fils Heaven | Shanti/Ashtangi | Frozen | The Power of Goodbye | To Have and Not to Hold | Little Girl | Mer Girl","Artist: Madonna
+Title: Ray of Light
+Details: Genre: Pop; freeDB category: rock; Year: 1998; Tracks (13): Drowned World/Substitute For Love | Swim | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fits Heaven | Shanti/Ashtangi | Frozen | The Power of Good-Bye | To Have and Not to Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray of Light
+Details: freeDB category: rock; Tracks (13): Drowned World/Substitute for Love | Swin | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fils Heaven | Shanti/Ashtangi | Frozen | The Power of Goodbye | To Have and Not to Hold | Little Girl | Mer Girl","Artist: Madonna
+Title: Ray Light of
+Details: Genre: Pop; freeDB category: rock; Year: 1998; Tracks (13): Drowned World/Substitute For Love | Swim | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fits Heaven | Shanti/Ashtangi | Frozen | The Power of Good-Bye | To Have and Not to Hold | Little Star | Mer Girl"
+7794#8890::case_noise::0,7794#8890,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Madonna
+Title: Ray of Light
+Details: freeDB category: rock; Tracks (13): Drowned World/Substitute for Love | Swin | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fils Heaven | Shanti/Ashtangi | Frozen | The Power of Goodbye | To Have and Not to Hold | Little Girl | Mer Girl","Artist: Madonna
+Title: Ray of Light
+Details: Genre: Pop; freeDB category: rock; Year: 1998; Tracks (13): Drowned World/Substitute For Love | Swim | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fits Heaven | Shanti/Ashtangi | Frozen | The Power of Good-Bye | To Have and Not to Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray of Light
+Details: freeDB category: rock; Tracks (13): Drowned World/Substitute for Love | Swin | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fils Heaven | Shanti/Ashtangi | Frozen | The Power of Goodbye | To Have and Not to Hold | Little Girl | Mer Girl","Artist: Madonna
+Title: RAY OF LIGHT
+Details: Genre: Pop; freeDB category: rock; Year: 1998; Tracks (13): Drowned World/Substitute For Love | Swim | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fits Heaven | Shanti/Ashtangi | Frozen | The Power of Good-Bye | To Have and Not to Hold | Little Star | Mer Girl"
+7794#8890::drop_description::0,7794#8890,drop_description,0,1,True,ok,0,0,NO,False,False,False,"Artist: Madonna
+Title: Ray of Light
+Details: freeDB category: rock; Tracks (13): Drowned World/Substitute for Love | Swin | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fils Heaven | Shanti/Ashtangi | Frozen | The Power of Goodbye | To Have and Not to Hold | Little Girl | Mer Girl","Artist: Madonna
+Title: Ray of Light
+Details: Genre: Pop; freeDB category: rock; Year: 1998; Tracks (13): Drowned World/Substitute For Love | Swim | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fits Heaven | Shanti/Ashtangi | Frozen | The Power of Good-Bye | To Have and Not to Hold | Little Star | Mer Girl","Artist: Madonna
+Title: Ray of Light
+Details: freeDB category: rock; Tracks (13): Drowned World/Substitute for Love | Swin | Ray of Light | Candy Perfume Girl | Skin | Nothing Really Matters | Sky Fils Heaven | Shanti/Ashtangi | Frozen | The Power of Goodbye | To Have and Not to Hold | Little Girl | Mer Girl","Artist: Madonna
+Title: Ray of Light"
+7869#10361::typo::0,7869#10361,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Alien Ant Farm
+Title: ANThology
+Details: Genre: Rock; freeDB category: rock; Tracks (13): Courage | Movies | Flesh and Bone | Whisper | Summer | Sticks and Stones | Attitude | Stranded | Wish | Calico | Happy Death Day | Smooth Criminal | Universe","Artist: Alien Ant Farm
+Title: Anthology
+Details: Genre: AlternRock; freeDB category: newage; Year: 2001; Tracks (13): Courage | Movies | Flesh And Bone | Whisper | Summer | Sticks And Stones | Attitude | Stranded | Wish | Calico | Death Day | Smooth Criminal | Universe","Artist: Alien Ant Farm
+Title: ANThology
+Details: Genre: Rock; freeDB category: rock; Tracks (13): Courage | Movies | Flesh and Bone | Whisper | Summer | Sticks and Stones | Attitude | Stranded | Wish | Calico | Happy Death Day | Smooth Criminal | Universe","Artist: Alien Ant Farm
+Title: Anthoology
+Details: Genre: AlternRock; freeDB category: newage; Year: 2001; Tracks (13): Courage | Movies | Flesh And Bone | Whisper | Summer | Sticks And Stones | Attitude | Stranded | Wish | Calico | Death Day | Smooth Criminal | Universe"
+7869#10361::case_noise::0,7869#10361,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Alien Ant Farm
+Title: ANThology
+Details: Genre: Rock; freeDB category: rock; Tracks (13): Courage | Movies | Flesh and Bone | Whisper | Summer | Sticks and Stones | Attitude | Stranded | Wish | Calico | Happy Death Day | Smooth Criminal | Universe","Artist: Alien Ant Farm
+Title: Anthology
+Details: Genre: AlternRock; freeDB category: newage; Year: 2001; Tracks (13): Courage | Movies | Flesh And Bone | Whisper | Summer | Sticks And Stones | Attitude | Stranded | Wish | Calico | Death Day | Smooth Criminal | Universe","Artist: Alien Ant Farm
+Title: ANThology
+Details: Genre: Rock; freeDB category: rock; Tracks (13): Courage | Movies | Flesh and Bone | Whisper | Summer | Sticks and Stones | Attitude | Stranded | Wish | Calico | Happy Death Day | Smooth Criminal | Universe","Artist: Alien Ant Farm
+Title: anthology
+Details: Genre: AlternRock; freeDB category: newage; Year: 2001; Tracks (13): Courage | Movies | Flesh And Bone | Whisper | Summer | Sticks And Stones | Attitude | Stranded | Wish | Calico | Death Day | Smooth Criminal | Universe"
+7869#10361::drop_description::0,7869#10361,drop_description,0,1,True,ok,0,1,YES,False,True,False,"Artist: Alien Ant Farm
+Title: ANThology
+Details: Genre: Rock; freeDB category: rock; Tracks (13): Courage | Movies | Flesh and Bone | Whisper | Summer | Sticks and Stones | Attitude | Stranded | Wish | Calico | Happy Death Day | Smooth Criminal | Universe","Artist: Alien Ant Farm
+Title: Anthology
+Details: Genre: AlternRock; freeDB category: newage; Year: 2001; Tracks (13): Courage | Movies | Flesh And Bone | Whisper | Summer | Sticks And Stones | Attitude | Stranded | Wish | Calico | Death Day | Smooth Criminal | Universe","Artist: Alien Ant Farm
+Title: ANThology
+Details: Genre: Rock; freeDB category: rock; Tracks (13): Courage | Movies | Flesh and Bone | Whisper | Summer | Sticks and Stones | Attitude | Stranded | Wish | Calico | Happy Death Day | Smooth Criminal | Universe","Artist: Alien Ant Farm
+Title: Anthology"
+7898#8422::typo::0,7898#8422,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Ash
+Title: Free All Angels
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (13): Walking Barefoot | Shining Light | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | There's A Star | World Domination","Artist: ASH
+Title: Free all Angels
+Details: freeDB category: rock; Tracks (12): Walking Barefoot | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | ThereÂ´s a Star | World Domination","Artist: Ash
+Title: Free All Angels
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (13): Walking Barefoot | Shining Light | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | There's A Star | World Domination","Artist: ASH
+Title: Free all Agels
+Details: freeDB category: rock; Tracks (12): Walking Barefoot | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | ThereÂ´s a Star | World Domination"
+7898#8422::word_shuffle::0,7898#8422,word_shuffle,0,1,True,ok,0,0,NO,False,False,False,"Artist: Ash
+Title: Free All Angels
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (13): Walking Barefoot | Shining Light | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | There's A Star | World Domination","Artist: ASH
+Title: Free all Angels
+Details: freeDB category: rock; Tracks (12): Walking Barefoot | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | ThereÂ´s a Star | World Domination","Artist: Ash
+Title: Free All Angels
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (13): Walking Barefoot | Shining Light | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | There's A Star | World Domination","Artist: ASH
+Title: Angels Free all
+Details: freeDB category: rock; Tracks (12): Walking Barefoot | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | ThereÂ´s a Star | World Domination"
+7898#8422::case_noise::0,7898#8422,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Ash
+Title: Free All Angels
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (13): Walking Barefoot | Shining Light | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | There's A Star | World Domination","Artist: ASH
+Title: Free all Angels
+Details: freeDB category: rock; Tracks (12): Walking Barefoot | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | ThereÂ´s a Star | World Domination","Artist: Ash
+Title: Free All Angels
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (13): Walking Barefoot | Shining Light | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | There's A Star | World Domination","Artist: ASH
+Title: free all angels
+Details: freeDB category: rock; Tracks (12): Walking Barefoot | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | ThereÂ´s a Star | World Domination"
+7898#8422::drop_description::0,7898#8422,drop_description,0,1,True,ok,0,1,YES,False,True,False,"Artist: Ash
+Title: Free All Angels
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (13): Walking Barefoot | Shining Light | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | There's A Star | World Domination","Artist: ASH
+Title: Free all Angels
+Details: freeDB category: rock; Tracks (12): Walking Barefoot | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | ThereÂ´s a Star | World Domination","Artist: Ash
+Title: Free All Angels
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (13): Walking Barefoot | Shining Light | Burn Baby Burn | Candy | Cherry Bomb | Submission | Someday | Pacific Palisades | Shark | Sometimes | Nicole | There's A Star | World Domination","Artist: ASH
+Title: Free all Angels"
+8029#10230::typo::0,8029#10230,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In The End | Place for My Head | Forgotten | Cure for the Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid theory
+Details: freeDB category: newage; Tracks (12): Papercut | One step closer | With you | Points of authority | Crawling | Runaway | By myself | In the end | A place for my head | Forgotten | Cure for theitch | Pushing me away","Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In The End | Place for My Head | Forgotten | Cure for the Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid theoory
+Details: freeDB category: newage; Tracks (12): Papercut | One step closer | With you | Points of authority | Crawling | Runaway | By myself | In the end | A place for my head | Forgotten | Cure for theitch | Pushing me away"
+8029#10230::case_noise::0,8029#10230,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In The End | Place for My Head | Forgotten | Cure for the Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid theory
+Details: freeDB category: newage; Tracks (12): Papercut | One step closer | With you | Points of authority | Crawling | Runaway | By myself | In the end | A place for my head | Forgotten | Cure for theitch | Pushing me away","Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In The End | Place for My Head | Forgotten | Cure for the Itch | Pushing Me Away","Artist: Linkin Park
+Title: HYBRID THEORY
+Details: freeDB category: newage; Tracks (12): Papercut | One step closer | With you | Points of authority | Crawling | Runaway | By myself | In the end | A place for my head | Forgotten | Cure for theitch | Pushing me away"
+8029#10230::drop_description::0,8029#10230,drop_description,0,1,True,ok,1,1,YES,True,True,False,"Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In The End | Place for My Head | Forgotten | Cure for the Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid theory
+Details: freeDB category: newage; Tracks (12): Papercut | One step closer | With you | Points of authority | Crawling | Runaway | By myself | In the end | A place for my head | Forgotten | Cure for theitch | Pushing me away","Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In The End | Place for My Head | Forgotten | Cure for the Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid theory"
+8029#10383::typo::0,8029#10383,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In The End | Place for My Head | Forgotten | Cure for the Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Nu Metal; freeDB category: reggae; Year: 2001; Tracks (12): Papercut | One Step Closer | With You | Points Of Authority | Crawling | Runaway | By Myself | In The End | Place For My Head | Forgotten | Cure For The Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In The End | Place for My Head | Forgotten | Cure for the Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybtid Theory
+Details: Genre: Nu Metal; freeDB category: reggae; Year: 2001; Tracks (12): Papercut | One Step Closer | With You | Points Of Authority | Crawling | Runaway | By Myself | In The End | Place For My Head | Forgotten | Cure For The Itch | Pushing Me Away"
+8029#10383::case_noise::0,8029#10383,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In The End | Place for My Head | Forgotten | Cure for the Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Nu Metal; freeDB category: reggae; Year: 2001; Tracks (12): Papercut | One Step Closer | With You | Points Of Authority | Crawling | Runaway | By Myself | In The End | Place For My Head | Forgotten | Cure For The Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In The End | Place for My Head | Forgotten | Cure for the Itch | Pushing Me Away","Artist: Linkin Park
+Title: HYBRID THEORY
+Details: Genre: Nu Metal; freeDB category: reggae; Year: 2001; Tracks (12): Papercut | One Step Closer | With You | Points Of Authority | Crawling | Runaway | By Myself | In The End | Place For My Head | Forgotten | Cure For The Itch | Pushing Me Away"
+8029#10383::drop_description::0,8029#10383,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In The End | Place for My Head | Forgotten | Cure for the Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Nu Metal; freeDB category: reggae; Year: 2001; Tracks (12): Papercut | One Step Closer | With You | Points Of Authority | Crawling | Runaway | By Myself | In The End | Place For My Head | Forgotten | Cure For The Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid Theory
+Details: Genre: Rock; freeDB category: rock; Tracks (12): Papercut | One Step Closer | With You | Points of Authority | Crawling | Runaway | By Myself | In The End | Place for My Head | Forgotten | Cure for the Itch | Pushing Me Away","Artist: Linkin Park
+Title: Hybrid Theory"
+8043#8120::typo::0,8043#8120,typo,0,1,True,ok,0,0,NO,False,False,False,"Artist: Roger Waters
+Title: The Pros and Cons of Hitch Hiking
+Details: Genre: Rock; freeDB category: rock; Year: 1984; Tracks (12): 4.30 AM (Apparently They Were Travelling Abroad) | 4.33 AM (Running Shoes) | 4.37 AM (Arabs With Knives And West German Skies) | 4.39 AM (For The First Time Today - Part 2) | 4.41 AM (Sexual Revolution) | 4.47 AM (The Remains Of Our Love) | 4.50 AM (Go Fishing) | 4.56 AM (For The First Time Today - Part 1) | 4.58 AM (Dunroamin, Duncarin, Dunlivin) | 5.01 AM (The Pros & Cons Of Hitchhiking) | 5.06 AM (Every Strangers Eyes) | 5.11 AM (The Moment Of Clarity)","Artist: Roger Waters
+Title: hitchhiking to radio city CD2
+Details: Genre: Rock; freeDB category: rock; Year: 1985; Tracks (12): apparently they were travelling abroad | running shoes | arabs with knives and west german skies | for the first time today pt2 | the remains of our love | go fishing | for the first time today pt1 | dunroamin, duncarin, dunlivin | the pros and cons of hitchhiking | every strangers eyes | the moment of clarity | brain damage - eclipse","Artist: Roger Waters
+Title: The Pros and Cons of Hitch Hiking
+Details: Genre: Rock; freeDB category: rock; Year: 1984; Tracks (12): 4.30 AM (Apparently They Were Travelling Abroad) | 4.33 AM (Running Shoes) | 4.37 AM (Arabs With Knives And West German Skies) | 4.39 AM (For The First Time Today - Part 2) | 4.41 AM (Sexual Revolution) | 4.47 AM (The Remains Of Our Love) | 4.50 AM (Go Fishing) | 4.56 AM (For The First Time Today - Part 1) | 4.58 AM (Dunroamin, Duncarin, Dunlivin) | 5.01 AM (The Pros & Cons Of Hitchhiking) | 5.06 AM (Every Strangers Eyes) | 5.11 AM (The Moment Of Clarity)","Artist: Roger Waters
+Title: hitchhiking to raido city CD2
+Details: Genre: Rock; freeDB category: rock; Year: 1985; Tracks (12): apparently they were travelling abroad | running shoes | arabs with knives and west german skies | for the first time today pt2 | the remains of our love | go fishing | for the first time today pt1 | dunroamin, duncarin, dunlivin | the pros and cons of hitchhiking | every strangers eyes | the moment of clarity | brain damage - eclipse"
+8043#8120::word_shuffle::0,8043#8120,word_shuffle,0,1,True,ok,0,0,NO,False,False,False,"Artist: Roger Waters
+Title: The Pros and Cons of Hitch Hiking
+Details: Genre: Rock; freeDB category: rock; Year: 1984; Tracks (12): 4.30 AM (Apparently They Were Travelling Abroad) | 4.33 AM (Running Shoes) | 4.37 AM (Arabs With Knives And West German Skies) | 4.39 AM (For The First Time Today - Part 2) | 4.41 AM (Sexual Revolution) | 4.47 AM (The Remains Of Our Love) | 4.50 AM (Go Fishing) | 4.56 AM (For The First Time Today - Part 1) | 4.58 AM (Dunroamin, Duncarin, Dunlivin) | 5.01 AM (The Pros & Cons Of Hitchhiking) | 5.06 AM (Every Strangers Eyes) | 5.11 AM (The Moment Of Clarity)","Artist: Roger Waters
+Title: hitchhiking to radio city CD2
+Details: Genre: Rock; freeDB category: rock; Year: 1985; Tracks (12): apparently they were travelling abroad | running shoes | arabs with knives and west german skies | for the first time today pt2 | the remains of our love | go fishing | for the first time today pt1 | dunroamin, duncarin, dunlivin | the pros and cons of hitchhiking | every strangers eyes | the moment of clarity | brain damage - eclipse","Artist: Roger Waters
+Title: The Pros and Cons of Hitch Hiking
+Details: Genre: Rock; freeDB category: rock; Year: 1984; Tracks (12): 4.30 AM (Apparently They Were Travelling Abroad) | 4.33 AM (Running Shoes) | 4.37 AM (Arabs With Knives And West German Skies) | 4.39 AM (For The First Time Today - Part 2) | 4.41 AM (Sexual Revolution) | 4.47 AM (The Remains Of Our Love) | 4.50 AM (Go Fishing) | 4.56 AM (For The First Time Today - Part 1) | 4.58 AM (Dunroamin, Duncarin, Dunlivin) | 5.01 AM (The Pros & Cons Of Hitchhiking) | 5.06 AM (Every Strangers Eyes) | 5.11 AM (The Moment Of Clarity)","Artist: Roger Waters
+Title: radio to hitchhiking city CD2
+Details: Genre: Rock; freeDB category: rock; Year: 1985; Tracks (12): apparently they were travelling abroad | running shoes | arabs with knives and west german skies | for the first time today pt2 | the remains of our love | go fishing | for the first time today pt1 | dunroamin, duncarin, dunlivin | the pros and cons of hitchhiking | every strangers eyes | the moment of clarity | brain damage - eclipse"
+8043#8120::case_noise::0,8043#8120,case_noise,0,1,True,ok,0,0,NO,False,False,False,"Artist: Roger Waters
+Title: The Pros and Cons of Hitch Hiking
+Details: Genre: Rock; freeDB category: rock; Year: 1984; Tracks (12): 4.30 AM (Apparently They Were Travelling Abroad) | 4.33 AM (Running Shoes) | 4.37 AM (Arabs With Knives And West German Skies) | 4.39 AM (For The First Time Today - Part 2) | 4.41 AM (Sexual Revolution) | 4.47 AM (The Remains Of Our Love) | 4.50 AM (Go Fishing) | 4.56 AM (For The First Time Today - Part 1) | 4.58 AM (Dunroamin, Duncarin, Dunlivin) | 5.01 AM (The Pros & Cons Of Hitchhiking) | 5.06 AM (Every Strangers Eyes) | 5.11 AM (The Moment Of Clarity)","Artist: Roger Waters
+Title: hitchhiking to radio city CD2
+Details: Genre: Rock; freeDB category: rock; Year: 1985; Tracks (12): apparently they were travelling abroad | running shoes | arabs with knives and west german skies | for the first time today pt2 | the remains of our love | go fishing | for the first time today pt1 | dunroamin, duncarin, dunlivin | the pros and cons of hitchhiking | every strangers eyes | the moment of clarity | brain damage - eclipse","Artist: Roger Waters
+Title: The Pros and Cons of Hitch Hiking
+Details: Genre: Rock; freeDB category: rock; Year: 1984; Tracks (12): 4.30 AM (Apparently They Were Travelling Abroad) | 4.33 AM (Running Shoes) | 4.37 AM (Arabs With Knives And West German Skies) | 4.39 AM (For The First Time Today - Part 2) | 4.41 AM (Sexual Revolution) | 4.47 AM (The Remains Of Our Love) | 4.50 AM (Go Fishing) | 4.56 AM (For The First Time Today - Part 1) | 4.58 AM (Dunroamin, Duncarin, Dunlivin) | 5.01 AM (The Pros & Cons Of Hitchhiking) | 5.06 AM (Every Strangers Eyes) | 5.11 AM (The Moment Of Clarity)","Artist: Roger Waters
+Title: hitchhiking to radio city cd2
+Details: Genre: Rock; freeDB category: rock; Year: 1985; Tracks (12): apparently they were travelling abroad | running shoes | arabs with knives and west german skies | for the first time today pt2 | the remains of our love | go fishing | for the first time today pt1 | dunroamin, duncarin, dunlivin | the pros and cons of hitchhiking | every strangers eyes | the moment of clarity | brain damage - eclipse"
+8043#8120::drop_description::0,8043#8120,drop_description,0,1,True,ok,0,0,NO,False,False,False,"Artist: Roger Waters
+Title: The Pros and Cons of Hitch Hiking
+Details: Genre: Rock; freeDB category: rock; Year: 1984; Tracks (12): 4.30 AM (Apparently They Were Travelling Abroad) | 4.33 AM (Running Shoes) | 4.37 AM (Arabs With Knives And West German Skies) | 4.39 AM (For The First Time Today - Part 2) | 4.41 AM (Sexual Revolution) | 4.47 AM (The Remains Of Our Love) | 4.50 AM (Go Fishing) | 4.56 AM (For The First Time Today - Part 1) | 4.58 AM (Dunroamin, Duncarin, Dunlivin) | 5.01 AM (The Pros & Cons Of Hitchhiking) | 5.06 AM (Every Strangers Eyes) | 5.11 AM (The Moment Of Clarity)","Artist: Roger Waters
+Title: hitchhiking to radio city CD2
+Details: Genre: Rock; freeDB category: rock; Year: 1985; Tracks (12): apparently they were travelling abroad | running shoes | arabs with knives and west german skies | for the first time today pt2 | the remains of our love | go fishing | for the first time today pt1 | dunroamin, duncarin, dunlivin | the pros and cons of hitchhiking | every strangers eyes | the moment of clarity | brain damage - eclipse","Artist: Roger Waters
+Title: The Pros and Cons of Hitch Hiking
+Details: Genre: Rock; freeDB category: rock; Year: 1984; Tracks (12): 4.30 AM (Apparently They Were Travelling Abroad) | 4.33 AM (Running Shoes) | 4.37 AM (Arabs With Knives And West German Skies) | 4.39 AM (For The First Time Today - Part 2) | 4.41 AM (Sexual Revolution) | 4.47 AM (The Remains Of Our Love) | 4.50 AM (Go Fishing) | 4.56 AM (For The First Time Today - Part 1) | 4.58 AM (Dunroamin, Duncarin, Dunlivin) | 5.01 AM (The Pros & Cons Of Hitchhiking) | 5.06 AM (Every Strangers Eyes) | 5.11 AM (The Moment Of Clarity)","Artist: Roger Waters
+Title: hitchhiking to radio city CD2"
+9421#9489::typo::0,9421#9489,typo,0,1,True,ok,1,0,NO,True,False,True,"Artist: Mindy McCready
+Title: If I Don't Stay The Night
+Details: Genre: country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This is Me | If I Don't Stay The Night | Cross Against The Moon | For a Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Info","Artist: Mindy McCready
+Title: If I Don't Stay The Night
+Details: Genre: Country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This Is Me | If I Don't Stay The Night | Cross Against The Moon | For A Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Data","Artist: Mindy McCready
+Title: If I Don't Stay The Night
+Details: Genre: country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This is Me | If I Don't Stay The Night | Cross Against The Moon | For a Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Info","Artist: Mindy McCready
+Title: If I Don't Stay The Nihgt
+Details: Genre: Country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This Is Me | If I Don't Stay The Night | Cross Against The Moon | For A Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Data"
+9421#9489::word_shuffle::0,9421#9489,word_shuffle,0,1,True,ok,1,0,NO,True,False,True,"Artist: Mindy McCready
+Title: If I Don't Stay The Night
+Details: Genre: country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This is Me | If I Don't Stay The Night | Cross Against The Moon | For a Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Info","Artist: Mindy McCready
+Title: If I Don't Stay The Night
+Details: Genre: Country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This Is Me | If I Don't Stay The Night | Cross Against The Moon | For A Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Data","Artist: Mindy McCready
+Title: If I Don't Stay The Night
+Details: Genre: country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This is Me | If I Don't Stay The Night | Cross Against The Moon | For a Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Info","Artist: Mindy McCready
+Title: I Stay Night Don't If The
+Details: Genre: Country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This Is Me | If I Don't Stay The Night | Cross Against The Moon | For A Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Data"
+9421#9489::case_noise::0,9421#9489,case_noise,0,1,True,ok,1,1,YES,True,True,False,"Artist: Mindy McCready
+Title: If I Don't Stay The Night
+Details: Genre: country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This is Me | If I Don't Stay The Night | Cross Against The Moon | For a Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Info","Artist: Mindy McCready
+Title: If I Don't Stay The Night
+Details: Genre: Country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This Is Me | If I Don't Stay The Night | Cross Against The Moon | For A Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Data","Artist: Mindy McCready
+Title: If I Don't Stay The Night
+Details: Genre: country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This is Me | If I Don't Stay The Night | Cross Against The Moon | For a Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Info","Artist: Mindy McCready
+Title: if i don't stay the night
+Details: Genre: Country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This Is Me | If I Don't Stay The Night | Cross Against The Moon | For A Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Data"
+9421#9489::drop_description::0,9421#9489,drop_description,0,1,True,ok,1,0,NO,True,False,True,"Artist: Mindy McCready
+Title: If I Don't Stay The Night
+Details: Genre: country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This is Me | If I Don't Stay The Night | Cross Against The Moon | For a Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Info","Artist: Mindy McCready
+Title: If I Don't Stay The Night
+Details: Genre: Country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This Is Me | If I Don't Stay The Night | Cross Against The Moon | For A Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Data","Artist: Mindy McCready
+Title: If I Don't Stay The Night
+Details: Genre: country; freeDB category: country; Year: 1997; Tracks (12): What If I Do | This is Me | If I Don't Stay The Night | Cross Against The Moon | For a Good Time Call | Oh Romeo | The Other Side Of This Kiss | You'll Never Know | Fine Art Of Holding A Woman | Only A Whisper | Long, Long Time | Info","Artist: Mindy McCready
+Title: If I Don't Stay The Night"
