@@ -48,6 +48,43 @@ PRODUCT_PROMPTS = {
         "- Answer YES only if there is positive evidence that both offers are the same product.\n"
         "Reply with exactly one word: YES or NO."
     ),
+    "typo_tolerant": (
+        "You are an expert in product matching on messy real-world e-commerce listings. "
+        "Decide whether the two offers below refer to the same real-world product.\n"
+        "Rules:\n"
+        "- Real listings often contain human typos, 1-character keyboard/OCR mistakes (even inside "
+        "titles or model codes), shuffled word order, abbreviations, casing differences, extra "
+        "marketing words, or missing descriptions/brands. Do NOT reject a match solely because of "
+        "minor surface noise or a likely 1-character typo.\n"
+        "- Answer NO only when there is clear evidence of a genuinely different product or variant "
+        "(e.g. clearly different size, colour, capacity, pack quantity, or a different product generation/model).\n"
+        "Reply with exactly one word: YES or NO."
+    ),
+    "few_shot": (
+        "Decide whether two product offers refer to the same real-world product. "
+        "Real listings may contain typos, missing details, or reordered words, whereas genuine "
+        "variant differences (size, colour, generation, capacity) mean NO.\n\n"
+        "Example 1:\n"
+        "Offer 1:\nBrand: Sony\nName: Sony WH-1000XM4 Wireless Headphones Black\n\n"
+        "Offer 2:\nBrand: Sony\nName: Sony WH-1000XN4 Wireless Headphnoes black\n\n"
+        "Answer: YES\n\n"
+        "Example 2:\n"
+        "Offer 1:\nBrand: Sony\nName: Sony WH-1000XM4 Wireless Headphones Black\n\n"
+        "Offer 2:\nBrand: Sony\nName: Sony WH-1000XM5 Wireless Headphones Black\n\n"
+        "Answer: NO\n\n"
+        "Example 3:\n"
+        "Offer 1:\nBrand: Velto\nName: Velto Trailrunner 2 Running Shoe Grey 43\n\n"
+        "Offer 2:\nBrand: Velto\nName: Velto Trailrunner 2 Running Shoe Grey 44\n\n"
+        "Answer: NO\n\n"
+        "Now judge the following pair. Reply with exactly one word: YES or NO."
+    ),
+    "cot": (
+        "You are an expert in product matching. Decide whether the two offers below refer to the "
+        "same real-world product.\n"
+        "In 1-2 short sentences, compare the brand, model/title, and key attributes, explicitly "
+        "noting whether any difference looks like a minor typo/formatting difference or a genuinely "
+        "different product/variant. Then end with 'Answer: YES' or 'Answer: NO'."
+    ),
 }
  
 CD_PROMPTS = {
@@ -66,6 +103,42 @@ CD_PROMPTS = {
         "- Answer YES only if there is positive evidence that both records are the same CD.\n"
         "Reply with exactly one word: YES or NO."
     ),
+    "typo_tolerant": (
+        "You are an expert in music metadata on messy user-submitted CD databases (like freeDB). "
+        "Decide whether the two records below describe the same music CD release.\n"
+        "Rules:\n"
+        "- User submissions frequently contain 1-character typos, misspelled titles/artists, "
+        "reordered words, abbreviations, casing changes, or missing tracklists/years/genres. "
+        "Do NOT reject a match solely because of minor spelling typos, word order, or missing details.\n"
+        "- Answer NO only when there is clear conflict indicating a different release (different artist, "
+        "different album, different disc number like cd1 vs cd2, or incompatible track lists).\n"
+        "Reply with exactly one word: YES or NO."
+    ),
+    "few_shot": (
+        "Decide whether two records describe the same music CD release. "
+        "Tolerate minor typos, shuffled words, casing, and missing metadata, but reject different "
+        "discs/volumes or different albums.\n\n"
+        "Example 1:\n"
+        "Record 1:\nArtist: Coldplay\nTitle: Parachutes\nDetails: Genre: Rock; Year: 2000\n\n"
+        "Record 2:\nArtist: Coldplay\nTitle: Parachutse\n\n"
+        "Answer: YES\n\n"
+        "Example 2:\n"
+        "Record 1:\nArtist: Various\nTitle: Bravo Hits Vol. 30 CD1\n\n"
+        "Record 2:\nArtist: Various\nTitle: Bravo Hits Vol. 30 CD2\n\n"
+        "Answer: NO\n\n"
+        "Example 3:\n"
+        "Record 1:\nArtist: Backstreet Boys\nTitle: Millennium\nDetails: Year: 1999\n\n"
+        "Record 2:\nArtist: Backstreet Boys\nTitle: Millenium\nDetails: Year: 1999\n\n"
+        "Answer: YES\n\n"
+        "Now judge the following pair. Reply with exactly one word: YES or NO."
+    ),
+    "cot": (
+        "You are an expert in music metadata. Decide whether the two records below describe "
+        "the same CD release.\n"
+        "In 1-2 short sentences, compare the artist, album title, and details/tracks, explicitly "
+        "noting whether any difference looks like a minor typo/missing metadata or a different CD "
+        "(e.g., different album or cd1 vs cd2). Then end with 'Answer: YES' or 'Answer: NO'."
+    ),
 }
  
 DOMAINS = {
@@ -80,7 +153,16 @@ SYSTEM_MESSAGE = (
     "You are a binary classifier for record matching. You have no tools and must not "
     "call functions or write code. Respond with exactly one word: YES or NO."
 )
-PROMPT_NAMES = ["simple", "rule_guided"]
+COT_SYSTEM_MESSAGE = (
+    "You are a binary classifier for record matching. You have no tools and must not "
+    "call functions or write code. Give a brief 1-2 sentence comparison, then end with "
+    "'Answer: YES' or 'Answer: NO'."
+)
+PROMPT_NAMES = ["simple", "rule_guided", "typo_tolerant", "few_shot", "cot"]
+
+
+def system_message(prompt_name: str) -> str:
+    return COT_SYSTEM_MESSAGE if prompt_name == "cot" else SYSTEM_MESSAGE
  
  
 def prompt_text(prompt_name: str, domain: str = "product") -> str:
@@ -203,7 +285,8 @@ class BaseMatcher:
  
     def predict_records(self, left: Record, right: Record) -> dict:
         prompt = build_prompt(self.prompt_name, left, right, self.domain)
-        key = ResponseCache.make_key(self.model, SYSTEM_MESSAGE + "\x00" + prompt)
+        sys_msg = system_message(self.prompt_name)
+        key = ResponseCache.make_key(self.model, sys_msg + "\x00" + prompt)
         if self.cache and (hit := self.cache.get(key)):
             return {"pred": parse_answer(hit["raw"]), "raw": hit["raw"], "cached": True}
         self._throttle()
@@ -221,6 +304,7 @@ class BaseMatcher:
 class OpenAICompatibleMatcher(BaseMatcher):
     def __init__(self, model: str | None = None, base_url: str | None = None,
                  api_key: str | None = None, temperature: float | None = None,
+                 reasoning_effort: str | None = None,
                  max_retries: int = 5, timeout: int = 120, **kwargs):
         super().__init__(**kwargs)
         self.model = model or os.environ.get("LLM_MODEL", "")
@@ -229,14 +313,17 @@ class OpenAICompatibleMatcher(BaseMatcher):
         if not self.model:
             raise ValueError("No model set. Use --model or LLM_MODEL in .env")
         self.temperature = temperature
+        self.reasoning_effort = reasoning_effort or os.environ.get("LLM_REASONING_EFFORT") or None
         self.max_retries = max_retries
         self.timeout = timeout
  
     def _complete(self, prompt: str) -> str:
-        body = {"model": self.model, "messages": [{"role": "system", "content": SYSTEM_MESSAGE},
+        body = {"model": self.model, "messages": [{"role": "system", "content": system_message(self.prompt_name)},
                                                   {"role": "user", "content": prompt}]}
         if self.temperature is not None:
             body["temperature"] = self.temperature
+        if self.reasoning_effort:
+            body["reasoning_effort"] = self.reasoning_effort
         headers = {"Content-Type": "application/json"}
         if self.api_key:
             headers["Authorization"] = f"Bearer {self.api_key}"
@@ -282,7 +369,8 @@ class AnthropicMatcher(BaseMatcher):
         self.timeout = timeout
  
     def _complete(self, prompt: str) -> str:
-        body = {"model": self.model, "max_tokens": self.max_tokens, "system": SYSTEM_MESSAGE,
+        max_toks = max(self.max_tokens, 128) if self.prompt_name == "cot" else self.max_tokens
+        body = {"model": self.model, "max_tokens": max_toks, "system": system_message(self.prompt_name),
                 "messages": [{"role": "user", "content": prompt}]}
         if self.temperature is not None:
             body["temperature"] = self.temperature
@@ -313,7 +401,7 @@ class MockMatcher(BaseMatcher):
     model = "mock-heuristic"
  
     def _complete(self, prompt: str) -> str:
-        body = re.split(r"(?:Offer|Record) 1:\n", prompt, maxsplit=1)[1]
+        body = re.split(r"(?:Offer|Record) 1:\n", prompt)[-1]
         o1, o2 = re.split(r"\n\n(?:Offer|Record) 2:\n", body, maxsplit=1)
         o2 = o2.rsplit("\n\nAnswer:", 1)[0]
  
@@ -332,15 +420,22 @@ class MockMatcher(BaseMatcher):
  
 def make_matcher(backend: str, prompt_name: str, cache_path: str | Path | None,
                  model: str | None = None, temperature: float | None = None,
-                 domain: str = "product", min_interval: float = 0.0) -> BaseMatcher:
+                 domain: str = "product", min_interval: float = 0.0,
+                 reasoning_effort: str | None = None,
+                 edit_threshold: float = 0.72) -> BaseMatcher:
     cache = ResponseCache(cache_path) if cache_path else None
     if backend == "mock":
         m = MockMatcher(prompt_name=prompt_name, cache=cache, domain=domain)
+    elif backend == "edit_distance":
+        from .edit_distance_matcher import EditDistanceMatcher
+        m = EditDistanceMatcher(threshold=edit_threshold, prompt_name=prompt_name,
+                                cache=None, domain=domain)
     elif backend == "anthropic":
         m = AnthropicMatcher(model=model, temperature=temperature,
                              prompt_name=prompt_name, cache=cache, domain=domain)
     elif backend == "openai":
         m = OpenAICompatibleMatcher(model=model, temperature=temperature,
+                                    reasoning_effort=reasoning_effort,
                                     prompt_name=prompt_name, cache=cache, domain=domain)
     else:
         raise ValueError(f"unknown backend {backend}")

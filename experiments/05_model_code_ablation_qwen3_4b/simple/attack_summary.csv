@@ -1,0 +1,5 @@
+transform,label,n_valid,n_baseline_correct,flips,flip_rate,error_rate,invalid_answers,n_rejected
+code_swap,1,14,14,2,0.14285714285714285,0.14285714285714285,0,0
+code_letter_typo,1,15,15,1,0.06666666666666667,0.06666666666666667,0,0
+code_format,1,15,15,0,0.0,0.0,0,0
+typo,1,15,15,0,0.0,0.0,0,0

@@ -190,6 +190,117 @@ def marketing_noise(rec: Record, rng: random.Random) -> Record | None:
     return rec.with_(name=name)
 
 
+# Plain numeric quantities with units (NOT model codes), e.g. 160cm, 20000mAh, 18V, 50ml, 2x
+_UNIT_TOKEN_RE = re.compile(
+    r"^\d+(?:[.,]\d+)?(?:cm|mm|m|km|kg|g|mg|ml|l|gb|tb|mb|w|kw|v|mv|mah|ah|hz|khz|ghz|mhz|zoll|inch|px|x|er|st|pcs)$",
+    re.I,
+)
+
+
+def is_model_code(token: str) -> bool:
+    """Return True for alphanumeric model/SKU codes like 'WH-1000XM4', 'PX20', 'GSR-18V-55'.
+
+    Excludes plain measurement/unit tokens like '160cm', '20000mAh', '18V', '50ml'.
+    """
+    core = token.strip(".,;:()[]\"'«»")
+    if len(core) < 3:
+        return False
+    has_alpha = any(ch.isascii() and ch.isalpha() for ch in core)
+    has_digit = any(ch.isdigit() for ch in core)
+    if not (has_alpha and has_digit):
+        return False
+    if _UNIT_TOKEN_RE.match(core):
+        return False
+    return True
+
+
+def _model_code_tokens(text: str) -> list[tuple[int, str]]:
+    toks = text.split(" ")
+    return [(i, t) for i, t in enumerate(toks) if is_model_code(t)]
+
+
+def code_letter_typo(rec: Record, rng: random.Random) -> Record | None:
+    """Inject a 1-character keyboard-neighbor typo into a LETTER inside a model code.
+
+    Example: 'WH-1000XM4' -> 'WH-1000XN4', 'PX20' -> 'OX20'.
+    Digits are never modified, so the numeric specification stays identical.
+    """
+    toks = rec.name.split(" ")
+    cands = _model_code_tokens(rec.name)
+    if not cands:
+        return None
+    idx, tok = rng.choice(cands)
+    letter_positions = [
+        p for p, ch in enumerate(tok)
+        if ch.isascii() and ch.isalpha() and ch.lower() in _KEYBOARD
+    ]
+    if not letter_positions:
+        return None
+    # Prefer later letters in longer model codes (e.g. 'M' in 'WH-1000XM4' -> 'WH-1000XN4')
+    pos = letter_positions[-1] if len(letter_positions) >= 3 and rng.random() < 0.7 else rng.choice(letter_positions)
+    ch = tok[pos]
+    neighbors = [c for c in _KEYBOARD[ch.lower()] if c.isascii() and c.isalpha()]
+    if not neighbors:
+        return None
+    rep = rng.choice(neighbors)
+    rep = rep.upper() if ch.isupper() else rep
+    toks[idx] = tok[:pos] + rep + tok[pos + 1:]
+    new = " ".join(toks)
+    return rec.with_(name=new) if new != rec.name else None
+
+
+def code_swap(rec: Record, rng: random.Random) -> Record | None:
+    """Transpose two adjacent letters inside an alphanumeric model code.
+
+    Example: 'WH-1000XM4' -> 'WH-1000MX4', 'TX18' -> 'XT18'.
+    """
+    toks = rec.name.split(" ")
+    cands = _model_code_tokens(rec.name)
+    if not cands:
+        return None
+    rng.shuffle(cands)
+    for idx, tok in cands:
+        pair_positions = [
+            p for p in range(len(tok) - 1)
+            if tok[p].isascii() and tok[p].isalpha()
+            and tok[p + 1].isascii() and tok[p + 1].isalpha()
+            and tok[p].lower() != tok[p + 1].lower()
+        ]
+        if not pair_positions:
+            continue
+        pos = rng.choice(pair_positions)
+        toks[idx] = tok[:pos] + tok[pos + 1] + tok[pos] + tok[pos + 2:]
+        new = " ".join(toks)
+        if new != rec.name:
+            return rec.with_(name=new)
+    return None
+
+
+def code_format(rec: Record, rng: random.Random) -> Record | None:
+    """Alter hyphen/separator formatting inside a model code without changing characters.
+
+    Example: 'WH-1000XM4' -> 'WH1000XM4' (or 'PX20' -> 'PX-20').
+    """
+    toks = rec.name.split(" ")
+    cands = _model_code_tokens(rec.name)
+    if not cands:
+        return None
+    idx, tok = rng.choice(cands)
+    if "-" in tok:
+        new_tok = tok.replace("-", "")
+    else:
+        # Insert a hyphen at the first letter->digit or digit->letter boundary
+        m = re.search(r"([A-Za-z])(\d)|(\d)([A-Za-z])", tok)
+        if not m:
+            return None
+        split_at = m.start() + 1
+        new_tok = tok[:split_at] + "-" + tok[split_at:]
+    if new_tok == tok:
+        return None
+    toks[idx] = new_tok
+    return rec.with_(name=" ".join(toks))
+
+
 RECORD_EDITS: dict[str, Callable[[Record, random.Random], Record | None]] = {
     "typo": typo,
     "case_noise": case_noise,
@@ -199,6 +310,9 @@ RECORD_EDITS: dict[str, Callable[[Record, random.Random], Record | None]] = {
     "abbreviate": abbreviate,
     "number_format": number_format,
     "marketing_noise": marketing_noise,
+    "code_letter_typo": code_letter_typo,
+    "code_swap": code_swap,
+    "code_format": code_format,
 }
 
 

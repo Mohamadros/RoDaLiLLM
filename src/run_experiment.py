@@ -32,13 +32,18 @@ def parse_args(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", required=True, help="pair file (csv/json/jsonl/pkl, optionally .gz)")
     ap.add_argument("--out", required=True, help="output directory for this run")
-    ap.add_argument("--backend", choices=["anthropic", "openai", "mock"], default="mock")
+    ap.add_argument("--backend", choices=["anthropic", "openai", "edit_distance", "mock"], default="mock")
+    ap.add_argument("--edit-threshold", type=float, default=0.72,
+                    help="similarity threshold for --backend edit_distance (default: 0.72)")
     ap.add_argument("--model", default=None, help="model id (default: LLM_MODEL from .env)")
+    ap.add_argument("--env-file", default=".env", help="path to dotenv file (default: .env; e.g. .env.local)")
     ap.add_argument("--prompt", choices=PROMPT_NAMES, default="rule_guided")
     ap.add_argument("--domain", choices=list(DOMAINS), default="product",
                     help="'product' (Billiger.de, WDC, ...) or 'cd' (HPI freeDB CDs): sets prompt wording and field labels")
     ap.add_argument("--temperature", type=float, default=None,
                     help="omit to use the API default (some models only accept the default)")
+    ap.add_argument("--reasoning-effort", default=None,
+                    help="optional reasoning_effort (e.g. 'none' to disable thinking mode on local Qwen3)")
     ap.add_argument("--n-pos", type=int, default=None, help="sample this many match pairs")
     ap.add_argument("--n-neg", type=int, default=None, help="sample this many non-match pairs")
     ap.add_argument("--seed", type=int, default=42)
@@ -83,8 +88,8 @@ def flat(prefix: str, rec) -> dict:
 
 
 def main(argv=None) -> int:
-    load_dotenv()
     args = parse_args(argv)
+    load_dotenv(args.env_file, override=True)
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
 
@@ -106,7 +111,8 @@ def main(argv=None) -> int:
     set_domain(args.domain)
     matcher = make_matcher(args.backend, args.prompt, args.cache, model=args.model,
                            temperature=args.temperature, domain=args.domain,
-                           min_interval=args.min_interval)
+                           min_interval=args.min_interval, reasoning_effort=args.reasoning_effort,
+                           edit_threshold=args.edit_threshold)
 
     config = {
         **vars(args),

@@ -118,3 +118,145 @@ def test_end_to_end_mock_cd(tmp_path):
     # cd1 vs cd2 must never be merged by a negative transformation
     neg = attacks[(attacks["label"] == 0) & attacks["valid"]]
     assert not neg["attacked_left"].eq(neg["attacked_right"]).any()
+
+
+def test_env_file_flag_loads_custom_env(tmp_path, monkeypatch):
+    monkeypatch.delenv("LLM_MODEL", raising=False)
+    env_file = tmp_path / ".env.custom"
+    env_file.write_text("LLM_MODEL=meta-llama-3.1-8b-instruct\n", encoding="utf-8")
+    out = tmp_path / "env_run"
+    rc = main(["--data", str(SAMPLE), "--backend", "mock", "--env-file", str(env_file),
+               "--out", str(out), "--skip-attacks", "--cache", str(tmp_path / "c.jsonl"),
+               "--n-pos", "2", "--n-neg", "2", "--workers", "1"])
+    assert rc == 0
+    import os
+    assert os.environ.get("LLM_MODEL") == "meta-llama-3.1-8b-instruct"
+
+
+def test_all_prompts_build_for_both_domains():
+    from src.llm_matcher import PROMPT_NAMES, system_message
+    rec = Record(brand="Sony", name="Sony WH-1000XM4 Black")
+    for domain in ("product", "cd"):
+        for pname in PROMPT_NAMES:
+            txt = build_prompt(pname, rec, rec, domain=domain)
+            assert "Sony WH-1000XM4 Black" in txt
+            assert system_message(pname)
+    assert "1-2 sentence" in system_message("cot")
+    assert "one word" in system_message("typo_tolerant")
+
+
+def test_prompt_ablation_end_to_end_mock(tmp_path):
+    from src.prompt_ablation import main as ablation_main
+    out = tmp_path / "ablation"
+    rc = ablation_main([
+        "--data", str(SAMPLE),
+        "--backend", "mock",
+        "--prompts", "simple,rule_guided,typo_tolerant,few_shot",
+        "--transforms", "typo,case_noise,neg_lowercase_both",
+        "--out", str(out),
+        "--cache", str(tmp_path / "c.jsonl"),
+        "--workers", "1",
+    ])
+    assert rc == 0
+    for f in ["baseline_comparison.csv", "flip_rate_matrix.csv", "ablation_summary.md"]:
+        assert (out / f).exists()
+    bdf = pd.read_csv(out / "baseline_comparison.csv")
+    assert len(bdf) == 5  # 4 prompts + edit_distance baseline
+    mdf = pd.read_csv(out / "flip_rate_matrix.csv")
+    assert "diagnosis" in mdf.columns and "edit_distance" in mdf.columns and "typo" in set(mdf["transform"])
+    assert (out / "llm_only_failures.csv").exists()
+
+
+def test_model_code_detection_and_typos():
+    from src.transformations import code_format, code_letter_typo, code_swap, is_model_code
+    assert is_model_code("WH-1000XM4")
+    assert is_model_code("PX20")
+    assert is_model_code("GSR-18V-55")
+    assert not is_model_code("160cm")
+    assert not is_model_code("20000mAh")
+    assert not is_model_code("18V")
+    assert not is_model_code("Headphones")
+
+    rec = Record(brand="Sony", name="Sony WH-1000XM4 Wireless Headphones Black")
+    t1 = code_letter_typo(rec, random.Random(1))
+    assert t1 is not None and t1.name != rec.name
+    assert numbers(t1.name) == numbers(rec.name)  # digits preserved!
+
+    t2 = code_swap(rec, random.Random(1))
+    assert t2 is not None and t2.name != rec.name
+    assert numbers(t2.name) == numbers(rec.name)
+
+    t3 = code_format(rec, random.Random(1))
+    assert t3 is not None and "WH1000XM4" in t3.name
+
+
+def test_edit_distance_matcher_handles_model_code_typo_vs_real_variant():
+    from src.edit_distance_matcher import EditDistanceMatcher
+    matcher = EditDistanceMatcher(threshold=0.72)
+    base = Record(brand="Sony", name="Sony WH-1000XM4 Wireless Headphones Black")
+    typo_variant = Record(brand="Sony", name="Sony WH-1000XN4 Wireless Headphones Black")
+    next_gen = Record(brand="Sony", name="Sony WH-1000XM5 Wireless Headphones Black")
+    assert matcher.predict_records(base, typo_variant)["pred"] == 1
+    assert matcher.predict_records(base, next_gen)["pred"] == 0
+
+
+def test_prepare_data_all_three_adapters_and_registry(tmp_path):
+    import json
+    from src.prepare_data import CANONICAL_COLUMNS, main as prep_main
+
+    # 1. hpi_tsv adapter (using cddb fixture) + attack export
+    out_cddb = tmp_path / "out_cddb"
+    rc = prep_main([
+        "--format", "hpi_tsv", "--input", str(CDDB), "--name", "cddb_test",
+        "--domain", "cd", "--out", str(out_cddb), "--export-attacks",
+        "--attack-transforms", "typo,case_noise",
+    ])
+    assert rc == 0
+    df_cd = pd.read_csv(out_cddb / "pairs.csv")
+    assert list(df_cd.columns) == CANONICAL_COLUMNS and len(df_cd) == 3
+    card = json.loads((out_cddb / "dataset_card.json").read_text(encoding="utf-8"))
+    assert card["stats"]["n_matches"] == 1 and "attacked_pairs" in card["files"]
+    assert (out_cddb / "attacked_pairs.csv").exists()
+
+    # 2. two_table adapter (Magellan / Abt-Buy layout)
+    tt_dir = tmp_path / "abt_buy"
+    tt_dir.mkdir()
+    (tt_dir / "tableA.csv").write_text(
+        "id,brand,name,description,price\n"
+        "a1,Sony,Sony WH-1000XM4 Black,ANC Headphones,279\n"
+        "a2,Sony,Sony WH-1000XM5 Black,ANC Headphones,349\n",
+        encoding="utf-8",
+    )
+    (tt_dir / "tableB.csv").write_text(
+        "id,brand,name,description,price\n"
+        "b1,Sony,Sony WH-1000XM4 Wireless Black,Over-ear ANC,269\n",
+        encoding="utf-8",
+    )
+    (tt_dir / "test.csv").write_text("ltable_id,rtable_id,label\na1,b1,1\na2,b1,0\n", encoding="utf-8")
+
+    out_tt = tmp_path / "out_tt"
+    rc = prep_main([
+        "--format", "two_table", "--input", str(tt_dir), "--name", "abt_buy_mini",
+        "--domain", "product", "--out", str(out_tt),
+    ])
+    assert rc == 0
+    df_tt = pd.read_csv(out_tt / "pairs.csv")
+    assert len(df_tt) == 2 and df_tt["label"].tolist() == [1, 0]
+    card_tt = json.loads((out_tt / "dataset_card.json").read_text(encoding="utf-8"))
+    assert card_tt["stats"]["pairs_with_model_codes"] == 2
+
+    # 3. Registry mode with pair_table + catalog output
+    reg_path = tmp_path / "datasets.json"
+    reg_path.write_text(json.dumps({
+        "datasets": [
+            {"name": "sample_mini", "format": "pair_table", "domain": "product",
+             "input": str(SAMPLE), "out": str(tmp_path / "reg_out")},
+            {"name": "missing_ds", "format": "pair_table", "domain": "product",
+             "input": str(tmp_path / "does_not_exist.csv"), "out": str(tmp_path / "skip_out")},
+        ]
+    }), encoding="utf-8")
+    cat_path = tmp_path / "CATALOG.md"
+    rc = prep_main(["--from-registry", str(reg_path), "--all", "--catalog-out", str(cat_path)])
+    assert rc == 0
+    assert (tmp_path / "reg_out" / "pairs.csv").exists()
+    assert cat_path.exists() and "sample_mini" in cat_path.read_text(encoding="utf-8")

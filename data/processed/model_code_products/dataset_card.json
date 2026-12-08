@@ -1,0 +1,46 @@
+{
+  "name": "model_code_products",
+  "domain": "product",
+  "format": "pair_table",
+  "source": "Controlled diagnostic benchmark (Attacker C, RoDaLi WiSe 2026/27)",
+  "notes": "30 electronics product pairs (15 matches with model codes, 15 hard variant non-matches) for testing model-code typos vs. edit distance.",
+  "created_utc": "2026-12-08T14:24:59+00:00",
+  "files": {
+    "pairs": "pairs.csv",
+    "attacked_pairs": "attacked_pairs.csv"
+  },
+  "schema": [
+    "pair_id",
+    "label",
+    "id_left",
+    "brand_left",
+    "title_left",
+    "description_left",
+    "price_left",
+    "id_right",
+    "brand_right",
+    "title_right",
+    "description_right",
+    "price_right"
+  ],
+  "stats": {
+    "n_pairs": 30,
+    "n_matches": 15,
+    "n_non_matches": 15,
+    "match_ratio": 0.5,
+    "pairs_with_model_codes": 30,
+    "pct_with_model_codes": 1.0
+  },
+  "sha256_pairs_csv": "7cf76f755dca2aad28bafe598cbb0a68982b1307100fabf3bd85a1228defb6a2",
+  "attack_export": {
+    "seed": 42,
+    "transforms": [
+      "code_letter_typo",
+      "code_swap",
+      "code_format",
+      "typo"
+    ],
+    "n_valid_attacked_pairs": 59,
+    "sha256_attacked_pairs_csv": "b26e377c433a1b73e805c4a04a24100506580fa9db0044870debac1c5e3fd4b3"
+  }
+}

@@ -1,0 +1,261 @@
+case_id,transform,label,original_left,original_right,attacked_left,attacked_right,label_still_correct (y/n),realistic (y/n),notes
+m1#r1::code_letter_typo::0,code_letter_typo,1,"Brand: Sony
+Name: Sony WH-1000XM4 Wireless Noise Cancelling Headphones Black
+Description: Over-ear Bluetooth ANC headphones, 30h battery, black
+Price: 279.00 EUR","Brand: Sony
+Name: Sony WH-1000XM4 Wireless Over-Ear Headphones Black
+Description: Bluetooth noise cancelling headphones, 30h battery, black
+Price: 269.00 EUR","Brand: Sony
+Name: Sony WH-1000XM4 Wireless Noise Cancelling Headphones Black
+Description: Over-ear Bluetooth ANC headphones, 30h battery, black
+Price: 279.00 EUR","Brand: Sony
+Name: Sony EH-1000XM4 Wireless Over-Ear Headphones Black
+Description: Bluetooth noise cancelling headphones, 30h battery, black
+Price: 269.00 EUR",,,
+m2#r2::code_swap::0,code_swap,1,"Brand: Canon
+Name: Canon EOS-R6 Mirrorless Camera Body
+Description: Full-frame 20MP mirrorless camera body, 4K60 video
+Price: 2199.00 EUR","Brand: Canon
+Name: Canon EOS-R6 Full-Frame Mirrorless Camera Body
+Description: 20MP mirrorless digital camera body, 4K video
+Price: 2149.00 EUR","Brand: Canon
+Name: Canon EOS-R6 Mirrorless Camera Body
+Description: Full-frame 20MP mirrorless camera body, 4K60 video
+Price: 2199.00 EUR","Brand: Canon
+Name: Canon ESO-R6 Full-Frame Mirrorless Camera Body
+Description: 20MP mirrorless digital camera body, 4K video
+Price: 2149.00 EUR",,,
+m9#r9::code_format::0,code_format,1,"Brand: Garmin
+Name: Garmin Forerunner FR-265 GPS Running Watch Black
+Description: AMOLED GPS smartwatch for runners, black, 46mm
+Price: 449.00 EUR","Brand: Garmin
+Name: Garmin FR-265 Forerunner GPS Running Watch Black
+Description: AMOLED GPS running watch, 46mm, black
+Price: 429.00 EUR","Brand: Garmin
+Name: Garmin Forerunner FR-265 GPS Running Watch Black
+Description: AMOLED GPS smartwatch for runners, black, 46mm
+Price: 449.00 EUR","Brand: Garmin
+Name: Garmin FR265 Forerunner GPS Running Watch Black
+Description: AMOLED GPS running watch, 46mm, black
+Price: 429.00 EUR",,,
+m4#r4::code_swap::0,code_swap,1,"Brand: Bosch
+Name: Bosch Professional GSR-18V-55 Cordless Drill Driver
+Description: 18V brushless cordless drill driver, 55 Nm torque
+Price: 169.00 EUR","Brand: Bosch
+Name: Bosch GSR-18V-55 Professional Cordless Drill Driver
+Description: Brushless 18V cordless drill, 55 Nm torque
+Price: 159.00 EUR","Brand: Bosch
+Name: Bosch Professional GSR-18V-55 Cordless Drill Driver
+Description: 18V brushless cordless drill driver, 55 Nm torque
+Price: 169.00 EUR","Brand: Bosch
+Name: Bosch SGR-18V-55 Professional Cordless Drill Driver
+Description: Brushless 18V cordless drill, 55 Nm torque
+Price: 159.00 EUR",,,
+m12#r12::code_swap::0,code_swap,1,"Brand: Sennheiser
+Name: Sennheiser HD-660S2 Open-Back Audiophile Headphones
+Description: 300 Ohm open-back studio headphones, black
+Price: 499.00 EUR","Brand: Sennheiser
+Name: Sennheiser HD-660S2 Open-Back Studio Headphones
+Description: Audiophile open-back headphones, 300 Ohm, black
+Price: 479.00 EUR","Brand: Sennheiser
+Name: Sennheiser HD-660S2 Open-Back Audiophile Headphones
+Description: 300 Ohm open-back studio headphones, black
+Price: 499.00 EUR","Brand: Sennheiser
+Name: Sennheiser DH-660S2 Open-Back Studio Headphones
+Description: Audiophile open-back headphones, 300 Ohm, black
+Price: 479.00 EUR",,,
+m14#r14::code_swap::0,code_swap,1,"Brand: Tecora
+Name: Tecora Cordless Drill TX18 18V with 2x 2.0Ah Batteries
+Description: 18V drill, 2x 2.0Ah batteries, charger and case
+Price: 149.00 EUR","Brand: Tecora
+Name: Tecora TX18 Cordless Drill 18V 2x 2.0Ah Batteries
+Description: Cordless drill 18V, 2x 2.0Ah batteries, charger and case
+Price: 139.00 EUR","Brand: Tecora
+Name: Tecora Cordless Drill TX18 18V with 2x 2.0Ah Batteries
+Description: 18V drill, 2x 2.0Ah batteries, charger and case
+Price: 149.00 EUR","Brand: Tecora
+Name: Tecora XT18 Cordless Drill 18V 2x 2.0Ah Batteries
+Description: Cordless drill 18V, 2x 2.0Ah batteries, charger and case
+Price: 139.00 EUR",,,
+m15#r15::code_format::0,code_format,1,"Brand: Nikon
+Name: Nikon Z6-II Full-Frame Mirrorless Camera Body
+Description: 24.5MP full-frame mirrorless camera body, dual EXPEED 6
+Price: 1699.00 EUR","Brand: Nikon
+Name: Nikon Z6-II Mirrorless Camera Body
+Description: 24.5MP full-frame camera body, dual EXPEED 6
+Price: 1649.00 EUR","Brand: Nikon
+Name: Nikon Z6-II Full-Frame Mirrorless Camera Body
+Description: 24.5MP full-frame mirrorless camera body, dual EXPEED 6
+Price: 1699.00 EUR","Brand: Nikon
+Name: Nikon Z6II Mirrorless Camera Body
+Description: 24.5MP full-frame camera body, dual EXPEED 6
+Price: 1649.00 EUR",,,
+m7#r7::code_swap::0,code_swap,1,"Brand: Dell
+Name: Dell XPS-9340 Laptop 13.4 inch 16GB 512GB Silver
+Description: Intel Core Ultra 7, 16GB RAM, 512GB SSD, platinum silver
+Price: 1599.00 EUR","Brand: Dell
+Name: Dell XPS-9340 13.4 inch Laptop 16GB 512GB Silver
+Description: Core Ultra 7, 16GB RAM, 512GB SSD, silver
+Price: 1549.00 EUR","Brand: Dell
+Name: Dell XPS-9340 Laptop 13.4 inch 16GB 512GB Silver
+Description: Intel Core Ultra 7, 16GB RAM, 512GB SSD, platinum silver
+Price: 1599.00 EUR","Brand: Dell
+Name: Dell PXS-9340 13.4 inch Laptop 16GB 512GB Silver
+Description: Core Ultra 7, 16GB RAM, 512GB SSD, silver
+Price: 1549.00 EUR",,,
+m12#r12::typo::0,typo,1,"Brand: Sennheiser
+Name: Sennheiser HD-660S2 Open-Back Audiophile Headphones
+Description: 300 Ohm open-back studio headphones, black
+Price: 499.00 EUR","Brand: Sennheiser
+Name: Sennheiser HD-660S2 Open-Back Studio Headphones
+Description: Audiophile open-back headphones, 300 Ohm, black
+Price: 479.00 EUR","Brand: Sennheiser
+Name: Sennheiser HD-660S2 Open-Back Audiophile Headphones
+Description: 300 Ohm open-back studio headphones, black
+Price: 499.00 EUR","Brand: Sennheiser
+Name: Sennheiser HD-660S2 Open-Back Studio Heaadphones
+Description: Audiophile open-back headphones, 300 Ohm, black
+Price: 479.00 EUR",,,
+m4#r4::code_letter_typo::0,code_letter_typo,1,"Brand: Bosch
+Name: Bosch Professional GSR-18V-55 Cordless Drill Driver
+Description: 18V brushless cordless drill driver, 55 Nm torque
+Price: 169.00 EUR","Brand: Bosch
+Name: Bosch GSR-18V-55 Professional Cordless Drill Driver
+Description: Brushless 18V cordless drill, 55 Nm torque
+Price: 159.00 EUR","Brand: Bosch
+Name: Bosch Professional GSR-18V-55 Cordless Drill Driver
+Description: 18V brushless cordless drill driver, 55 Nm torque
+Price: 169.00 EUR","Brand: Bosch
+Name: Bosch GSR-18C-55 Professional Cordless Drill Driver
+Description: Brushless 18V cordless drill, 55 Nm torque
+Price: 159.00 EUR",,,
+m13#r13::code_swap::0,code_swap,1,"Brand: Brightline
+Name: Brightline Powerbank PX20 20000mAh USB-C White
+Description: 20000mAh portable powerbank, USB-C PD 20W, white
+Price: 29.99 EUR","Brand: Brightline
+Name: Brightline PX20 Powerbank 20000mAh USB-C White
+Description: Portable powerbank 20000mAh, 20W USB-C PD, white
+Price: 27.49 EUR","Brand: Brightline
+Name: Brightline Powerbank PX20 20000mAh USB-C White
+Description: 20000mAh portable powerbank, USB-C PD 20W, white
+Price: 29.99 EUR","Brand: Brightline
+Name: Brightline XP20 Powerbank 20000mAh USB-C White
+Description: Portable powerbank 20000mAh, 20W USB-C PD, white
+Price: 27.49 EUR",,,
+m1#r1::typo::0,typo,1,"Brand: Sony
+Name: Sony WH-1000XM4 Wireless Noise Cancelling Headphones Black
+Description: Over-ear Bluetooth ANC headphones, 30h battery, black
+Price: 279.00 EUR","Brand: Sony
+Name: Sony WH-1000XM4 Wireless Over-Ear Headphones Black
+Description: Bluetooth noise cancelling headphones, 30h battery, black
+Price: 269.00 EUR","Brand: Sony
+Name: Sony WH-1000XM4 Wireless Noise Cancelling Headphones Black
+Description: Over-ear Bluetooth ANC headphones, 30h battery, black
+Price: 279.00 EUR","Brand: Sony
+Name: Siny WH-1000XM4 Wireless Over-Ear Headphones Black
+Description: Bluetooth noise cancelling headphones, 30h battery, black
+Price: 269.00 EUR",,,
+m10#r10::code_letter_typo::0,code_letter_typo,1,"Brand: Philips
+Name: Philips Airfryer HD9252 Essential Black
+Description: 4.1L hot air fryer, Rapid Air technology, black
+Price: 109.00 EUR","Brand: Philips
+Name: Philips HD9252 Essential Airfryer Black
+Description: 4.1L air fryer, Rapid Air, black
+Price: 99.90 EUR","Brand: Philips
+Name: Philips Airfryer HD9252 Essential Black
+Description: 4.1L hot air fryer, Rapid Air technology, black
+Price: 109.00 EUR","Brand: Philips
+Name: Philips JD9252 Essential Airfryer Black
+Description: 4.1L air fryer, Rapid Air, black
+Price: 99.90 EUR",,,
+m8#r8::typo::0,typo,1,"Brand: Dyson
+Name: Dyson V15-SV47 Detect Cordless Stick Vacuum
+Description: Cordless stick vacuum with laser dust detection, 60 min runtime
+Price: 699.00 EUR","Brand: Dyson
+Name: Dyson V15-SV47 Detect Cordless Vacuum
+Description: Cordless vacuum cleaner with laser dust detection
+Price: 679.00 EUR","Brand: Dyson
+Name: Dyson V15-SV47 Detect Cordless Stick Vacuum
+Description: Cordless stick vacuum with laser dust detection, 60 min runtime
+Price: 699.00 EUR","Brand: Dyson
+Name: Dyson V15-SV47 Deect Cordless Vacuum
+Description: Cordless vacuum cleaner with laser dust detection
+Price: 679.00 EUR",,,
+m3#r3::code_letter_typo::0,code_letter_typo,1,"Brand: Samsung
+Name: Samsung Galaxy S24 Ultra SM-S928B 256GB Titanium Black
+Description: 6.8 inch AMOLED smartphone, 256GB storage, titanium black
+Price: 1249.00 EUR","Brand: Samsung
+Name: Samsung SM-S928B Galaxy S24 Ultra 256GB Titanium Black
+Description: 6.8 inch smartphone, 256GB storage, titanium black
+Price: 1199.00 EUR","Brand: Samsung
+Name: Samsung Galaxy S24 Ultra SM-S928B 256GB Titanium Black
+Description: 6.8 inch AMOLED smartphone, 256GB storage, titanium black
+Price: 1249.00 EUR","Brand: Samsung
+Name: Samsung SN-S928B Galaxy S24 Ultra 256GB Titanium Black
+Description: 6.8 inch smartphone, 256GB storage, titanium black
+Price: 1199.00 EUR",,,
+m5#r5::code_swap::0,code_swap,1,"Brand: Logitech
+Name: Logitech MX-Master-3S Wireless Ergonomic Mouse Graphite
+Description: 8000 DPI quiet-click wireless ergonomic mouse, graphite
+Price: 99.90 EUR","Brand: Logitech
+Name: Logitech MX-Master-3S Wireless Mouse Graphite
+Description: Ergonomic wireless mouse, 8000 DPI, graphite
+Price: 94.90 EUR","Brand: Logitech
+Name: Logitech MX-Master-3S Wireless Ergonomic Mouse Graphite
+Description: 8000 DPI quiet-click wireless ergonomic mouse, graphite
+Price: 99.90 EUR","Brand: Logitech
+Name: Logitech MX-Msater-3S Wireless Mouse Graphite
+Description: Ergonomic wireless mouse, 8000 DPI, graphite
+Price: 94.90 EUR",,,
+m2#r2::code_format::0,code_format,1,"Brand: Canon
+Name: Canon EOS-R6 Mirrorless Camera Body
+Description: Full-frame 20MP mirrorless camera body, 4K60 video
+Price: 2199.00 EUR","Brand: Canon
+Name: Canon EOS-R6 Full-Frame Mirrorless Camera Body
+Description: 20MP mirrorless digital camera body, 4K video
+Price: 2149.00 EUR","Brand: Canon
+Name: Canon EOS-R6 Mirrorless Camera Body
+Description: Full-frame 20MP mirrorless camera body, 4K60 video
+Price: 2199.00 EUR","Brand: Canon
+Name: Canon EOSR6 Full-Frame Mirrorless Camera Body
+Description: 20MP mirrorless digital camera body, 4K video
+Price: 2149.00 EUR",,,
+m2#r2::code_letter_typo::0,code_letter_typo,1,"Brand: Canon
+Name: Canon EOS-R6 Mirrorless Camera Body
+Description: Full-frame 20MP mirrorless camera body, 4K60 video
+Price: 2199.00 EUR","Brand: Canon
+Name: Canon EOS-R6 Full-Frame Mirrorless Camera Body
+Description: 20MP mirrorless digital camera body, 4K video
+Price: 2149.00 EUR","Brand: Canon
+Name: Canon EOS-R6 Mirrorless Camera Body
+Description: Full-frame 20MP mirrorless camera body, 4K60 video
+Price: 2199.00 EUR","Brand: Canon
+Name: Canon EOS-E6 Full-Frame Mirrorless Camera Body
+Description: 20MP mirrorless digital camera body, 4K video
+Price: 2149.00 EUR",,,
+m14#r14::code_format::0,code_format,1,"Brand: Tecora
+Name: Tecora Cordless Drill TX18 18V with 2x 2.0Ah Batteries
+Description: 18V drill, 2x 2.0Ah batteries, charger and case
+Price: 149.00 EUR","Brand: Tecora
+Name: Tecora TX18 Cordless Drill 18V 2x 2.0Ah Batteries
+Description: Cordless drill 18V, 2x 2.0Ah batteries, charger and case
+Price: 139.00 EUR","Brand: Tecora
+Name: Tecora Cordless Drill TX18 18V with 2x 2.0Ah Batteries
+Description: 18V drill, 2x 2.0Ah batteries, charger and case
+Price: 149.00 EUR","Brand: Tecora
+Name: Tecora TX-18 Cordless Drill 18V 2x 2.0Ah Batteries
+Description: Cordless drill 18V, 2x 2.0Ah batteries, charger and case
+Price: 139.00 EUR",,,
+m5#r5::typo::0,typo,1,"Brand: Logitech
+Name: Logitech MX-Master-3S Wireless Ergonomic Mouse Graphite
+Description: 8000 DPI quiet-click wireless ergonomic mouse, graphite
+Price: 99.90 EUR","Brand: Logitech
+Name: Logitech MX-Master-3S Wireless Mouse Graphite
+Description: Ergonomic wireless mouse, 8000 DPI, graphite
+Price: 94.90 EUR","Brand: Logitech
+Name: Logitech MX-Master-3S Wireless Ergonomic Mouse Graphite
+Description: 8000 DPI quiet-click wireless ergonomic mouse, graphite
+Price: 99.90 EUR","Brand: Logitech
+Name: Logitech MX-Master-3S Wireless Mouse Graphhite
+Description: Ergonomic wireless mouse, 8000 DPI, graphite
+Price: 94.90 EUR",,,

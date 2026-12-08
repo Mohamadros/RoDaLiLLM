@@ -1,0 +1,21 @@
+# Non-thinking wrapper around Hugging Face Qwen3-4B GGUF (zero extra weights).
+# Usage:
+#   ollama pull hf.co/Qwen/Qwen3-4B-GGUF:Q4_K_M
+#   ollama create qwen3-4b-nothink -f Modelfile.qwen3-4b-nothink
+FROM hf.co/Qwen/Qwen3-4B-GGUF:Q4_K_M
+PARAMETER num_ctx 4096
+TEMPLATE """{{- if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}
+{{- range .Messages }}
+{{- if eq .Role "user" }}<|im_start|>user
+{{ .Content }}<|im_end|>
+{{ else if eq .Role "assistant" }}<|im_start|>assistant
+{{ .Content }}<|im_end|>
+{{ end }}
+{{- end }}<|im_start|>assistant
+<think>
+
+</think>
+
+"""

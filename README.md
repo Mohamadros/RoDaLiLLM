@@ -19,24 +19,35 @@ labelled pairs ──► LLM matcher (baseline) ──► metrics on originals
 
 | Module | Purpose |
 |---|---|
+| `src/prepare_data.py` | Automated dataset preparation (`hpi_tsv`, `two_table`, `pair_table`) + `dataset_card.json` + shareable `attacked_pairs.csv` & `CATALOG.md` |
 | `src/load_data.py` | Loads pair files (CSV/JSON/JSONL/PKL, gzipped too), auto-detects `title_left`/`title_right` etc., stratified sampling |
-| `src/llm_matcher.py` | Prompts (`simple`, `rule_guided`), OpenAI-compatible API client, YES/NO parsing, response cache, offline `mock` backend |
-| `src/transformations.py` | Positive edits (typo, abbreviation, word order, casing, number format, marketing noise, dropping brand/description) and negative edits; validators |
+| `src/llm_matcher.py` | Prompts (`simple`, `rule_guided`, `typo_tolerant`, `few_shot`, `cot`), OpenAI-compatible API client, YES/NO parsing, response cache |
+| `src/edit_distance_matcher.py` | Classic Levenshtein + numeric-conflict baseline (`--backend edit_distance`) for isolating LLM-specific failures |
+| `src/transformations.py` | Positive edits (including model-code typos: `code_letter_typo`, `code_swap`, `code_format`) and negative edits; validators |
 | `src/attack_generator.py` | Applies single transformations and k-wise combinations with fixed seeds |
 | `src/evaluate.py` | Precision/recall/F1 for the match class, flip rate, error rate |
-| `src/run_experiment.py` | CLI that runs everything and writes all results |
+| `src/run_experiment.py` | CLI that runs baseline + attacks for one prompt/backend |
+| `src/prompt_ablation.py` | Runs multiple prompts side-by-side + edit-distance baseline, builds `flip_rate_matrix.csv` and `llm_only_failures.csv` |
 
 ## Setup
 
 ```bash
 python -m venv .venv && source .venv/bin/activate    # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env        # then put your API key/model into .env (never commit .env)
-python -m pytest -q         # 17 tests, all offline
+cp .env.example .env        # defaults to local Ollama + Hugging Face Qwen3-4B (never commit .env)
+python -m pytest -q         # offline tests
 ```
 
-Any OpenAI-compatible endpoint works: OpenAI (`https://api.openai.com/v1`), OpenRouter,
-Groq, or a free local model via Ollama (`http://localhost:11434/v1`, no key needed).
+### Local small open model (recommended: Ollama + Hugging Face)
+
+Install [Ollama](https://ollama.com/) (`brew install ollama` on macOS), start it (`brew services start ollama` or `ollama serve`), pull the small Hugging Face model, and create the fast non-thinking wrapper (0 extra disk space):
+
+```bash
+ollama pull hf.co/Qwen/Qwen3-4B-GGUF:Q4_K_M
+ollama create qwen3-4b-nothink -f Modelfile.qwen3-4b-nothink
+```
+
+Any other OpenAI-compatible endpoint also works (`LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL` in `.env`, or pass `--env-file <path>`).
 
 ## 1. Get the data
 

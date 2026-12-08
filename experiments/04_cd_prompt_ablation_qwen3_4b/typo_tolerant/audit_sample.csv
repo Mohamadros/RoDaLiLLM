@@ -1,0 +1,177 @@
+case_id,transform,label,original_left,original_right,attacked_left,attacked_right,label_still_correct (y/n),realistic (y/n),notes
+7525#8995::drop_description::0,drop_description,1,"Artist: Garbage
+Title: Version 2.0
+Details: Genre: Alt. Rock; freeDB category: rock; Tracks (12): Temptation Waits | I Think I'm Paranoid | When I Grow Up | Medication | Special | Hammering in My Head | Push It | The Trick Is To Keep Breathing | Dumb | Sleep Together | Wicked Ways | You Look So Fine","Artist: Garbage
+Title: Version 2.0
+Details: freeDB category: rock; Tracks (12): Temptation | I think I'm paranoid | When I grow up | Medication | Special | Hammering in my head | Push it | The trick is to keep breathing | Dumb | Sleep together | Wicked ways | You look so fine","Artist: Garbage
+Title: Version 2.0
+Details: Genre: Alt. Rock; freeDB category: rock; Tracks (12): Temptation Waits | I Think I'm Paranoid | When I Grow Up | Medication | Special | Hammering in My Head | Push It | The Trick Is To Keep Breathing | Dumb | Sleep Together | Wicked Ways | You Look So Fine","Artist: Garbage
+Title: Version 2.0",,,
+100723#102541::neg_shared_noise::0,neg_shared_noise,0,"Artist: The rockefellas
+Title: The only Year
+Details: freeDB category: folk; Tracks (14): 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14","Artist: Billy McLaughlin
+Title: Acoustic Original
+Details: Genre: New Age; freeDB category: misc; Year: 2002; Tracks (12): Tsavo (edit) | 11 | County Wicklow Mystic | Fingerdance | The Bow and the Arrow | Breaking of the Shells | Candleman | Coffee Break | Jardin Secreto | Helms Place | Hold on to Forever | Norma's Shuffle","Artist: The rockefellas
+Title: - Full Album The only Year
+Details: freeDB category: folk; Tracks (14): 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14","Artist: Billy McLaughlin
+Title: - Full Album Acoustic Original
+Details: Genre: New Age; freeDB category: misc; Year: 2002; Tracks (12): Tsavo (edit) | 11 | County Wicklow Mystic | Fingerdance | The Bow and the Arrow | Breaking of the Shells | Candleman | Coffee Break | Jardin Secreto | Helms Place | Hold on to Forever | Norma's Shuffle",,,
+6944#9868::case_noise::0,case_noise,1,"Artist: Ben Harper
+Title: The will to live
+Details: freeDB category: rock; Tracks (12): Faded | Homeless child | Number three | Roses from my friend | Jah work | I want to be ready | The will to live | Ashes | Widow of a living man | Glory & consequences' | Mama's trippin' | I shall not walk alone","Artist: Ben Harper
+Title: The will to live
+Details: Genre: Blues; freeDB category: blues; Year: 1997; Tracks (12): Faded | Homeless Child | Number Three | Roses From My Friends | Jah Work | I Want To Be Ready | The Will To Live | Ashes | Widow Of A Living Man | Glory & Consequence | Mama's Trippin' | I Shall Not Walk Alone","Artist: Ben Harper
+Title: The will to live
+Details: freeDB category: rock; Tracks (12): Faded | Homeless child | Number three | Roses from my friend | Jah work | I want to be ready | The will to live | Ashes | Widow of a living man | Glory & consequences' | Mama's trippin' | I shall not walk alone","Artist: Ben Harper
+Title: the will to live
+Details: Genre: Blues; freeDB category: blues; Year: 1997; Tracks (12): Faded | Homeless Child | Number Three | Roses From My Friends | Jah Work | I Want To Be Ready | The Will To Live | Ashes | Widow Of A Living Man | Glory & Consequence | Mama's Trippin' | I Shall Not Walk Alone",,,
+108603#108682::neg_shared_noise::0,neg_shared_noise,0,"Artist: Turtle Bay Country Club
+Title: Dub Decade
+Details: Genre: Reggae; freeDB category: reggae; Year: 2002; Tracks (13): Patrice - Love (Arfmann DUB) | Turtle Bay Country Club - Silicon (Arfmann & Milan DUB) | Absolute Beginner - Pissen from outta Space (Arfmann DUB) | Turtle Bay Country Club  - Sisters keepers DUB | Patrice - Good (Arfmann DUB) | Zion Train vs. Kastrierte Philosophen - Castrated DUB | Das Department - Vernetzt (Arfmann DUB) | Jan Delay - Vergiftet (Arfmann & Jan Delay DUB) | Di Iries - Arfmann & Tom Fleischhauer DUB | Majestic Warriors  - The Stock 3 (Arfmann  & Majestic Warriors DUB) | Readykill  - Demon (Arfmann DUB Mix) | Arfma …","Artist: Various Artists
+Title: Reggae Hits Volume one
+Details: Genre: Reggae; freeDB category: reggae; Year: 1986; Tracks (12): Barrington Levi / Under me sensi | Sugar Minott / Herbman Hustling | Tony Tuff / Mix me down | Neville Brown / Haul & pull up | Gregory Isaacs / Lovers magic | Dennis Brown / Someone special | Natural touch / Gimme good loving | Sandra Reid / Feel So Good | Carol Campbell / Between me and you | Paulette Tajah / 'cos you love me baby | Aswad / Roots rocking | Investigators / Woman I need your loving","Artist: Turtle Bay Country Club
+Title: Dub Decade - [Import]
+Details: Genre: Reggae; freeDB category: reggae; Year: 2002; Tracks (13): Patrice - Love (Arfmann DUB) | Turtle Bay Country Club - Silicon (Arfmann & Milan DUB) | Absolute Beginner - Pissen from outta Space (Arfmann DUB) | Turtle Bay Country Club  - Sisters keepers DUB | Patrice - Good (Arfmann DUB) | Zion Train vs. Kastrierte Philosophen - Castrated DUB | Das Department - Vernetzt (Arfmann DUB) | Jan Delay - Vergiftet (Arfmann & Jan Delay DUB) | Di Iries - Arfmann & Tom Fleischhauer DUB | Majestic Warriors  - The Stock 3 (Arfmann  & Majestic Warriors DUB) | Readykill  - Demon (Arfmann DUB Mix) | Arfma …","Artist: Various Artists
+Title: Reggae Hits Volume one - [Import]
+Details: Genre: Reggae; freeDB category: reggae; Year: 1986; Tracks (12): Barrington Levi / Under me sensi | Sugar Minott / Herbman Hustling | Tony Tuff / Mix me down | Neville Brown / Haul & pull up | Gregory Isaacs / Lovers magic | Dennis Brown / Someone special | Natural touch / Gimme good loving | Sandra Reid / Feel So Good | Carol Campbell / Between me and you | Paulette Tajah / 'cos you love me baby | Aswad / Roots rocking | Investigators / Woman I need your loving",,,
+102767#106257::neg_shared_noise::0,neg_shared_noise,0,"Artist: Terminal Choice
+Title: Ominous Future
+Details: freeDB category: misc; Tracks (13): The saviour | No chance (Anger Version) | Animal | Armageddon | In your soul | Human hunter | Universe of love | Time | On the battlefield | My way | New world | I kissed her | Perverted loce","Artist: Rapunzel M.A.P
+Title: Raw Live Real
+Details: freeDB category: rock; Tracks (14): I Want You Back Again | Don't Quit | Feather | Vampire's Sad Song | Superhighway | Memories Indoors | Hologram Girl | Only The Old | Ultra Violet Eyes | Twist Twist | Time | Make Up | For Better Or For Worse | Ultra Violet Eyes - Firing Cylinders Mix","Artist: Terminal Choice
+Title: CD Ominous Future
+Details: freeDB category: misc; Tracks (13): The saviour | No chance (Anger Version) | Animal | Armageddon | In your soul | Human hunter | Universe of love | Time | On the battlefield | My way | New world | I kissed her | Perverted loce","Artist: Rapunzel M.A.P
+Title: CD Raw Live Real
+Details: freeDB category: rock; Tracks (14): I Want You Back Again | Don't Quit | Feather | Vampire's Sad Song | Superhighway | Memories Indoors | Hologram Girl | Only The Old | Ultra Violet Eyes | Twist Twist | Time | Make Up | For Better Or For Worse | Ultra Violet Eyes - Firing Cylinders Mix",,,
+5324#7847::typo::0,typo,1,"Artist: Tracy Chapman
+Title: Tracy Chapman
+Details: freeDB category: misc; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the LInes | Behind the wall | Baby can I hold you | Mountains o' things | She's got her ticket | Why | For my lover | If not now | For you","Artist: Tracy Chapman
+Title: Tracy Chapman
+Details: Genre: Rock; freeDB category: rock; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the lines | Behind the wall | Baby can i hold you | Mountains o' things | She's got her ticket | Why? | For my lover | If not now... | For you","Artist: Tracy Chapman
+Title: Tracy Chapman
+Details: freeDB category: misc; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the LInes | Behind the wall | Baby can I hold you | Mountains o' things | She's got her ticket | Why | For my lover | If not now | For you","Artist: Tracy Chapman
+Title: Tracy Chaman
+Details: Genre: Rock; freeDB category: rock; Year: 1988; Tracks (11): Talkin' bout a revolution | Fast car | Across the lines | Behind the wall | Baby can i hold you | Mountains o' things | She's got her ticket | Why? | For my lover | If not now... | For you",,,
+10253#10368::case_noise::0,case_noise,1,"Artist: Enya
+Title: Shepherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | Ebudae | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | Afer Ventus | Smaointe...","Artist: Enya
+Title: Shepherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | EbudÃ¦ | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | After Ventus | Smaointe","Artist: Enya
+Title: Shepherd Moons
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | Ebudae | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | Afer Ventus | Smaointe...","Artist: Enya
+Title: SHEPHERD MOONS
+Details: Genre: New Age; freeDB category: newage; Year: 1991; Tracks (12): Shepherd Moons | Caribbean Blue | How Can I Keep From Singing? | EbudÃ¦ | Angeles | No Holly For Miss Quinn | Book Of Days | Evacuee | LothlÃ³rien | Marble Halls | After Ventus | Smaointe",,,
+105534#106873::neg_shared_noise::0,neg_shared_noise,0,"Artist: The Mutton Birds
+Title: Envy Of Angels
+Details: Genre: Rock; freeDB category: rock; Year: 1996; Tracks (12): Straight To Your Head | She s Been Talking | Trouble With You | April | Like This Train | Another Morning | Ten Feet Tall | Come Around | Crooked Mile | While You Sleep | Inside My Skin | Envy Of Angels","Artist: Arthur Meschian
+Title: Wander
+Details: Genre: Rock; freeDB category: rock; Year: 1995; Tracks (12): Song of Your Conscience | Fiesta | I New Before | So They Say... | Five Centuries Ago | Deaf Shriek | Anguish of the World | Ancient Land | Epitaph | But Alas | Mother of Mine... | Strange Kind of Man","Artist: The Mutton Birds
+Title: [Import] Envy Of Angels
+Details: Genre: Rock; freeDB category: rock; Year: 1996; Tracks (12): Straight To Your Head | She s Been Talking | Trouble With You | April | Like This Train | Another Morning | Ten Feet Tall | Come Around | Crooked Mile | While You Sleep | Inside My Skin | Envy Of Angels","Artist: Arthur Meschian
+Title: [Import] Wander
+Details: Genre: Rock; freeDB category: rock; Year: 1995; Tracks (12): Song of Your Conscience | Fiesta | I New Before | So They Say... | Five Centuries Ago | Deaf Shriek | Anguish of the World | Ancient Land | Epitaph | But Alas | Mother of Mine... | Strange Kind of Man",,,
+101699#107545::neg_shared_noise::0,neg_shared_noise,0,"Artist: Patty Loveless
+Title: Patty Loveless Classics
+Details: Genre: Country; freeDB category: misc; Year: 1999; Tracks (12): Can't Get Enough | You Can Feel Bad | Lonely Too Long | I Just Wanna Be Loved By You | You Don't Even Know Who I Am | Here I Am | You Don't Seem To Miss Me | Nothin' But The Wheel | My Kind of woman, My Kind of Man | Blame It On Your Heart | I Try To Think About Elvis | How Can I Help You Say Goodbye","Artist: Various
+Title: Songs For Spiritual Growth Living As Men Of God
+Details: Genre: Country; freeDB category: country; Tracks (12): 01 Man To Man | 02 Instruments Of Your Peace | 03 Lord Today | 04 Peace In Purity | 05 My Family My Home | 06 A Prayer For My Wife | 07 Sweet Liberty | 08 If You Have Tasted | 09 The Seed Will Grow | 10 Be A Father Through Me | 11 From This Moment On | 12 Brothers","Artist: Patty Loveless
+Title: [Import] Patty Loveless Classics
+Details: Genre: Country; freeDB category: misc; Year: 1999; Tracks (12): Can't Get Enough | You Can Feel Bad | Lonely Too Long | I Just Wanna Be Loved By You | You Don't Even Know Who I Am | Here I Am | You Don't Seem To Miss Me | Nothin' But The Wheel | My Kind of woman, My Kind of Man | Blame It On Your Heart | I Try To Think About Elvis | How Can I Help You Say Goodbye","Artist: Various
+Title: [Import] Songs For Spiritual Growth Living As Men Of God
+Details: Genre: Country; freeDB category: country; Tracks (12): 01 Man To Man | 02 Instruments Of Your Peace | 03 Lord Today | 04 Peace In Purity | 05 My Family My Home | 06 A Prayer For My Wife | 07 Sweet Liberty | 08 If You Have Tasted | 09 The Seed Will Grow | 10 Be A Father Through Me | 11 From This Moment On | 12 Brothers",,,
+6944#9868::typo::0,typo,1,"Artist: Ben Harper
+Title: The will to live
+Details: freeDB category: rock; Tracks (12): Faded | Homeless child | Number three | Roses from my friend | Jah work | I want to be ready | The will to live | Ashes | Widow of a living man | Glory & consequences' | Mama's trippin' | I shall not walk alone","Artist: Ben Harper
+Title: The will to live
+Details: Genre: Blues; freeDB category: blues; Year: 1997; Tracks (12): Faded | Homeless Child | Number Three | Roses From My Friends | Jah Work | I Want To Be Ready | The Will To Live | Ashes | Widow Of A Living Man | Glory & Consequence | Mama's Trippin' | I Shall Not Walk Alone","Artist: Ben Harper
+Title: The will to live
+Details: freeDB category: rock; Tracks (12): Faded | Homeless child | Number three | Roses from my friend | Jah work | I want to be ready | The will to live | Ashes | Widow of a living man | Glory & consequences' | Mama's trippin' | I shall not walk alone","Artist: Ben Harper
+Title: The willl to live
+Details: Genre: Blues; freeDB category: blues; Year: 1997; Tracks (12): Faded | Homeless Child | Number Three | Roses From My Friends | Jah Work | I Want To Be Ready | The Will To Live | Ashes | Widow Of A Living Man | Glory & Consequence | Mama's Trippin' | I Shall Not Walk Alone",,,
+6382#7920::drop_description::0,drop_description,1,"Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (14): Open Your Eyes | Pressure | Fade | It's Been Awhile | Change | Can't Believe | Epiphany | Suffer | Safe Place | For You | Outside | Waste | Take It | (data track)","Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (14): Open Your Eyes | Press Me | Fade | ItÂ´s Been A While | Change | CanÂ´t Believe | Epphany | Suffer | Safe Place | For You | Outside | Waste | Take It | Outside (Live)","Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (14): Open Your Eyes | Pressure | Fade | It's Been Awhile | Change | Can't Believe | Epiphany | Suffer | Safe Place | For You | Outside | Waste | Take It | (data track)","Artist: Staind
+Title: Break The Cycle",,,
+6756#8537::word_shuffle::0,word_shuffle,1,"Artist: Finch
+Title: What it is to Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2002; Tracks (13): New Beginnings | Letter To You | Post Script | Grey Matter | Perfection Through Silence | Awake | Without You Here | Stay With Me | Project Mayhem | Untitled | Three Simple Words | Ender | What it is to Burn","Artist: FINCH
+Title: What It Is To Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2003; Tracks (14): New Beginnings | Letters To You | Post Script | Grey Matter | Perfection Through silence | Awake | Without You Here | Stay with Me | Project Mayhem | Untitiled | Three Simple Words | Ender | What It Is to Burn | What It Is to Burn (demo version)","Artist: Finch
+Title: What it is to Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2002; Tracks (13): New Beginnings | Letter To You | Post Script | Grey Matter | Perfection Through Silence | Awake | Without You Here | Stay With Me | Project Mayhem | Untitled | Three Simple Words | Ender | What it is to Burn","Artist: FINCH
+Title: Burn What It To Is
+Details: Genre: Rock; freeDB category: rock; Year: 2003; Tracks (14): New Beginnings | Letters To You | Post Script | Grey Matter | Perfection Through silence | Awake | Without You Here | Stay with Me | Project Mayhem | Untitiled | Three Simple Words | Ender | What It Is to Burn | What It Is to Burn (demo version)",,,
+4843#8794::typo::0,typo,1,"Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Alt Rock; freeDB category: misc; Year: 2001; Tracks (11): Bleed American | A Praise Chorus | The Middle | Your House | Sweetness | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown","Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Slow Rock; freeDB category: rock; Year: 2002; Tracks (12): Bleed American | Praise Chorus | The Middle | Your House | Sweetnes | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown | Splash, Turn, Twist","Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Alt Rock; freeDB category: misc; Year: 2001; Tracks (11): Bleed American | A Praise Chorus | The Middle | Your House | Sweetness | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown","Artist: Jimmy Eat World
+Title: Beed American
+Details: Genre: Slow Rock; freeDB category: rock; Year: 2002; Tracks (12): Bleed American | Praise Chorus | The Middle | Your House | Sweetnes | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown | Splash, Turn, Twist",,,
+7201#8536::case_noise::0,case_noise,1,"Artist: Metallica
+Title: Reload
+Details: freeDB category: rock; Tracks (12): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Better Than You | Slither | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude","Artist: Metallica
+Title: Reload
+Details: Genre: rock; freeDB category: rock; Tracks (11): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude | Fixxxer","Artist: Metallica
+Title: Reload
+Details: freeDB category: rock; Tracks (12): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Better Than You | Slither | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude","Artist: Metallica
+Title: RELOAD
+Details: Genre: rock; freeDB category: rock; Tracks (11): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude | Fixxxer",,,
+6382#7920::case_noise::0,case_noise,1,"Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (14): Open Your Eyes | Pressure | Fade | It's Been Awhile | Change | Can't Believe | Epiphany | Suffer | Safe Place | For You | Outside | Waste | Take It | (data track)","Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (14): Open Your Eyes | Press Me | Fade | ItÂ´s Been A While | Change | CanÂ´t Believe | Epphany | Suffer | Safe Place | For You | Outside | Waste | Take It | Outside (Live)","Artist: Staind
+Title: Break The Cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2001; Tracks (14): Open Your Eyes | Pressure | Fade | It's Been Awhile | Change | Can't Believe | Epiphany | Suffer | Safe Place | For You | Outside | Waste | Take It | (data track)","Artist: Staind
+Title: break the cycle
+Details: Genre: Rock; freeDB category: rock; Year: 2000; Tracks (14): Open Your Eyes | Press Me | Fade | ItÂ´s Been A While | Change | CanÂ´t Believe | Epphany | Suffer | Safe Place | For You | Outside | Waste | Take It | Outside (Live)",,,
+6756#8537::case_noise::0,case_noise,1,"Artist: Finch
+Title: What it is to Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2002; Tracks (13): New Beginnings | Letter To You | Post Script | Grey Matter | Perfection Through Silence | Awake | Without You Here | Stay With Me | Project Mayhem | Untitled | Three Simple Words | Ender | What it is to Burn","Artist: FINCH
+Title: What It Is To Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2003; Tracks (14): New Beginnings | Letters To You | Post Script | Grey Matter | Perfection Through silence | Awake | Without You Here | Stay with Me | Project Mayhem | Untitiled | Three Simple Words | Ender | What It Is to Burn | What It Is to Burn (demo version)","Artist: Finch
+Title: What it is to Burn
+Details: Genre: Rock; freeDB category: rock; Year: 2002; Tracks (13): New Beginnings | Letter To You | Post Script | Grey Matter | Perfection Through Silence | Awake | Without You Here | Stay With Me | Project Mayhem | Untitled | Three Simple Words | Ender | What it is to Burn","Artist: FINCH
+Title: WHAT IT IS TO BURN
+Details: Genre: Rock; freeDB category: rock; Year: 2003; Tracks (14): New Beginnings | Letters To You | Post Script | Grey Matter | Perfection Through silence | Awake | Without You Here | Stay with Me | Project Mayhem | Untitiled | Three Simple Words | Ender | What It Is to Burn | What It Is to Burn (demo version)",,,
+2440#5443::case_noise::0,case_noise,1,"Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Pop; freeDB category: folk; Year: 2003; Tracks (12): A Letra A | E Tudo Mais | Dentro Do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz Dos Olhos | Um Simples AbraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Acoustic; freeDB category: misc; Tracks (12): A Letra A | E Tudo Mais | Dentro do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz dos Olhos | Um Simples AnraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: A Letra A
+Details: Genre: Pop; freeDB category: folk; Year: 2003; Tracks (12): A Letra A | E Tudo Mais | Dentro Do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz Dos Olhos | Um Simples AbraÃ§o | TÃ£o Diferente","Artist: Nando Reis
+Title: a letra a
+Details: Genre: Acoustic; freeDB category: misc; Tracks (12): A Letra A | E Tudo Mais | Dentro do Mesmo Time | Hoje Mesmo | De Lhe Pra Te | O Meu Posto | De MÃ£os Dadas | Mesmo Sozinho | PÃºrpura | Luz dos Olhos | Um Simples AnraÃ§o | TÃ£o Diferente",,,
+7599#10293::case_noise::0,case_noise,1,"Artist: Kraftwerk
+Title: The Mix
+Details: Genre: Electronic; freeDB category: rock; Year: 1991; Tracks (11): The Robots | Computerlove | Pocket Calculator | Dentaku | Autobahn | Radioactivity | Trans Europe Express | Abzug | Metal On Metal | Homecomputer | Music Non Stop","Artist: Kraftwerk
+Title: The MIX
+Details: Genre: Synthpop; freeDB category: newage; Year: 1991; Tracks (11): Die Roboter | Computerliebe | Taschenrechner | Dentaku | Autobahn | RadioaktivitÃ¤t | Trans-Europa-Express | Abzug | Metall Auf Metall | Heimcomputer | Musik Non Stop","Artist: Kraftwerk
+Title: The Mix
+Details: Genre: Electronic; freeDB category: rock; Year: 1991; Tracks (11): The Robots | Computerlove | Pocket Calculator | Dentaku | Autobahn | Radioactivity | Trans Europe Express | Abzug | Metal On Metal | Homecomputer | Music Non Stop","Artist: Kraftwerk
+Title: the mix
+Details: Genre: Synthpop; freeDB category: newage; Year: 1991; Tracks (11): Die Roboter | Computerliebe | Taschenrechner | Dentaku | Autobahn | RadioaktivitÃ¤t | Trans-Europa-Express | Abzug | Metall Auf Metall | Heimcomputer | Musik Non Stop",,,
+4843#8794::drop_description::0,drop_description,1,"Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Alt Rock; freeDB category: misc; Year: 2001; Tracks (11): Bleed American | A Praise Chorus | The Middle | Your House | Sweetness | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown","Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Slow Rock; freeDB category: rock; Year: 2002; Tracks (12): Bleed American | Praise Chorus | The Middle | Your House | Sweetnes | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown | Splash, Turn, Twist","Artist: Jimmy Eat World
+Title: Bleed American
+Details: Genre: Alt Rock; freeDB category: misc; Year: 2001; Tracks (11): Bleed American | A Praise Chorus | The Middle | Your House | Sweetness | Hear You Me | If You Don't, Don't | Get It Faster | Cautioners | The Authority Song | My Sundown","Artist: Jimmy Eat World
+Title: Bleed American",,,
+7201#8536::drop_description::0,drop_description,1,"Artist: Metallica
+Title: Reload
+Details: freeDB category: rock; Tracks (12): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Better Than You | Slither | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude","Artist: Metallica
+Title: Reload
+Details: Genre: rock; freeDB category: rock; Tracks (11): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude | Fixxxer","Artist: Metallica
+Title: Reload
+Details: freeDB category: rock; Tracks (12): Fuel | The Memory Remains | Devil's Dance | The Unforgiven II | Better Than You | Slither | Carpe Diem Baby | Bad Seed | Where The Wild Things Are | Prince Charming | Low Man's Lyric | Attitude","Artist: Metallica
+Title: Reload",,,

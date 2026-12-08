@@ -1,0 +1,69 @@
+{
+  "datasets": [
+    {
+      "name": "cddb",
+      "format": "hpi_tsv",
+      "domain": "cd",
+      "input": "data/raw/cddb",
+      "out": "data/processed/cddb",
+      "source": "https://hpi.de/naumann/projects/repeatability/datasets/cd-datasets.html",
+      "notes": "HPI freeDB 9,763 music CDs with 300 gold duplicates (DPL) and 3,000 non-duplicates (NDPL).",
+      "export_attacks": true,
+      "attack_transforms": "typo,word_shuffle,drop_description,case_noise,abbreviate,neg_shared_noise",
+      "attack_n_pos": 50,
+      "attack_n_neg": 50,
+      "attack_seed": 42
+    },
+    {
+      "name": "model_code_products",
+      "format": "pair_table",
+      "domain": "product",
+      "input": "data/sample/model_code_pairs.csv",
+      "out": "data/processed/model_code_products",
+      "source": "Controlled diagnostic benchmark (Attacker C, RoDaLi WiSe 2026/27)",
+      "notes": "30 electronics product pairs (15 matches with model codes, 15 hard variant non-matches) for testing model-code typos vs. edit distance.",
+      "export_attacks": true,
+      "attack_transforms": "code_letter_typo,code_swap,code_format,typo",
+      "attack_seed": 42
+    },
+    {
+      "name": "sample_products",
+      "format": "pair_table",
+      "domain": "product",
+      "input": "data/sample/sample_pairs.csv",
+      "out": "data/processed/sample_products",
+      "source": "Offline smoke-test product pairs (Attacker C)",
+      "notes": "16 German/English product pairs for pipeline verification.",
+      "export_attacks": false
+    },
+    {
+      "name": "abt_buy",
+      "format": "two_table",
+      "domain": "product",
+      "input": "data/raw/abt_buy",
+      "table_a": "tableA.csv",
+      "table_b": "tableB.csv",
+      "pairs_file": "test.csv",
+      "out": "data/processed/abt_buy",
+      "source": "Magellan / DeepMatcher Abt-Buy product benchmark",
+      "notes": "Drop tableA.csv, tableB.csv, test.csv into data/raw/abt_buy/ and re-run prepare_data.",
+      "export_attacks": true,
+      "attack_transforms": "code_letter_typo,code_swap,code_format,typo,word_shuffle",
+      "attack_seed": 42
+    },
+    {
+      "name": "billiger_de",
+      "format": "pair_table",
+      "domain": "product",
+      "input": "data/raw/billiger_de_test.json.gz",
+      "out": "data/processed/billiger_de",
+      "source": "https://github.com/wbsg-uni-mannheim/billiger-de-products",
+      "notes": "Download Billiger.de test split to data/raw/billiger_de_test.json.gz and re-run prepare_data.",
+      "export_attacks": true,
+      "attack_transforms": "code_letter_typo,code_swap,code_format,typo,abbreviate,word_shuffle",
+      "attack_n_pos": 100,
+      "attack_n_neg": 100,
+      "attack_seed": 42
+    }
+  ]
+}

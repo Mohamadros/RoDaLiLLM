@@ -1,0 +1,48 @@
+{
+  "name": "cddb",
+  "domain": "cd",
+  "format": "hpi_tsv",
+  "source": "https://hpi.de/naumann/projects/repeatability/datasets/cd-datasets.html",
+  "notes": "HPI freeDB 9,763 music CDs with 300 gold duplicates (DPL) and 3,000 non-duplicates (NDPL).",
+  "created_utc": "2026-12-08T14:24:59+00:00",
+  "files": {
+    "pairs": "pairs.csv",
+    "attacked_pairs": "attacked_pairs.csv"
+  },
+  "schema": [
+    "pair_id",
+    "label",
+    "id_left",
+    "brand_left",
+    "title_left",
+    "description_left",
+    "price_left",
+    "id_right",
+    "brand_right",
+    "title_right",
+    "description_right",
+    "price_right"
+  ],
+  "stats": {
+    "n_pairs": 3300,
+    "n_matches": 300,
+    "n_non_matches": 3000,
+    "match_ratio": 0.0909,
+    "pairs_with_model_codes": 352,
+    "pct_with_model_codes": 0.1067
+  },
+  "sha256_pairs_csv": "94c11799f53949583f99e5dd3859fcb9426d23460388584ad182a2297f827961",
+  "attack_export": {
+    "seed": 42,
+    "transforms": [
+      "typo",
+      "word_shuffle",
+      "drop_description",
+      "case_noise",
+      "abbreviate",
+      "neg_shared_noise"
+    ],
+    "n_valid_attacked_pairs": 225,
+    "sha256_attacked_pairs_csv": "3b10d598b1db94fdcf21edd2c804ed36711e73327655a3333d7666cddfc6ee45"
+  }
+}
