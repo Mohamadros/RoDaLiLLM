@@ -23,6 +23,7 @@ labelled pairs ──► LLM matcher (baseline) ──► metrics on originals
 | `src/load_data.py` | Loads pair files (CSV/JSON/JSONL/PKL, gzipped too), auto-detects `title_left`/`title_right` etc., stratified sampling |
 | `src/llm_matcher.py` | Prompts (`simple`, `rule_guided`, `typo_tolerant`, `few_shot`, `cot`), OpenAI-compatible API client, YES/NO parsing, response cache |
 | `src/edit_distance_matcher.py` | Classic Levenshtein + numeric-conflict baseline (`--backend edit_distance`) for isolating LLM-specific failures |
+| `src/hybrid_matcher.py` | Hybrid defense (`--backend hybrid`): augments LLM prompts with exact character-level model-code & numeric checks |
 | `src/transformations.py` | Positive edits (including model-code typos: `code_letter_typo`, `code_swap`, `code_format`) and negative edits; validators |
 | `src/attack_generator.py` | Applies single transformations and k-wise combinations with fixed seeds |
 | `src/evaluate.py` | Precision/recall/F1 for the match class, flip rate, error rate |

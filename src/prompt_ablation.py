@@ -30,7 +30,7 @@ def parse_args(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", required=True, help="pair file (csv/json/jsonl/pkl, optionally .gz)")
     ap.add_argument("--out", required=True, help="output directory for the ablation study")
-    ap.add_argument("--backend", choices=["anthropic", "openai", "edit_distance", "mock"], default="mock")
+    ap.add_argument("--backend", choices=["anthropic", "openai", "hybrid", "edit_distance", "mock"], default="mock")
     ap.add_argument("--model", default=None, help="model id (default: LLM_MODEL from .env)")
     ap.add_argument("--env-file", default=".env", help="path to dotenv file (default: .env)")
     ap.add_argument("--prompts", default="simple,rule_guided,typo_tolerant,few_shot",

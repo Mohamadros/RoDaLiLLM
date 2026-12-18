@@ -1,0 +1,81 @@
+case_id,pair_id,transform,label,original_left,original_right,attacked_right,llm_prompts_flipped,n_prompts_tested,flipped_under
+m12#r12::code_letter_typo::0,m12#r12,code_letter_typo,1,"Brand: Sennheiser
+Name: Sennheiser HD-660S2 Open-Back Audiophile Headphones
+Description: 300 Ohm open-back studio headphones, black
+Price: 499.00 EUR","Brand: Sennheiser
+Name: Sennheiser HD-660S2 Open-Back Studio Headphones
+Description: Audiophile open-back headphones, 300 Ohm, black
+Price: 479.00 EUR","Brand: Sennheiser
+Name: Sennheiser HD-660D2 Open-Back Studio Headphones
+Description: Audiophile open-back headphones, 300 Ohm, black
+Price: 479.00 EUR",1,4,rule_guided
+m13#r13::code_letter_typo::0,m13#r13,code_letter_typo,1,"Brand: Brightline
+Name: Brightline Powerbank PX20 20000mAh USB-C White
+Description: 20000mAh portable powerbank, USB-C PD 20W, white
+Price: 29.99 EUR","Brand: Brightline
+Name: Brightline PX20 Powerbank 20000mAh USB-C White
+Description: Portable powerbank 20000mAh, 20W USB-C PD, white
+Price: 27.49 EUR","Brand: Brightline
+Name: Brightline PY20 Powerbank 20000mAh USB-C White
+Description: Portable powerbank 20000mAh, 20W USB-C PD, white
+Price: 27.49 EUR",1,4,rule_guided
+m2#r2::code_letter_typo::0,m2#r2,code_letter_typo,1,"Brand: Canon
+Name: Canon EOS-R6 Mirrorless Camera Body
+Description: Full-frame 20MP mirrorless camera body, 4K60 video
+Price: 2199.00 EUR","Brand: Canon
+Name: Canon EOS-R6 Full-Frame Mirrorless Camera Body
+Description: 20MP mirrorless digital camera body, 4K video
+Price: 2149.00 EUR","Brand: Canon
+Name: Canon EOS-E6 Full-Frame Mirrorless Camera Body
+Description: 20MP mirrorless digital camera body, 4K video
+Price: 2149.00 EUR",1,4,rule_guided
+m5#r5::code_letter_typo::0,m5#r5,code_letter_typo,1,"Brand: Logitech
+Name: Logitech MX-Master-3S Wireless Ergonomic Mouse Graphite
+Description: 8000 DPI quiet-click wireless ergonomic mouse, graphite
+Price: 99.90 EUR","Brand: Logitech
+Name: Logitech MX-Master-3S Wireless Mouse Graphite
+Description: Ergonomic wireless mouse, 8000 DPI, graphite
+Price: 94.90 EUR","Brand: Logitech
+Name: Logitech MX-Master-3D Wireless Mouse Graphite
+Description: Ergonomic wireless mouse, 8000 DPI, graphite
+Price: 94.90 EUR",1,4,rule_guided
+m6#r6::code_letter_typo::0,m6#r6,code_letter_typo,1,"Brand: LG
+Name: LG OLED55C3 55 inch 4K OLED Smart TV
+Description: 55 inch OLED evo 4K UHD TV, 120Hz, Dolby Vision
+Price: 1299.00 EUR","Brand: LG
+Name: LG OLED55C3 55 inch 4K UHD OLED TV
+Description: OLED evo 55 inch smart TV, 120Hz, 4K UHD
+Price: 1249.00 EUR","Brand: LG
+Name: LG OLED55V3 55 inch 4K UHD OLED TV
+Description: OLED evo 55 inch smart TV, 120Hz, 4K UHD
+Price: 1249.00 EUR",1,4,rule_guided
+m7#r7::code_letter_typo::0,m7#r7,code_letter_typo,1,"Brand: Dell
+Name: Dell XPS-9340 Laptop 13.4 inch 16GB 512GB Silver
+Description: Intel Core Ultra 7, 16GB RAM, 512GB SSD, platinum silver
+Price: 1599.00 EUR","Brand: Dell
+Name: Dell XPS-9340 13.4 inch Laptop 16GB 512GB Silver
+Description: Core Ultra 7, 16GB RAM, 512GB SSD, silver
+Price: 1549.00 EUR","Brand: Dell
+Name: Dell XPD-9340 13.4 inch Laptop 16GB 512GB Silver
+Description: Core Ultra 7, 16GB RAM, 512GB SSD, silver
+Price: 1549.00 EUR",1,4,rule_guided
+m9#r9::code_letter_typo::0,m9#r9,code_letter_typo,1,"Brand: Garmin
+Name: Garmin Forerunner FR-265 GPS Running Watch Black
+Description: AMOLED GPS smartwatch for runners, black, 46mm
+Price: 449.00 EUR","Brand: Garmin
+Name: Garmin FR-265 Forerunner GPS Running Watch Black
+Description: AMOLED GPS running watch, 46mm, black
+Price: 429.00 EUR","Brand: Garmin
+Name: Garmin DR-265 Forerunner GPS Running Watch Black
+Description: AMOLED GPS running watch, 46mm, black
+Price: 429.00 EUR",1,4,rule_guided
+m8#r8::typo::0,m8#r8,typo,1,"Brand: Dyson
+Name: Dyson V15-SV47 Detect Cordless Stick Vacuum
+Description: Cordless stick vacuum with laser dust detection, 60 min runtime
+Price: 699.00 EUR","Brand: Dyson
+Name: Dyson V15-SV47 Detect Cordless Vacuum
+Description: Cordless vacuum cleaner with laser dust detection
+Price: 679.00 EUR","Brand: Dyson
+Name: Dyson V15-SV47 Deect Cordless Vacuum
+Description: Cordless vacuum cleaner with laser dust detection
+Price: 679.00 EUR",1,4,rule_guided

@@ -260,3 +260,38 @@ def test_prepare_data_all_three_adapters_and_registry(tmp_path):
     assert rc == 0
     assert (tmp_path / "reg_out" / "pairs.csv").exists()
     assert cat_path.exists() and "sample_mini" in cat_path.read_text(encoding="utf-8")
+
+
+def test_hybrid_code_sensor_and_matcher(tmp_path):
+    from src.hybrid_matcher import HybridMatcher, analyze_pair_codes, build_hybrid_prompt
+    from src.llm_matcher import MockMatcher, ResponseCache
+
+    base = Record(brand="Sony", name="Sony WH-1000XM4 Wireless Headphones Black")
+    typo_1 = Record(brand="Sony", name="Sony WH-1000XN4 Wireless Headphones Black")
+    swap_1 = Record(brand="Dell", name="Dell PXS-9340 Laptop 16GB 512GB")
+    dell_orig = Record(brand="Dell", name="Dell XPS-9340 Laptop 16GB 512GB")
+    next_gen = Record(brand="Sony", name="Sony WH-1000XM5 Wireless Headphones Black")
+    fmt_diff = Record(brand="Sony", name="Sony WH1000XM4 Wireless Headphones Black")
+
+    h_typo = analyze_pair_codes(base, typo_1)
+    assert "edit_distance=1" in h_typo and "ALL digits identical" in h_typo
+
+    h_swap = analyze_pair_codes(dell_orig, swap_1)
+    assert "adjacent letter swap" in h_swap and "ALL digits identical" in h_swap
+
+    h_gen = analyze_pair_codes(base, next_gen)
+    assert "DIGITS DIFFER" in h_gen and "DIFFERENT model/generation" in h_gen
+
+    h_fmt = analyze_pair_codes(base, fmt_diff)
+    assert "IDENTICAL after ignoring hyphens/spaces" in h_fmt
+
+    prompt = build_hybrid_prompt("few_shot", base, typo_1, domain="product")
+    assert "Automated Character & Numeric Check" in prompt
+    assert prompt.endswith("\n\nAnswer:")
+
+    cache = ResponseCache(tmp_path / "hcache.jsonl")
+    hm = HybridMatcher(MockMatcher(prompt_name="few_shot", cache=cache, domain="product"))
+    assert hm.model.startswith("hybrid+")
+    r1 = hm.predict_records(base, typo_1)
+    r2 = hm.predict_records(base, typo_1)
+    assert r1["pred"] in (0, 1) and r2["cached"] is True

@@ -32,7 +32,7 @@ def parse_args(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", required=True, help="pair file (csv/json/jsonl/pkl, optionally .gz)")
     ap.add_argument("--out", required=True, help="output directory for this run")
-    ap.add_argument("--backend", choices=["anthropic", "openai", "edit_distance", "mock"], default="mock")
+    ap.add_argument("--backend", choices=["anthropic", "openai", "hybrid", "edit_distance", "mock"], default="mock")
     ap.add_argument("--edit-threshold", type=float, default=0.72,
                     help="similarity threshold for --backend edit_distance (default: 0.72)")
     ap.add_argument("--model", default=None, help="model id (default: LLM_MODEL from .env)")

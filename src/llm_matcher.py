@@ -430,6 +430,14 @@ def make_matcher(backend: str, prompt_name: str, cache_path: str | Path | None,
         from .edit_distance_matcher import EditDistanceMatcher
         m = EditDistanceMatcher(threshold=edit_threshold, prompt_name=prompt_name,
                                 cache=None, domain=domain)
+    elif backend == "hybrid":
+        from .hybrid_matcher import make_hybrid_matcher
+        m = make_hybrid_matcher(
+            "openai", prompt_name=prompt_name, cache_path=cache_path,
+            model=model, temperature=temperature, domain=domain,
+            min_interval=min_interval, reasoning_effort=reasoning_effort,
+        )
+        return m
     elif backend == "anthropic":
         m = AnthropicMatcher(model=model, temperature=temperature,
                              prompt_name=prompt_name, cache=cache, domain=domain)
